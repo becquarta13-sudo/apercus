@@ -5,109 +5,167 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Aperçu privé, à retirer à la mise en ligne -->
 <meta name="robots" content="noindex">
-<title>JHS Entreprise, maçonnerie, toiture et rénovation à Marseille depuis 1990</title>
-<meta name="description" content="Entreprise familiale de maçonnerie, couverture, isolation et rénovation à Marseille depuis 1990. Sans sous-traitance, un seul interlocuteur. Agences à Marseille et Barrême.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo-narrow@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo-narrow@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/600.css">
+<title>JHS Entreprise, maçonnerie, toiture, isolation et rénovation à Marseille depuis 1990</title>
+<meta name="description" content="Entreprise familiale du bâtiment à Marseille depuis 1990 : maçonnerie, couverture, isolation RGE, rénovation, extensions. Sans sous-traitance. Agences à Marseille et Barrême.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/800.css">
 <style>
 :root{
-  --beton:#e7e5e0;
-  --mortier:#d4d0c7;
-  --ardoise:#1f2730;
-  --tuile:#b4532a;
   --blanc:#ffffff;
-  --gris:#5d636b;
-  --large:"Archivo Narrow", "Arial Narrow", sans-serif;
-  --texte:"Source Serif 4", Georgia, serif;
+  --chaux:#f1efea;
+  --enduit:#e2ded5;
+  --ardoise:#1c232b;
+  --gris:#59616b;
+  --tuile:#b4532a;
+  --trait:#cfcac0;
+  --f:"Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--beton);color:var(--ardoise);font:400 1.06rem/1.7 var(--texte)}
+body{margin:0;background:var(--blanc);color:var(--ardoise);font:400 1.0625rem/1.65 var(--f)}
 a{color:var(--ardoise)}
 :focus-visible{outline:3px solid var(--tuile);outline-offset:3px}
-.cadre{max-width:72rem;margin:0 auto;padding:0 1.5rem}
-h1,h2,h3{font-family:var(--large);font-weight:700;margin:0;line-height:1.02;color:var(--ardoise)}
-h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-bottom:1.25rem}
+.cadre{max-width:74rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem);margin-bottom:1rem}
+h3{font-size:1.35rem;letter-spacing:-.01em}
 p{margin:0 0 1rem;max-width:38em}
+.gris{color:var(--gris)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:600 1.05rem var(--f);padding:.95rem 1.5rem;text-decoration:none;white-space:nowrap;border:2px solid var(--ardoise)}
+.btn-tuile{background:var(--tuile);border-color:var(--tuile);color:var(--blanc)}
+.btn-tuile:hover{background:#963f1c;border-color:#963f1c}
+.btn-ligne{background:transparent}
+.btn-ligne:hover{background:var(--ardoise);color:var(--blanc)}
 
-/* Barre du haut */
-.haut{background:var(--ardoise);color:#cfd5dc;font-family:var(--large);font-size:1rem}
-.haut .cadre{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3rem;flex-wrap:wrap}
-.haut strong{color:var(--blanc);font-size:1.25rem;letter-spacing:.02em}
-.haut a{color:var(--blanc);text-decoration:none}
+/* En-tête */
+header.nav{border-bottom:1px solid var(--trait);background:var(--blanc);position:sticky;top:0;z-index:30}
+header.nav .cadre{display:flex;align-items:center;justify-content:space-between;height:4.5rem;gap:1.5rem}
+.logo{text-decoration:none;font-weight:800;font-size:1.35rem;letter-spacing:-.02em;display:flex;align-items:baseline;gap:.55rem}
+.logo small{font-weight:400;font-size:.9rem;color:var(--gris);letter-spacing:0}
+header nav{display:flex;align-items:center;gap:1.6rem}
+header nav a{text-decoration:none;font-size:.97rem}
+header nav a:hover{color:var(--tuile)}
+header nav .btn{padding:.6rem 1.1rem;font-size:.97rem}
 
-/* Ouverture : le panneau de chantier */
-.chantier{padding:4.5rem 0 4rem}
-.chantier .cadre{display:grid;grid-template-columns:1.15fr 1fr;gap:3.5rem;align-items:center}
-.chantier h1{font-size:clamp(2.8rem,6.6vw,5.4rem);letter-spacing:-.01em}
-.chantier .chapeau{font-size:1.18rem;margin:1.5rem 0 2rem;color:#38414b}
-.appel{display:inline-block;background:var(--tuile);color:var(--blanc);font-family:var(--large);font-weight:700;font-size:1.25rem;padding:.9rem 1.5rem;text-decoration:none}
-.appel:hover{background:#963f1c}
-.second{display:inline-block;margin-left:1.25rem;font-family:var(--large);font-weight:600;font-size:1.1rem;white-space:nowrap}
+/* Ouverture : la coupe de la maison */
+.ouverture{background:var(--chaux);padding:4rem 0 0;overflow:hidden}
+.ouverture .cadre{display:grid;grid-template-columns:1fr 1.15fr;gap:2rem;align-items:center}
+.ouverture h1{font-size:clamp(2.6rem,5vw,4.2rem)}
+.ouverture .chapeau{font-size:1.2rem;color:#39424c;margin:1.5rem 0 2rem;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.preuves{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:2.25rem;margin:2.75rem 0 3.5rem;padding:0;list-style:none}
+.preuves strong{display:block;font-size:1.9rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.preuves span{display:block;font-size:.9rem;line-height:1.35;color:var(--gris);margin-top:.35rem}
+.coupe{width:100%;height:auto;display:block}
+.coupe .lien{cursor:pointer}
+.coupe .lien:hover text{fill:var(--tuile)}
+.coupe text{font-family:var(--f);font-size:15px;fill:var(--ardoise);font-weight:600}
+.coupe .petit{font-size:12.5px;font-weight:400;fill:var(--gris)}
 
-.panneau{background:var(--blanc);border:6px solid var(--ardoise);position:relative;box-shadow:12px 12px 0 var(--mortier)}
-.panneau::before,.panneau::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--mortier);border:2px solid #a9a397;top:10px}
-.panneau::before{left:10px}.panneau::after{right:10px}
-.panneau h2{background:var(--ardoise);color:var(--blanc);font-size:1.35rem;margin:0;padding:.7rem 2.4rem;letter-spacing:.03em}
-.panneau dl{margin:0;padding:1rem 1.5rem 1.4rem}
-.panneau dt{font-family:var(--large);font-weight:600;color:var(--gris);font-size:.95rem;margin-top:.75rem}
-.panneau dd{margin:0;font-family:var(--large);font-weight:700;font-size:1.3rem;line-height:1.2}
-.panneau dd a{text-decoration:none;color:var(--tuile)}
+/* Bandeau confiance */
+.bandeau{background:var(--ardoise);color:#d6dbe0}
+.bandeau .cadre{display:flex;flex-wrap:wrap;gap:1rem 2.75rem;align-items:center;padding-top:1.1rem;padding-bottom:1.1rem;font-size:.98rem}
+.bandeau b{color:var(--blanc)}
 
-/* Les travaux */
-.travaux{background:var(--blanc);padding:5rem 0}
-.travaux .tete{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:2.5rem}
-.liste{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ardoise)}
-.liste article{padding:1.5rem 2rem 1.6rem 0;border-bottom:1px solid var(--mortier)}
-.liste article:nth-child(odd){border-right:1px solid var(--mortier)}
-.liste article:nth-child(even){padding-left:2rem;padding-right:0}
-.liste h3{font-size:1.6rem;margin-bottom:.4rem}
-.liste p{margin:0;color:#444c55}
+/* Travaux */
+.travaux{padding:6rem 0}
+.travaux .tete{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.service{display:grid;grid-template-columns:5rem 1fr 1.2fr;gap:2rem;padding:2rem 0;border-top:1px solid var(--trait);align-items:start;scroll-margin-top:6rem}
+.service:last-child{border-bottom:1px solid var(--trait)}
+.service .n{font-weight:800;font-size:1rem;color:var(--tuile)}
+.service h3{font-size:1.9rem}
+.service ul{margin:0;padding:0;list-style:none;columns:2;column-gap:2rem}
+.service li{padding:.2rem 0 .2rem 1rem;position:relative;break-inside:avoid;color:#38414b}
+.service li::before{content:"";position:absolute;left:0;top:.85rem;width:6px;height:2px;background:var(--tuile)}
+.service p{margin:.6rem 0 0;font-size:.98rem;color:var(--gris)}
 
-/* La méthode */
-.methode{padding:5rem 0}
-.methode .cadre{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
-.engagements{list-style:none;margin:0;padding:0;counter-reset:e}
-.engagements li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--mortier)}
-.engagements strong{display:block;font-family:var(--large);font-size:1.35rem}
-.engagements span{color:#444c55}
-.engagements b{font-family:var(--large);font-size:2.2rem;line-height:1;color:var(--tuile)}
-.labels{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}
-.labels span{border:2px solid var(--ardoise);padding:.35rem .8rem;font-family:var(--large);font-weight:700;font-size:1rem}
-.note{margin-top:1.75rem;font-family:var(--large);font-size:1.15rem}
-.note strong{font-size:2.4rem;color:var(--tuile);margin-right:.4rem}
+/* Chantiers */
+.chantiers{background:var(--chaux);padding:6rem 0}
+.galerie{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:15rem 15rem;gap:1rem;margin-top:2rem}
+.photo{position:relative;background:repeating-linear-gradient(135deg,var(--enduit) 0 14px,#d8d3c8 14px 28px);display:flex;align-items:flex-end;padding:1rem}
+.photo:first-child{grid-row:span 2}
+.photo span{background:var(--blanc);font-size:.88rem;padding:.35rem .7rem;font-weight:600}
+.note-photo{margin-top:1.25rem;font-size:.95rem;color:var(--gris)}
 
-/* Agences */
-.agences{background:var(--ardoise);color:#d5dbe1;padding:5rem 0}
-.agences h2{color:var(--blanc)}
-.agences .grille{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5rem;margin-top:1rem}
-.agences h3{color:var(--blanc);font-size:1.6rem;margin-bottom:.4rem}
-.agences p{margin:0 0 .3rem}
-.agences a{color:#ffd2b8;font-family:var(--large);font-weight:700;font-size:1.3rem;text-decoration:none}
-.agences .heures{border-left:3px solid var(--tuile);padding-left:1.25rem}
+/* Solidité */
+.solidite{padding:6rem 0}
+.solidite .cadre{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem}
+.garanties{display:grid;gap:0}
+.garantie{padding:1.5rem 0;border-top:1px solid var(--trait)}
+.garantie:last-child{border-bottom:1px solid var(--trait)}
+.garantie h3{margin-bottom:.35rem}
+.garantie p{margin:0;color:#444c55}
+.etoiles{display:flex;align-items:baseline;gap:.75rem;margin-top:2rem}
+.etoiles strong{font-size:3.2rem;font-weight:800;letter-spacing:-.04em;color:var(--tuile);line-height:1}
 
-footer{background:#151b21;color:#9aa3ad;font-size:.9rem}
-footer .cadre{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.75rem;padding-bottom:6rem}
+/* Méthode */
+.methode{background:var(--ardoise);color:#d6dbe0;padding:6rem 0}
+.methode h2{color:var(--blanc)}
+.etapes{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:e}
+.etapes li{counter-increment:e;padding:0 1.5rem 0 0;border-top:2px solid #3a4550;position:relative}
+.etapes li::before{content:counter(e);display:block;font-weight:800;font-size:3rem;letter-spacing:-.04em;color:var(--tuile);margin:1.25rem 0 .5rem;line-height:1}
+.etapes h3{color:var(--blanc);margin-bottom:.4rem}
+.etapes p{color:#b9c1c9;font-size:.98rem}
+
+/* Zone */
+.zone{padding:6rem 0}
+.zone .cadre{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.communes{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;padding:0;list-style:none}
+.communes li{background:var(--chaux);padding:.35rem .8rem;font-size:.95rem}
+.agence{border-left:4px solid var(--tuile);padding:.25rem 0 .25rem 1.5rem;margin-bottom:2rem}
+.agence h3{font-size:1.6rem}
+.agence p{margin:.3rem 0}
+.agence a{font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--tuile)}
+
+/* FAQ */
+.faq{background:var(--chaux);padding:6rem 0}
+.faq .cadre{display:grid;grid-template-columns:1fr 1.6fr;gap:4rem}
+.faq details{border-top:1px solid var(--trait);padding:1.2rem 0}
+.faq details:last-child{border-bottom:1px solid var(--trait)}
+.faq summary{cursor:pointer;font-weight:600;font-size:1.15rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:400;font-size:1.6rem;line-height:1;color:var(--tuile)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:.75rem 0 0;color:#444c55}
+
+/* Devis */
+.devis{padding:6rem 0}
+.devis .cadre{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem}
+form{display:grid;gap:1rem}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;font-weight:400;padding:.8rem .9rem;border:1.5px solid #b8b2a6;background:var(--blanc);width:100%}
+textarea{min-height:8rem;resize:vertical}
+.erreur{color:#b42318;font-size:.92rem;min-height:1.3em;margin:0}
+.rgpd{font-size:.85rem;color:var(--gris);margin:0}
+.horaire{margin-top:1.5rem;font-size:1rem}
+
+footer{background:#13181d;color:#98a1aa;font-size:.92rem}
+footer .cadre{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:2rem;padding-bottom:6rem}
 footer button{background:none;border:0;font:inherit;color:var(--blanc);text-decoration:underline;cursor:pointer;padding:0}
-dialog{max-width:38rem;border:0;padding:2rem;color:var(--ardoise)}
-dialog::backdrop{background:rgba(31,39,48,.6)}
+dialog{max-width:40rem;border:0;padding:2rem;color:var(--ardoise)}
+dialog::backdrop{background:rgba(28,35,43,.6)}
 dialog p{font-size:.95rem}
 dialog button{background:var(--ardoise);color:var(--blanc);border:0;padding:.7rem 1.2rem;font:inherit;cursor:pointer}
 
 .barre{display:none}
-@media (max-width:880px){
-  .chantier{padding:2.75rem 0 3rem}
-  .chantier .cadre,.travaux .tete,.methode .cadre{grid-template-columns:1fr;gap:2rem}
-  .liste{grid-template-columns:1fr}
-  .liste article,.liste article:nth-child(even){padding:1.25rem 0;border-right:0}
-  .agences .grille{grid-template-columns:1fr}
-  .travaux,.methode,.agences{padding:3.5rem 0}
-  .haut .tel{display:none}
-  .second{display:block;margin:1rem 0 0}
-  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;font-family:var(--large);font-weight:700}
+@media (max-width:920px){
+  header nav a:not(.btn){display:none}
+  .logo small{display:none}
+  .ouverture{padding-top:2.75rem}
+  .ouverture .cadre,.travaux .tete,.solidite .cadre,.zone .cadre,.faq .cadre,.devis .cadre{grid-template-columns:1fr;gap:2rem}
+  .preuves{grid-template-columns:1fr 1fr;gap:1.5rem;margin:2rem 0 1rem}
+  .service{grid-template-columns:1fr;gap:.75rem}
+  .service ul{columns:1}
+  .galerie{grid-template-columns:1fr 1fr;grid-template-rows:12rem 9rem 9rem}
+  .photo:first-child{grid-column:span 2;grid-row:auto}
+  .etapes{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .travaux,.chantiers,.solidite,.methode,.zone,.faq,.devis{padding:4rem 0}
+  .duo{grid-template-columns:1fr}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;font-weight:600}
   .barre a{padding:1rem;text-align:center;text-decoration:none}
   .barre .a{background:var(--tuile);color:var(--blanc)}
   .barre .b{background:var(--ardoise);color:var(--blanc)}
@@ -116,83 +174,212 @@ dialog button{background:var(--ardoise);color:var(--blanc);border:0;padding:.7re
 </head>
 <body>
 
-<div class="haut">
+<header class="nav">
   <div class="cadre">
-    <strong>JHS Entreprise</strong>
-    <a class="tel" href="tel:+33491631313">04 91 63 13 13, du lundi au vendredi de 7 h à 18 h</a>
-  </div>
-</div>
-
-<header class="chantier">
-  <div class="cadre">
-    <div>
-      <h1>Maçonnerie, toiture et rénovation à Marseille depuis 1990</h1>
-      <p class="chapeau">Une entreprise familiale qui construit, rénove, couvre et isole des maisons dans la région depuis plus de trente ans. Sans sous-traitance : vous avez un seul interlocuteur, du devis à la fin du chantier.</p>
-      <a class="appel" href="tel:+33609981694">Demander un devis : 06 09 98 16 94</a>
-      <a class="second" href="#agences">Nos deux agences</a>
-    </div>
-    <aside class="panneau" aria-label="Panneau de chantier JHS Entreprise">
-      <h2>Chantier en cours</h2>
-      <dl>
-        <dt>Entreprise</dt><dd>JHS Entreprise, SARL familiale</dd>
-        <dt>Depuis</dt><dd>1990</dd>
-        <dt>Travaux</dt><dd>Gros œuvre, couverture, isolation, extensions</dd>
-        <dt>Secteur</dt><dd>Marseille et 50 km autour, agence à Barrême</dd>
-        <dt>Contact</dt><dd><a href="tel:+33609981694">06 09 98 16 94</a></dd>
-      </dl>
-    </aside>
+    <a class="logo" href="#">JHS Entreprise <small>Bâtiment depuis 1990</small></a>
+    <nav aria-label="Navigation principale">
+      <a href="#travaux">Travaux</a>
+      <a href="#chantiers">Chantiers</a>
+      <a href="#garanties">Garanties</a>
+      <a href="#zone">Zone</a>
+      <a class="btn btn-tuile" href="#devis">Demander un devis</a>
+    </nav>
   </div>
 </header>
 
-<section class="travaux">
-  <div class="cadre">
-    <div class="tete">
-      <h2>Ce que nous construisons</h2>
-      <p>Du mur porteur à la dernière tuile : les mêmes équipes s'occupent de la structure, de la toiture et de l'isolation de votre maison.</p>
-    </div>
-    <div class="liste">
-      <article><h3>Rénovation</h3><p>Gros œuvre et second œuvre, pour une pièce ou une maison entière, y compris les maisons anciennes.</p></article>
-      <article><h3>Construction</h3><p>Maisons individuelles, petits bâtiments, garages et terrasses.</p></article>
-      <article><h3>Maçonnerie</h3><p>Maçonnerie traditionnelle, ouvertures de murs, dallages en béton, confortement.</p></article>
-      <article><h3>Couverture</h3><p>Rénovation et construction de toitures, zinguerie, étanchéité.</p></article>
-      <article><h3>Isolation</h3><p>Isolation par l'intérieur et par l'extérieur.</p></article>
-      <article><h3>Agrandissement</h3><p>Extensions de maison et aménagement de combles.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="methode">
-  <div class="cadre">
-    <div>
-      <h2>Une seule entreprise, du début à la fin</h2>
-      <p>Chez JHS, on ne confie pas votre chantier à des sous-traitants. Ce sont nos propres équipes qui interviennent, et vous gardez le même interlocuteur pendant tous les travaux.</p>
-      <div class="labels" aria-label="Qualifications">
-        <span>Maître Artisan</span><span>RGE Qualibat</span><span>Adhérent CAPEB</span>
+<main>
+  <section class="ouverture">
+    <div class="cadre">
+      <div>
+        <h1>Maçonnerie, toiture et rénovation à Marseille</h1>
+        <p class="chapeau">Entreprise familiale installée à Marseille depuis 1990. Nos propres équipes construisent, rénovent, couvrent et isolent les maisons de la région, sans sous-traitance.</p>
+        <div class="actions">
+          <a class="btn btn-tuile" href="#devis">Demander un devis</a>
+          <a class="btn btn-ligne" href="tel:+33491631313">04 91 63 13 13</a>
+        </div>
+        <ul class="preuves">
+          <li><strong>1990</strong><span>année de création</span></li>
+          <li><strong>5/5</strong><span>54 avis PagesJaunes</span></li>
+          <li><strong>RGE</strong><span>Qualibat</span></li>
+          <li><strong>0</strong><span>sous-traitant</span></li>
+        </ul>
       </div>
-      <p class="note"><strong>5/5</strong>note globale sur PagesJaunes, 54 avis</p>
-    </div>
-    <ul class="engagements">
-      <li><b>1990</b><div><strong>Entreprise familiale</strong><span>Plus de trente ans de chantiers à Marseille et dans la région.</span></div></li>
-      <li><b>0</b><div><strong>Sous-traitant</strong><span>Ce sont les équipes de l'entreprise qui interviennent chez vous.</span></div></li>
-      <li><b>1</b><div><strong>Seul interlocuteur</strong><span>Vous gardez le même contact pendant tous les travaux.</span></div></li>
-    </ul>
-  </div>
-</section>
 
-<section class="agences" id="agences">
-  <div class="cadre">
-    <h2>Nos agences</h2>
-    <div class="grille">
-      <div><h3>Marseille</h3><p>3 avenue Claude Monet, 13014 Marseille</p><a href="tel:+33609981694">06 09 98 16 94</a></div>
-      <div><h3>Barrême</h3><p>Place de la Fontaine, 04330 Barrême</p><a href="tel:+33651038724">06 51 03 87 24</a></div>
-      <div class="heures"><h3>Horaires</h3><p>Du lundi au vendredi, de 7 h à 18 h</p><p>Standard : <a href="tel:+33491631313" style="font-size:1.1rem">04 91 63 13 13</a></p></div>
+      <svg class="coupe" viewBox="0 0 680 480" role="img" aria-labelledby="t-coupe">
+        <title id="t-coupe">Coupe d'une maison : toiture, isolation, murs, dalle et fondations, les travaux réalisés par JHS Entreprise</title>
+        <defs>
+          <pattern id="brique" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#e2ded5"/><path d="M0 0H24M0 6H24M6 0V6M18 6V12" stroke="#b9b2a5" stroke-width="1"/></pattern>
+          <pattern id="laine" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f6e3d6"/><path d="M0 10 Q5 0 10 10" fill="none" stroke="#d29a78" stroke-width="1.2"/></pattern>
+          <pattern id="beton" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#d3cec4"/><circle cx="2" cy="3" r="1" fill="#a9a296"/><circle cx="7" cy="7" r=".8" fill="#a9a296"/></pattern>
+        </defs>
+        <rect x="0" y="392" width="680" height="88" fill="#cfc6b4"/>
+        <path d="M0 392H680" stroke="#1c232b" stroke-width="2"/>
+        <path d="M40 392V318H158" fill="none" stroke="#1c232b" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <a class="lien" href="#s-agrandissement"><text x="40" y="306" class="petit">extension possible</text></a>
+        <g transform="translate(78 0)">
+          <a class="lien" href="#s-maconnerie">
+            <rect x="92" y="372" width="300" height="20" fill="url(#beton)" stroke="#1c232b" stroke-width="1.5"/>
+            <rect x="92" y="392" width="34" height="46" fill="url(#beton)" stroke="#1c232b" stroke-width="1.5"/>
+            <rect x="358" y="392" width="34" height="46" fill="url(#beton)" stroke="#1c232b" stroke-width="1.5"/>
+            <rect x="92" y="200" width="26" height="172" fill="url(#brique)" stroke="#1c232b" stroke-width="1.5"/>
+            <rect x="366" y="200" width="26" height="172" fill="url(#brique)" stroke="#1c232b" stroke-width="1.5"/>
+          </a>
+          <a class="lien" href="#s-isolation">
+            <rect x="80" y="200" width="12" height="172" fill="url(#laine)" stroke="#1c232b"/>
+            <rect x="392" y="200" width="12" height="172" fill="url(#laine)" stroke="#1c232b"/>
+            <rect x="118" y="190" width="248" height="10" fill="url(#beton)" stroke="#1c232b"/>
+            <rect x="140" y="168" width="204" height="22" fill="url(#laine)" stroke="#1c232b"/>
+          </a>
+          <rect x="190" y="250" width="70" height="78" fill="#f1efea" stroke="#1c232b" stroke-width="1.5"/>
+          <path d="M225 250V328M190 289H260" stroke="#1c232b"/>
+          <a class="lien" href="#s-couverture">
+            <path d="M60 206L242 58L424 206" fill="none" stroke="#1c232b" stroke-width="2.5"/>
+            <path d="M70 198L242 66L414 198" fill="none" stroke="#b4532a" stroke-width="9" stroke-dasharray="14 4"/>
+          </a>
+        </g>
+        <path d="M408 120L470 98" stroke="#1c232b"/>
+        <a class="lien" href="#s-couverture"><text x="476" y="96">Toiture</text><text class="petit" x="476" y="112">tuiles, zinguerie, étanchéité</text></a>
+        <path d="M470 300H500" stroke="#1c232b"/>
+        <a class="lien" href="#s-maconnerie"><text x="506" y="296">Murs porteurs</text><text class="petit" x="506" y="313">maçonnerie traditionnelle</text></a>
+        <path d="M470 404H500" stroke="#1c232b"/>
+        <a class="lien" href="#s-maconnerie"><text x="506" y="408">Dalle et fondations</text></a>
+        <path d="M158 250H120" stroke="#1c232b"/>
+        <a class="lien" href="#s-isolation"><text x="114" y="244" text-anchor="end">Isolation</text><text class="petit" x="114" y="260" text-anchor="end">par l'extérieur</text></a>
+        <path d="M218 179H120" stroke="#1c232b"/>
+        <a class="lien" href="#s-isolation"><text x="114" y="176" text-anchor="end">Combles</text><text class="petit" x="114" y="192" text-anchor="end">aménagés</text></a>
+      </svg>
+    </div>
+  </section>
+
+  <div class="bandeau">
+    <div class="cadre">
+      <span><b>Maître Artisan</b></span>
+      <span><b>RGE Qualibat</b> pour vos aides à l'isolation</span>
+      <span><b>Adhérent CAPEB</b></span>
+      <span>Agences à <b>Marseille</b> et <b>Barrême</b></span>
     </div>
   </div>
-</section>
+
+  <section class="travaux" id="travaux">
+    <div class="cadre">
+      <div class="tete">
+        <h2>Tous les corps de métier du gros œuvre, dans une seule entreprise</h2>
+        <p class="gris">Vous n'avez pas à coordonner un maçon, un couvreur et un façadier : nos équipes enchaînent les étapes, avec un seul interlocuteur.</p>
+      </div>
+      <article class="service" id="s-renovation"><span class="n">01</span><div><h3>Rénovation</h3><p>Pour une pièce ou une maison entière, y compris les maisons anciennes.</p></div>
+        <ul><li>Gros œuvre et second œuvre</li><li>Rénovation de maisons anciennes</li><li>Tous corps d'état</li><li>Peinture en bâtiment</li></ul></article>
+      <article class="service" id="s-construction"><span class="n">02</span><div><h3>Construction</h3><p>Des fondations à la toiture.</p></div>
+        <ul><li>Maisons individuelles</li><li>Petits bâtiments</li><li>Garages</li><li>Terrasses</li></ul></article>
+      <article class="service" id="s-maconnerie"><span class="n">03</span><div><h3>Maçonnerie</h3><p>Le cœur du métier depuis 1990.</p></div>
+        <ul><li>Maçonnerie traditionnelle</li><li>Gros œuvre</li><li>Dallages en béton</li><li>Confortement</li></ul></article>
+      <article class="service" id="s-couverture"><span class="n">04</span><div><h3>Couverture</h3><p>Rénovation et construction de toitures.</p></div>
+        <ul><li>Rénovation de toitures</li><li>Construction de toitures</li><li>Zinguerie</li><li>Étanchéité</li></ul></article>
+      <article class="service" id="s-isolation"><span class="n">05</span><div><h3>Isolation</h3><p>Entreprise RGE : condition pour prétendre aux aides publiques à la rénovation énergétique.</p></div>
+        <ul><li>Isolation par l'extérieur</li><li>Isolation par l'intérieur</li></ul></article>
+      <article class="service" id="s-agrandissement"><span class="n">06</span><div><h3>Agrandissement</h3><p>Gagner de la place sans déménager.</p></div>
+        <ul><li>Extensions de maison</li><li>Aménagement de combles</li></ul></article>
+    </div>
+  </section>
+
+  <section class="chantiers" id="chantiers">
+    <div class="cadre">
+      <h2>Nos chantiers</h2>
+      <p class="gris">Avant, pendant et après : ce qui se cache dans les murs compte autant que le résultat.</p>
+      <div class="galerie">
+        <div class="photo"><span>Extension, Marseille</span></div>
+        <div class="photo"><span>Toiture, avant</span></div>
+        <div class="photo"><span>Toiture, après</span></div>
+        <div class="photo"><span>Fondations</span></div>
+        <div class="photo"><span>Isolation extérieure</span></div>
+      </div>
+      <p class="note-photo">Emplacements prévus pour vos propres photos de chantier.</p>
+    </div>
+  </section>
+
+  <section class="solidite" id="garanties">
+    <div class="cadre">
+      <div>
+        <h2>Ce qui vous protège</h2>
+        <p class="gris">Avant de confier sa maison à une entreprise, on veut savoir qui elle est, comment elle travaille et qui l'assure.</p>
+        <div class="etoiles"><strong>5/5</strong><span class="gris">note globale sur PagesJaunes,<br>54 avis clients</span></div>
+      </div>
+      <div class="garanties">
+        <div class="garantie"><h3>Assurance décennale</h3><p>Tous les ouvrages sont couverts par une assurance décennale : [nom de l'assureur et numéro de contrat à compléter].</p></div>
+        <div class="garantie"><h3>RGE Qualibat</h3><p>Une qualification exigée pour que vos travaux d'isolation puissent ouvrir droit aux aides publiques, sous conditions.</p></div>
+        <div class="garantie"><h3>Maître Artisan</h3><p>Un titre qui reconnaît la qualification et l'expérience du chef d'entreprise.</p></div>
+        <div class="garantie"><h3>Sans sous-traitance</h3><p>Les travaux sont réalisés par les équipes de l'entreprise, et vous gardez le même interlocuteur du début à la fin.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="methode">
+    <div class="cadre">
+      <h2>Comment se passe un chantier</h2>
+      <ol class="etapes">
+        <li><h3>Premier contact</h3><p>Vous décrivez votre projet par téléphone ou avec le formulaire.</p></li>
+        <li><h3>Visite et devis</h3><p>Nous venons voir les lieux et vous remettons un devis détaillé.</p></li>
+        <li><h3>Travaux</h3><p>Nos équipes réalisent le chantier, sans sous-traitance.</p></li>
+        <li><h3>Réception</h3><p>Nous faisons le tour des travaux ensemble avant de les clore.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="zone" id="zone">
+    <div class="cadre">
+      <div>
+        <h2>Où nous intervenons</h2>
+        <p class="gris">Marseille et 50 km autour, et les Alpes-de-Haute-Provence depuis notre agence de Barrême.</p>
+        <ul class="communes"><li>Marseille</li><li>Allauch</li><li>Plan-de-Cuques</li><li>Aubagne</li><li>Aix-en-Provence</li><li>Vitrolles</li><li>Marignane</li><li>Martigues</li><li>La Ciotat</li><li>Cassis</li></ul>
+      </div>
+      <div>
+        <div class="agence"><h3>Agence de Marseille</h3><p>3 avenue Claude Monet, 13014 Marseille</p><a href="tel:+33609981694">06 09 98 16 94</a></div>
+        <div class="agence"><h3>Agence de Barrême</h3><p>Place de la Fontaine, 04330 Barrême</p><a href="tel:+33651038724">06 51 03 87 24</a></div>
+        <p class="gris">Standard : <a href="tel:+33491631313">04 91 63 13 13</a>, du lundi au vendredi de 7 h à 18 h.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="cadre">
+      <h2>Questions fréquentes</h2>
+      <div>
+        <details><summary>Faites-vous appel à des sous-traitants ?</summary><p>Non. Les travaux sont réalisés par les équipes de JHS Entreprise, et vous gardez le même interlocuteur.</p></details>
+        <details><summary>Mes travaux d'isolation peuvent-ils être aidés ?</summary><p>L'entreprise est RGE Qualibat, une qualification exigée pour la plupart des aides publiques à la rénovation énergétique. L'éligibilité dépend de votre situation : parlons-en lors du devis.</p></details>
+        <details><summary>Jusqu'où vous déplacez-vous ?</summary><p>Marseille et 50 km autour, et les Alpes-de-Haute-Provence depuis l'agence de Barrême.</p></details>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="devis" id="devis">
+    <div class="cadre">
+      <div>
+        <h2>Parlez-nous de votre projet</h2>
+        <p class="gris">Décrivez vos travaux en quelques lignes : nous vous rappelons pour organiser une visite.</p>
+        <a class="btn btn-tuile" href="tel:+33609981694">Appeler le 06 09 98 16 94</a>
+        <p class="horaire gris">Du lundi au vendredi, de 7 h à 18 h.</p>
+      </div>
+      <form id="formulaire" novalidate>
+        <div class="duo">
+          <label>Nom<input name="nom" autocomplete="name" required></label>
+          <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+        </div>
+        <div class="duo">
+          <label>Commune<input name="commune" required></label>
+          <label>Type de travaux<select name="type"><option>Rénovation</option><option>Construction</option><option>Maçonnerie</option><option>Toiture</option><option>Isolation</option><option>Agrandissement</option><option>Autre</option></select></label>
+        </div>
+        <label>Votre projet<textarea name="projet" placeholder="Ex. : fissures sur un mur de façade, maison des années 70 à Allauch."></textarea></label>
+        <p class="erreur" id="erreur" role="alert"></p>
+        <button class="btn btn-tuile" type="submit">Envoyer ma demande par SMS</button>
+        <p class="rgpd">Vos coordonnées servent uniquement à répondre à votre demande. Elles ne sont ni revendues ni utilisées pour de la publicité.</p>
+      </form>
+    </div>
+  </section>
+</main>
 
 <footer>
   <div class="cadre">
-    <span>JHS Entreprise, SARL, 3 avenue Claude Monet, 13014 Marseille. Depuis 1990.</span>
+    <span>JHS Entreprise, SARL, 3 avenue Claude Monet, 13014 Marseille. Bâtiment depuis 1990.</span>
     <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
   </div>
 </footer>
@@ -202,20 +389,32 @@ dialog button{background:var(--ardoise);color:var(--blanc);border:0;padding:.7re
   <p><strong>Éditeur :</strong> JHS Entreprise, SARL au capital de 7 774,90 €, 3 avenue Claude Monet, 13014 Marseille. RCS Marseille 377 767 777. Téléphone : 04 91 63 13 13. Directeur de la publication : [à compléter].</p>
   <p><strong>Assurance décennale :</strong> [assureur et numéro de contrat à compléter].</p>
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p><strong>Données personnelles :</strong> les informations du formulaire servent uniquement à répondre à votre demande. Ce site n'utilise pas de cookies de suivi.</p>
   <p>Site réalisé par Auguste Becquart.</p>
   <form method="dialog"><button>Fermer</button></form>
 </dialog>
 
 <nav class="barre" aria-label="Contact rapide">
   <a class="a" href="tel:+33609981694">Appeler</a>
-  <a class="b" href="#agences">Agences</a>
+  <a class="b" href="#devis">Devis</a>
 </nav>
 
+<script>
+document.getElementById("formulaire").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, err = document.getElementById("erreur");
+  if (!f.nom.value.trim() || !f.commune.value.trim()) { err.textContent = "Indiquez votre nom et votre commune."; return; }
+  if (f.tel.value.replace(/\D/g, "").length < 10) { err.textContent = "Le numéro de téléphone doit contenir 10 chiffres."; return; }
+  err.textContent = "";
+  const t = `Demande de devis JHS\nNom : ${f.nom.value}\nTél : ${f.tel.value}\nCommune : ${f.commune.value}\nTravaux : ${f.type.value}\n${f.projet.value}`;
+  location.href = "sms:+33609981694?&body=" + encodeURIComponent(t);
+});
+</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"GeneralContractor","name":"JHS Entreprise","foundingDate":"1990","telephone":"+33491631313",
  "address":{"@type":"PostalAddress","streetAddress":"3 avenue Claude Monet","postalCode":"13014","addressLocality":"Marseille","addressCountry":"FR"},
- "openingHours":"Mo-Fr 07:00-18:00","areaServed":"Marseille et 50 km autour"}
+ "openingHours":"Mo-Fr 07:00-18:00","areaServed":"Marseille et 50 km autour",
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"54"}}
 </script>
 </body>
 </html>
