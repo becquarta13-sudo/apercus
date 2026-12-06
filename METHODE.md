@@ -19,14 +19,15 @@ Remplir une fiche avant de dessiner quoi que ce soit :
 - Son quartier, son public (mixte, familles, haut de gamme, rapide et pas cher...).
 - Ce qui le distingue de ses voisins.
 
-## Style de référence choisi par Augusto (à respecter)
-Modèle : florinepetit.fr. Ce qu'il aime :
+## Styles validés par Augusto
+Trois aperçus validés, à prendre comme niveau de qualité : `ange-esthetique` (lumière douce, élégant), `la-petite-mercerie` (prospectus imprimé, enseigne 1905), `jhs-entreprise` (chaleureux, inspiré de florinepetit.fr). Chaque site garde son identité propre.
+Ce qu'il aime dans florinepetit.fr :
 - Chaleur et personnalité : fond coloré doux avec un léger grain de papier et un reflet de lumière, jamais un fond blanc ou gris froid.
 - Titres dans une police à empattements carrés (type Roboto Slab) dans une couleur chaude (brun, terre), texte en DM Sans, logo en italique gras.
 - Grandes cartes aux coins très arrondis, dont une carte de couleur contrastée (ex. bleu ciel) en haut de page ; pastilles numérotées.
 - Boutons en pilule, surtitres en petites capitales espacées, ton humain et direct.
 - Sections dans des blocs arrondis colorés plutôt que des lignes et des traits fins.
-Adapter les couleurs au commerce, mais garder cette chaleur. Toujours se demander : « est-ce que ce site est attrayant ? »
+Ce style est une bonne base quand le commerce n'a pas d'identité forte à exploiter. Toujours se demander : « est-ce que ce site est attrayant ? »
 
 ## 3. S'inspirer de vrais sites du même type (obligatoire)
 - Chercher 2 ou 3 vrais commerces réputés du même secteur (sites, articles, descriptions de boutiques) et noter ce qui les rend uniques : couleurs fétiches, mobilier, objets, ton.
