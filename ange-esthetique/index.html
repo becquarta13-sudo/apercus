@@ -3,496 +3,301 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- APERÇU PRIVÉ : laisser "noindex" tant que le client n'a pas validé. À retirer à la mise en ligne. -->
+<!-- Aperçu privé, à retirer à la mise en ligne -->
 <meta name="robots" content="noindex">
 <title>Ange Esthétique, institut de beauté à Marseille 5e</title>
-<meta name="description" content="Institut de beauté à Marseille 5e, avenue de Toulon : soins du visage, ongles, cils, massages, épilation laser. Réservation en ligne.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/600.css">
-
-<script>
-/* =====================================================================
-   FICHE CLIENT : c'est le SEUL bloc à modifier pour chaque client.
-   Laisser un champ vide ("") ou une liste vide ([]) masque la partie.
-   ===================================================================== */
-const CLIENT = {
-  nom: "Ange Esthétique",
-  metier: "Institut de beauté",
-  ville: "Marseille",
-  zonePrincipale: "5e",
-  accroche: "Soins du visage, ongles, cils, massages et épilation laser, dans un institut calme de l'avenue de Toulon.",
-  telephone: "06 27 28 18 39",
-  whatsapp: "",
-  email: "",
-  adresse: "139 avenue de Toulon, 13005 Marseille",
-
-  type: "boutique",
-  typeSchema: "BeautySalon",
-  sourceAvis: "Planity",
-  boutonPrincipal: { texte: "Réserver en ligne", lien: "https://www.planity.com/ange-esthetique-13005-marseille" },
-  zoneTitre: "",
-  zoneTexte: "139 avenue de Toulon, 13005 Marseille. Du mardi au vendredi de 10 h à 19 h, le samedi de 10 h à 17 h.",
-  formulaire: { titre: "Prendre rendez-vous", intro: "Réservation en ligne 24 h/24, ou par téléphone pendant les heures d'ouverture.", court: "Réserver" },
-
-  points: [
-    "Réservation en ligne 24 h/24",
-    "Institut mixte, femmes et hommes",
-    "Ouvert du mardi au samedi",
-    "Épilation laser visage et corps"
-  ],
-
-  noteGoogle: "5,0",
-  nombreAvis: 137,
-  lienAvisGoogle: "https://www.planity.com/ange-esthetique-13005-marseille",
-
-  prestations: [
-    { nom: "Soin du visage « réveil éclat »", detail: "Vapeur, extraction des points noirs et massage. 1 h 30.", prix: "70 €" },
-    { nom: "Nettoyage de peau", detail: "45 minutes.", prix: "40 €" },
-    { nom: "Pose complète en gel", detail: "Capsules, tailles S à XL. 2 h 30.", prix: "dès 65 €" },
-    { nom: "Vernis semi-permanent mains", detail: "Première pose. 1 h 20.", prix: "40 €" },
-    { nom: "Extensions de cils", detail: "Cil à cil (1 h) ou volume russe (2 h).", prix: "dès 55 €" },
-    { nom: "Massage californien", detail: "Haut du corps (40 min) ou corps complet (1 h 10).", prix: "dès 70 €" },
-    { nom: "Épilation laser", detail: "Femme et homme : sourcils, visage, barbe, aisselles.", prix: "dès 30 €" },
-    { nom: "Maquillage permanent des sourcils", detail: "Technique poil à poil, création. 2 h 30.", prix: "220 €" }
-  ],
-  mentionPrix: "Tarifs indicatifs. La liste complète des prestations et des prix est sur la page de réservation.",
-
-  zones: [],
-  etapes: [],
-
-  avis: [
-    { texte: "Accueil irréprochable, professionnelle méticuleuse et très attentionnée.", auteur: "Avis Planity", date: "octobre 2026" },
-    { texte: "Angéline est professionnelle, très agréable et sympathique.", auteur: "Avis Planity", date: "octobre 2026" },
-    { texte: "Très bon accueil, gentillesse et professionnelle.", auteur: "Avis Planity", date: "juin 2026" }
-  ],
-
-  photos: [],
-
-  horaires: [
-    ["Mardi au vendredi", "10 h – 19 h"],
-    ["Samedi", "10 h – 17 h"],
-    ["Dimanche et lundi", "Fermé"]
-  ],
-
-  faq: [
-    { q: "Comment prendre rendez-vous ?", r: "En ligne 24 h/24 sur la page de réservation, ou par téléphone pendant les heures d'ouverture." },
-    { q: "L'institut reçoit-il aussi les hommes ?", r: "Oui. L'épilation laser homme est proposée pour la barbe, le visage, les aisselles et les bras." }
-  ],
-
-  legal: {
-    raisonSociale: "[Nom de l'exploitant, forme juridique]",
-    siret: "[SIRET]",
-    adresseSiege: "139 avenue de Toulon, 13005 Marseille",
-    assurance: "",
-    hebergeur: "GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
-    createur: "Site réalisé par Auguste Becquart"
-  },
-
-  couleur: "#5b3a63"
-};
-</script>
-
+<meta name="description" content="Institut de beauté mixte au 139 avenue de Toulon, Marseille 5e : soins du visage, cils, ongles, massages et épilation laser. Réservation en ligne.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jost@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jost@5/500.css">
 <style>
 :root{
-  --marque:#1f4e8c;
-  --encre:#14213d;
-  --texte:#2b3443;
-  --gris:#5b6576;
-  --papier:#eef1f4;
-  --trait:#d3d9e1;
-  --jaune:#f2c230;
+  --nacre:#f7f7fa;
+  --perle:#e9e7ef;
+  --lavande:#cdc3dd;
+  --prune:#2d2135;
+  --texte:#4a4152;
+  --gris:#7a7183;
+  --or:#a8894f;
   --blanc:#ffffff;
-  --titre:"Barlow Condensed", "Arial Narrow", sans-serif;
-  --corps:"Public Sans", system-ui, sans-serif;
+  --serif:"Bodoni Moda", "Didot", Georgia, serif;
+  --sans:"Jost", "Futura", system-ui, sans-serif;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;font-family:var(--corps);font-size:1.0625rem;line-height:1.6;color:var(--texte);background:var(--blanc)}
-img{max-width:100%;display:block}
-a{color:var(--marque)}
-:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
-.contenu{max-width:72rem;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3{font-family:var(--titre);color:var(--encre);line-height:1.05;margin:0}
-h2{font-size:clamp(2rem,4vw,2.75rem);font-weight:700;margin-bottom:1.5rem}
-h3{font-size:1.375rem;font-weight:600}
-p{margin:0 0 1rem;max-width:38em}
-section{padding:4.5rem 0}
-.fond-gris{background:var(--papier)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+body{margin:0;background:var(--nacre);color:var(--texte);font:400 1.0625rem/1.7 var(--sans)}
+a{color:var(--prune)}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.cadre{max-width:70rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--prune);margin:0;line-height:1.1}
+h2{font-size:clamp(2.1rem,4.2vw,3.1rem);margin-bottom:1.25rem}
+p{margin:0 0 1rem;max-width:36em}
 
 /* En-tête */
-.entete{border-bottom:1px solid var(--trait);background:var(--blanc)}
-.entete .contenu{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
-.entete .nom{font-family:var(--titre);font-weight:700;font-size:1.5rem;color:var(--encre);text-decoration:none}
-.entete nav{display:flex;gap:1.5rem;align-items:center}
-.entete nav a{color:var(--texte);text-decoration:none;font-weight:600;font-size:.95rem}
-.entete nav a:hover{color:var(--marque)}
-.bouton{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 1rem var(--corps);padding:.8rem 1.25rem;border-radius:4px;border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap}
-.bouton-jaune{background:var(--jaune);color:var(--encre)}
-.bouton-jaune:hover{background:#e3b21d}
-.bouton-contour{border-color:currentColor;color:var(--blanc);background:transparent}
-.bouton-contour:hover{background:rgba(255,255,255,.12)}
-.bouton-plein{background:var(--marque);color:var(--blanc)}
-.bouton-plein:hover{filter:brightness(1.1)}
+header{position:sticky;top:0;z-index:20;background:rgba(247,247,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--perle)}
+header .cadre{display:flex;align-items:center;justify-content:space-between;height:4.25rem}
+.marque{font-family:var(--serif);font-size:1.6rem;color:var(--prune);text-decoration:none;letter-spacing:.01em}
+.marque small{font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;color:var(--gris);margin-left:.5rem}
+nav{display:flex;align-items:center;gap:1.75rem}
+nav a{text-decoration:none;color:var(--texte);font-size:.95rem}
+nav a:hover{color:var(--prune)}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:500 .95rem var(--sans);padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;white-space:nowrap;border:1px solid var(--prune);transition:background .2s,color .2s}
+.btn-plein{background:var(--prune);color:var(--blanc)}
+.btn-plein:hover{background:#45334f}
+.btn-ligne{color:var(--prune);background:transparent}
+.btn-ligne:hover{background:var(--prune);color:var(--blanc)}
 
-/* Bandeau principal, façon marquage de camionnette */
-.marquage{background:var(--marque);color:var(--blanc);padding:4rem 0 3.5rem;position:relative;overflow:hidden}
-.marquage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--jaune) 0 18px,var(--encre) 18px 36px)}
-.marquage.boutique::after{display:none}
-.deux-col.seule{grid-template-columns:1fr}
-.marquage .grille{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;align-items:end}
-.marquage h1{color:var(--blanc);font-size:clamp(2.75rem,7vw,5.25rem);font-weight:700;letter-spacing:-.01em}
-.marquage .accroche{font-size:1.2rem;margin:1.25rem 0 2rem;color:#e4ebf5;max-width:30em}
-.telephone-xl{display:block;font-family:var(--titre);font-weight:700;font-size:clamp(3rem,8vw,5.5rem);line-height:1;color:var(--jaune);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
-.telephone-xl:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
-.sous-tel{font-size:.95rem;color:#c9d6e8;margin:.5rem 0 1.5rem}
+/* Accueil : la lumière d'Ange */
+.accueil{position:relative;overflow:hidden;padding:6rem 0 5.5rem}
+.halo{position:absolute;right:-12rem;top:-10rem;width:46rem;height:46rem;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#ffffff 0%,#f1edf6 34%,#ddd4ea 58%,rgba(205,195,221,0) 72%);pointer-events:none;animation:respire 9s ease-in-out infinite}
+@keyframes respire{50%{transform:scale(1.04)}}
+.accueil .cadre{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center}
+.accueil h1{font-size:clamp(3.4rem,9vw,7.25rem);letter-spacing:-.015em;line-height:.95}
+.accueil h1 span{display:block}
+.chapeau{font-size:1.15rem;margin:1.75rem 0 2.25rem;max-width:30em}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.garanties{list-style:none;margin:0;padding:0;border-left:3px solid var(--jaune);padding-left:1.25rem}
-.garanties li{padding:.45rem 0;font-weight:600}
-.note{display:inline-flex;align-items:baseline;gap:.5rem;margin-top:1.5rem;color:var(--blanc);text-decoration:none;font-size:.98rem}
-.note strong{font-family:var(--titre);font-size:1.75rem;color:var(--jaune)}
-.note:hover span{text-decoration:underline}
+.citation{margin:0;padding:2.25rem 2rem;background:rgba(255,255,255,.72);border:1px solid var(--blanc);border-radius:2px;box-shadow:0 30px 60px -40px rgba(45,33,53,.35)}
+.citation p{font-family:var(--serif);font-size:1.6rem;line-height:1.35;color:var(--prune);margin:0 0 1.25rem}
+.citation footer{font-size:.92rem;color:var(--gris)}
+.citation strong{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--prune);margin-right:.35rem}
 
-/* Prestations : grille tarifaire */
-.tarifs{list-style:none;margin:0;padding:0;border-top:2px solid var(--encre)}
-.tarifs li{display:grid;grid-template-columns:1fr auto;gap:.25rem 2rem;padding:1.15rem 0;border-bottom:1px solid var(--trait)}
-.tarifs h3{grid-column:1}
-.tarifs .detail{grid-column:1;color:var(--gris);margin:0}
-.tarifs .prix{grid-column:2;grid-row:1 / span 2;align-self:center;font-family:var(--titre);font-weight:600;font-size:1.5rem;color:var(--marque);white-space:nowrap}
-.mention{font-size:.9rem;color:var(--gris);margin-top:1rem}
-.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+/* Le lieu */
+.lieu{background:var(--blanc);padding:5rem 0}
+.lieu .cadre{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start}
+.reperes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.75rem 2.5rem}
+.reperes li{border-top:1px solid var(--lavande);padding-top:.9rem}
+.reperes strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--prune);margin-bottom:.2rem}
+.reperes span{color:var(--gris);font-size:.97rem}
 
-/* Zone */
-.zones{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0 0;padding:0}
-.zones li{background:var(--blanc);border:1px solid var(--trait);padding:.35rem .8rem;border-radius:4px;font-weight:600;font-size:.95rem}
+/* Carte des soins */
+.soins{padding:6rem 0}
+.soins .intro{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.carte{display:grid;grid-template-columns:repeat(2,1fr);gap:3.5rem 4.5rem}
+.famille h3{font-size:1.75rem;margin-bottom:.4rem}
+.famille .note-famille{color:var(--gris);font-size:.95rem;margin-bottom:1rem}
+.famille ul{list-style:none;margin:0;padding:0}
+.famille li{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding:.75rem 0;border-bottom:1px solid var(--perle)}
+.famille li span{color:var(--prune)}
+.famille li em{grid-column:1;font-style:normal;color:var(--gris);font-size:.88rem}
+.famille li b{grid-column:2;grid-row:1 / span 2;align-self:center;font-weight:500;color:var(--prune);font-variant-numeric:tabular-nums}
+.mention{font-size:.88rem;color:var(--gris);margin-top:2.5rem}
 
-/* Étapes (vraie séquence) */
-.etapes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;counter-reset:etape}
-.etapes li{counter-increment:etape}
-.etapes li::before{content:counter(etape);display:block;font-family:var(--titre);font-weight:700;font-size:3.5rem;line-height:1;color:var(--marque);margin-bottom:.5rem}
-.etapes p{color:var(--gris);margin-top:.5rem}
+/* Les mains qui vous reçoivent */
+.equipe{background:var(--prune);color:#e6dfee;padding:6rem 0}
+.equipe h2{color:var(--blanc)}
+.equipe .chapeau-equipe{color:#cfc4dc;margin-bottom:3rem}
+.voix{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem}
+.voix blockquote{margin:0}
+.voix p{font-family:var(--serif);font-size:1.3rem;line-height:1.45;color:var(--blanc)}
+.voix cite{font-style:normal;font-size:.9rem;color:#b9accb}
+.prenoms{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 3rem;padding:0;list-style:none}
+.prenoms li{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.35rem 1rem;font-size:.95rem;color:var(--blanc)}
 
-/* Avis */
-.avis{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.avis blockquote{margin:0;border-left:3px solid var(--jaune);padding-left:1.25rem}
-.avis blockquote p{font-size:1.05rem;color:var(--encre)}
-.avis cite{font-style:normal;font-size:.92rem;color:var(--gris)}
-.lien-avis{display:inline-block;margin-top:2rem;font-weight:600}
+/* Infos pratiques */
+.infos{padding:6rem 0}
+.infos .cadre{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.infos dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 2rem}
+.infos dt{color:var(--gris)}
+.infos dd{margin:0;color:var(--prune)}
+.adresse{font-family:var(--serif);font-size:1.6rem;color:var(--prune);line-height:1.3;margin-bottom:1.5rem}
 
-/* Photos */
-.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem}
-.photos figure{margin:0}
-.photos img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:4px}
-.photos figcaption{font-size:.9rem;color:var(--gris);margin-top:.4rem}
-
-/* Devis + infos */
-.devis{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem}
-form{display:grid;gap:1rem}
-.champ{display:grid;gap:.35rem}
-.champ label{font-weight:600;font-size:.95rem;color:var(--encre)}
-.champ input,.champ select,.champ textarea{font:inherit;padding:.75rem .85rem;border:1px solid #aeb7c4;border-radius:4px;background:var(--blanc);color:var(--texte);width:100%}
-.champ textarea{min-height:7.5rem;resize:vertical}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.erreur{color:#b42318;font-size:.9rem;min-height:1.2em;margin:0}
-.rgpd{font-size:.85rem;color:var(--gris);margin:0}
-.infos dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.5rem}
-.infos dt{font-weight:600;color:var(--encre)}
-.infos dd{margin:0}
-.infos h3{margin:2rem 0 .75rem}
-.infos h3:first-child{margin-top:0}
-
-/* FAQ */
-.faq details{border-bottom:1px solid var(--trait);padding:1rem 0}
-.faq summary{cursor:pointer;font-weight:600;color:var(--encre);font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--titre);font-size:1.6rem;line-height:1;color:var(--marque)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{margin:.75rem 0 0}
-
-/* Pied de page */
-footer{background:var(--encre);color:#c9d1dc;padding:2.5rem 0 6rem;font-size:.92rem}
-footer .contenu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
-footer button{background:none;border:0;color:var(--blanc);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
-dialog{max-width:40rem;border:0;border-radius:6px;padding:2rem;color:var(--texte)}
-dialog::backdrop{background:rgba(20,33,61,.6)}
+footer.pied{border-top:1px solid var(--perle);padding:2rem 0 6rem;font-size:.9rem;color:var(--gris)}
+footer.pied .cadre{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer.pied button{background:none;border:0;font:inherit;color:var(--prune);text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:38rem;border:0;padding:2rem;color:var(--texte)}
+dialog::backdrop{background:rgba(45,33,53,.55)}
 dialog h2{font-size:2rem}
 dialog p{font-size:.95rem}
 
-/* Barre d'appel mobile */
-.barre-mobile{display:none}
-
-@media (max-width:860px){
-  .marquage .grille,.deux-col,.devis{grid-template-columns:1fr;gap:2.5rem}
-  .etapes,.avis{grid-template-columns:1fr;gap:2rem}
-  .entete nav{display:none}
-  section{padding:3.25rem 0}
-  .marquage{padding:2.75rem 0 3rem}
-  .barre-mobile{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;box-shadow:0 -2px 10px rgba(20,33,61,.18)}
-  .barre-mobile a{padding:1rem;text-align:center;font-weight:600;text-decoration:none}
-  .barre-mobile .appel{background:var(--jaune);color:var(--encre)}
-  .barre-mobile .ecrire{background:var(--encre);color:var(--blanc)}
-}
-@media (max-width:480px){
-  .duo{grid-template-columns:1fr}
-  .tarifs li{grid-template-columns:1fr}
-  .tarifs .prix{grid-column:1;grid-row:auto;font-size:1.25rem}
+.barre{display:none}
+@media (max-width:880px){
+  nav a:not(.btn){display:none}
+  .accueil{padding:3.5rem 0 4rem}
+  .accueil .cadre,.lieu .cadre,.infos .cadre{grid-template-columns:1fr;gap:2.5rem}
+  .halo{right:-20rem;top:-14rem}
+  .carte,.voix{grid-template-columns:1fr;gap:2.5rem}
+  .reperes{grid-template-columns:1fr}
+  .soins,.equipe,.infos{padding:4rem 0}
+  .marque small{display:none}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .barre a{padding:1rem;text-align:center;text-decoration:none;font-weight:500}
+  .barre .r{background:var(--prune);color:var(--blanc)}
+  .barre .t{background:var(--blanc);color:var(--prune);border-top:1px solid var(--perle)}
 }
 </style>
 </head>
 <body>
 
-<header class="entete">
-  <div class="contenu">
-    <a class="nom" href="#" data-champ="nom"></a>
+<header>
+  <div class="cadre">
+    <a class="marque" href="#">Ange <small>Esthétique</small></a>
     <nav aria-label="Navigation principale">
-      <a href="#prestations">Prestations</a>
-      <a href="#avis">Avis</a>
-      <a href="#devis" id="nav-form">Contact</a>
-      <a class="bouton bouton-jaune" data-tel></a>
+      <a href="#soins">Les soins</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#infos">Infos pratiques</a>
+      <a class="btn btn-plein" href="https://www.planity.com/ange-esthetique-13005-marseille" target="_blank" rel="noopener">Réserver</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="marquage">
-    <div class="contenu grille">
+  <section class="accueil">
+    <div class="halo" aria-hidden="true"></div>
+    <div class="cadre">
       <div>
-        <h1 id="titre"></h1>
-        <p class="accroche" data-champ="accroche"></p>
-        <a class="telephone-xl" data-tel data-texte-tel></a>
-        <p class="sous-tel" id="sous-tel"></p>
+        <h1><span>Ange</span><span>Esthétique</span></h1>
+        <p class="chapeau">Institut de beauté mixte au 139 avenue de Toulon, dans le 5e. Visage, regard, ongles, corps et épilation laser, dans un lieu calme où l'on prend le temps.</p>
         <div class="actions">
-          <a class="bouton bouton-jaune" data-tel>Appeler maintenant</a>
-          <a class="bouton bouton-contour" id="bouton-principal" href="#devis"></a>
+          <a class="btn btn-plein" href="https://www.planity.com/ange-esthetique-13005-marseille" target="_blank" rel="noopener">Réserver en ligne</a>
+          <a class="btn btn-ligne" href="tel:+33627281839">06 27 28 18 39</a>
         </div>
       </div>
+      <figure class="citation">
+        <p>« Accueil irréprochable, professionnelle méticuleuse et très attentionnée. »</p>
+        <footer><strong>5,0</strong>moyenne de 137 avis clients sur Planity</footer>
+      </figure>
+    </div>
+  </section>
+
+  <section class="lieu">
+    <div class="cadre">
       <div>
-        <ul class="garanties" id="garanties"></ul>
-        <a class="note" id="note" target="_blank" rel="noopener"></a>
+        <h2>Un institut à taille humaine</h2>
+        <p>Les clientes reviennent pour la précision du travail et pour l'accueil, certaines tous les mois.</p>
+      </div>
+      <ul class="reperes">
+        <li><strong>Femmes et hommes</strong><span>Soins et épilation laser pour toutes et tous.</span></li>
+        <li><strong>Réservation 24 h/24</strong><span>En ligne, avec confirmation immédiate.</span></li>
+        <li><strong>Du mardi au samedi</strong><span>De 10 h à 19 h, le samedi jusqu'à 17 h.</span></li>
+        <li><strong>Un coin ongles dédié</strong><span>L'Atelier by Morganne, installé à l'institut.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="soins" id="soins">
+    <div class="cadre">
+      <div class="intro">
+        <div>
+          <h2>La carte des soins</h2>
+          <p>Une sélection des soins les plus demandés. Durées et prix indicatifs.</p>
+        </div>
+        <a class="btn btn-ligne" href="https://www.planity.com/ange-esthetique-13005-marseille" target="_blank" rel="noopener">Voir toute la carte et réserver</a>
+      </div>
+
+      <div class="carte">
+        <div class="famille">
+          <h3>Visage</h3>
+          <p class="note-famille">Pour une peau nette et lumineuse.</p>
+          <ul>
+            <li><span>Nettoyage de peau</span><em>45 min</em><b>40 €</b></li>
+            <li><span>Soin « réveil éclat »</span><em>Vapeur, extraction, massage. 1 h 30</em><b>70 €</b></li>
+          </ul>
+        </div>
+        <div class="famille">
+          <h3>Regard</h3>
+          <p class="note-famille">Cils et sourcils, travaillés poil à poil.</p>
+          <ul>
+            <li><span>Extensions de cils, cil à cil</span><em>1 h</em><b>55 €</b></li>
+            <li><span>Extensions de cils, volume russe</span><em>2 h</em><b>80 €</b></li>
+            <li><span>Maquillage permanent des sourcils</span><em>Création poil à poil. 2 h 30</em><b>220 €</b></li>
+          </ul>
+        </div>
+        <div class="famille">
+          <h3>Mains et pieds</h3>
+          <p class="note-famille">Avec l'Atelier by Morganne.</p>
+          <ul>
+            <li><span>Manucure et vernis transparent</span><em>1 h</em><b>30 €</b></li>
+            <li><span>Semi-permanent mains</span><em>Première pose. 1 h 20</em><b>40 €</b></li>
+            <li><span>Pose complète en gel</span><em>Capsules. 2 h 30</em><b>dès 65 €</b></li>
+            <li><span>Pédi-spa</span><em>1 h 30</em><b>60 €</b></li>
+          </ul>
+        </div>
+        <div class="famille">
+          <h3>Corps</h3>
+          <p class="note-famille">Le temps d'un vrai moment de calme.</p>
+          <ul>
+            <li><span>Massage californien, haut du corps</span><em>40 min</em><b>70 €</b></li>
+            <li><span>Massage californien, corps complet</span><em>1 h 10</em><b>95 €</b></li>
+          </ul>
+        </div>
+        <div class="famille">
+          <h3>Épilation laser</h3>
+          <p class="note-famille">Pour elle et pour lui.</p>
+          <ul>
+            <li><span>Sourcils, lèvre ou menton</span><em>15 min, par zone</em><b>30 €</b></li>
+            <li><span>Barbe</span><em>20 min</em><b>40 €</b></li>
+            <li><span>Visage complet</span><em>30 min</em><b>65 €</b></li>
+            <li><span>Aisselles</span><em>15 à 20 min</em><b>dès 50 €</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="mention">Prix relevés sur la page de réservation de l'institut. Le détatouage se fait sur devis.</p>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="cadre">
+      <h2>Ce que disent vos clientes</h2>
+      <p class="chapeau-equipe">Dans les avis, ce sont les prénoms qui reviennent, et le soin du détail.</p>
+      <ul class="prenoms"><li>Angéline</li><li>Marion</li><li>Morganne</li></ul>
+      <div class="voix">
+        <blockquote><p>« Angéline est professionnelle, très agréable et sympathique. »</p><cite>Avis Planity, octobre 2026</cite></blockquote>
+        <blockquote><p>« Très bon accueil, gentillesse et professionnelle. »</p><cite>Avis Planity, juin 2026</cite></blockquote>
+        <blockquote><p>Sur Google, les avis parlent souvent de Marion : précise, douce et à l'écoute, au point que certaines clientes ne manquent plus leur rendez-vous du mois.</p><cite>Résumé des avis Google</cite></blockquote>
       </div>
     </div>
   </section>
 
-  <section id="prestations">
-    <div class="contenu">
-      <h2>Prestations et prix</h2>
-      <ul class="tarifs" id="tarifs"></ul>
-      <p class="mention" data-champ="mentionPrix"></p>
-    </div>
-  </section>
-
-  <section class="fond-gris" id="zone">
-    <div class="contenu deux-col">
+  <section class="infos" id="infos">
+    <div class="cadre">
       <div>
-        <h2 id="zone-titre"></h2>
-        <p id="zone-texte"></p>
-        <ul class="zones" id="zones"></ul>
+        <h2>Infos pratiques</h2>
+        <p class="adresse">139 avenue de Toulon<br>13005 Marseille</p>
+        <div class="actions">
+          <a class="btn btn-plein" href="https://www.planity.com/ange-esthetique-13005-marseille" target="_blank" rel="noopener">Réserver en ligne</a>
+          <a class="btn btn-ligne" href="https://www.google.com/maps/search/?api=1&query=Ange+Esth%C3%A9tique+139+avenue+de+Toulon+13005+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
       </div>
-      <div id="col-etapes">
-        <h2>Comment ça se passe</h2>
-        <ol class="etapes" id="etapes" style="grid-template-columns:1fr;gap:1.75rem"></ol>
-      </div>
-    </div>
-  </section>
-
-  <section id="avis">
-    <div class="contenu">
-      <h2 id="titre-avis">Ce qu'en disent les clients</h2>
-      <div class="avis" id="liste-avis"></div>
-      <a class="lien-avis" id="lien-avis" target="_blank" rel="noopener"></a>
-    </div>
-  </section>
-
-  <section class="fond-gris" id="realisations">
-    <div class="contenu">
-      <h2>Réalisations</h2>
-      <div class="photos" id="photos"></div>
-    </div>
-  </section>
-
-  <section id="devis">
-    <div class="contenu devis">
-      <div>
-        <h2 id="form-titre"></h2>
-        <p id="form-intro"></p>
-        <form id="formulaire" novalidate>
-          <div class="duo">
-            <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
-            <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
-          </div>
-          <div class="duo">
-            <div class="champ"><label for="f-lieu">Quartier ou commune</label><input id="f-lieu" name="lieu" required></div>
-            <div class="champ"><label for="f-type" id="l-type">Type de travaux</label><select id="f-type" name="type"></select></div>
-          </div>
-          <div class="champ"><label for="f-msg">Votre demande</label><textarea id="f-msg" name="message" placeholder="Ex. : fuite sous l'évier depuis hier, l'eau coule en continu."></textarea></div>
-          <p class="erreur" id="erreur" role="alert"></p>
-          <button class="bouton bouton-plein" type="submit" id="envoyer">Envoyer la demande</button>
-          <p class="rgpd" id="rgpd"></p>
-        </form>
-      </div>
-      <aside class="infos">
-        <h3>Contact</h3>
-        <dl id="contact"></dl>
-        <h3>Horaires</h3>
-        <dl id="horaires"></dl>
-      </aside>
-    </div>
-  </section>
-
-  <section class="fond-gris faq" id="faq">
-    <div class="contenu">
-      <h2>Questions fréquentes</h2>
-      <div id="liste-faq"></div>
+      <dl>
+        <dt>Lundi</dt><dd>Fermé</dd>
+        <dt>Mardi au vendredi</dt><dd>10 h – 19 h</dd>
+        <dt>Samedi</dt><dd>10 h – 17 h</dd>
+        <dt>Dimanche</dt><dd>Fermé</dd>
+        <dt>Téléphone</dt><dd><a href="tel:+33627281839">06 27 28 18 39</a></dd>
+      </dl>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="contenu">
-    <span id="pied"></span>
-    <button type="button" id="ouvrir-legal">Mentions légales</button>
+<footer class="pied">
+  <div class="cadre">
+    <span>Ange Esthétique, institut de beauté à Marseille 5e</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
   </div>
 </footer>
 
-<dialog id="legal" aria-labelledby="titre-legal">
-  <h2 id="titre-legal">Mentions légales</h2>
-  <div id="texte-legal"></div>
-  <form method="dialog"><button class="bouton bouton-plein">Fermer</button></form>
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> [nom de l'exploitant, forme juridique], 139 avenue de Toulon, 13005 Marseille. SIRET [à compléter]. Téléphone : 06 27 28 18 39.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi. Les réservations se font sur Planity.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button class="btn btn-plein">Fermer</button></form>
 </dialog>
 
-<nav class="barre-mobile" aria-label="Contact rapide">
-  <a class="appel" data-tel>Appeler</a>
-  <a class="ecrire" href="#devis" id="mobile-form"></a>
+<nav class="barre" aria-label="Contact rapide">
+  <a class="r" href="https://www.planity.com/ange-esthetique-13005-marseille" target="_blank" rel="noopener">Réserver</a>
+  <a class="t" href="tel:+33627281839">Appeler</a>
 </nav>
 
-<script>
-(function(){
-  const C = CLIENT;
-  const $ = s => document.querySelector(s);
-  const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const masquer = sel => { const el = $(sel); if (el) el.hidden = true; };
-  const telLien = "tel:+33" + C.telephone.replace(/\D/g, "").replace(/^0/, "");
-
-  document.documentElement.style.setProperty("--marque", C.couleur || "#1f4e8c");
-  document.title = `${C.nom}, ${C.metier.toLowerCase()} à ${C.ville} ${C.zonePrincipale}`.trim();
-
-  document.querySelectorAll("[data-champ]").forEach(el => { el.textContent = C[el.dataset.champ] || ""; });
-  document.querySelectorAll("[data-tel]").forEach(el => {
-    el.href = telLien;
-    if (el.hasAttribute("data-texte-tel") || !el.textContent.trim()) el.textContent = C.telephone;
-  });
-  document.querySelectorAll("[data-tel]").forEach(el => el.setAttribute("aria-label", "Appeler le " + C.telephone));
-
-  $("#titre").textContent = `${C.metier} à ${C.ville} ${C.zonePrincipale}`.trim();
-  const boutique = C.type === "boutique";
-  if (boutique) { $("#l-type").textContent = "Prestation"; $("#f-msg").placeholder = "Ex. : je souhaite un rendez-vous samedi matin."; }
-  if (boutique) $(".marquage").classList.add("boutique");
-  const bp = $("#bouton-principal");
-  bp.textContent = C.boutonPrincipal.texte;
-  bp.href = C.boutonPrincipal.lien;
-  if (/^https?:/.test(C.boutonPrincipal.lien)) { bp.target = "_blank"; bp.rel = "noopener"; }
-  $("#form-titre").textContent = C.formulaire.titre;
-  $("#form-intro").textContent = C.formulaire.intro;
-  $("#mobile-form").textContent = C.formulaire.court;
-  if (!C.whatsapp && !C.email) {
-    masquer("#formulaire");
-    const a = document.createElement("a");
-    a.className = "bouton bouton-plein";
-    a.textContent = C.boutonPrincipal.texte;
-    a.href = C.boutonPrincipal.lien;
-    if (/^https?:/.test(a.href)) { a.target = "_blank"; a.rel = "noopener"; $("#mobile-form").href = C.boutonPrincipal.lien; $("#mobile-form").target = "_blank"; }
-    $("#form-intro").after(a);
-  }
-  $("#zone-titre").textContent = C.zoneTitre || (boutique ? "Nous trouver" : "Zone d'intervention");
-  $("#sous-tel").textContent = (C.horaires[0] ? C.horaires[0].join(" : ") : "") + (C.whatsapp ? ". Réponse aussi par WhatsApp." : "");
-
-  if (C.points.length) $("#garanties").innerHTML = C.points.map(p => `<li>${esc(p)}</li>`).join(""); else masquer("#garanties");
-
-  if (C.noteGoogle) {
-    const n = $("#note");
-    n.href = C.lienAvisGoogle;
-    n.innerHTML = `<strong>${esc(C.noteGoogle)} / 5</strong><span>sur ${esc(C.sourceAvis)}, ${esc(C.nombreAvis)} avis</span>`;
-    const l = $("#lien-avis");
-    l.href = C.lienAvisGoogle;
-    l.textContent = `Lire les ${C.nombreAvis} avis sur ${C.sourceAvis}`;
-  } else { masquer("#note"); masquer("#lien-avis"); }
-
-  $("#tarifs").innerHTML = C.prestations.map(p => `
-    <li><h3>${esc(p.nom)}</h3>${p.detail ? `<p class="detail">${esc(p.detail)}</p>` : ""}${p.prix ? `<span class="prix">${esc(p.prix)}</span>` : ""}</li>`).join("");
-  if (!C.prestations.some(p => p.prix)) masquer(".mention");
-
-  $("#zone-texte").textContent = C.zoneTexte || (boutique
-    ? `${C.adresse}.`
-    : `J'interviens à ${C.ville} et dans les communes proches. Vous êtes juste à côté ? Appelez, on trouve une solution.`);
-  if (C.zones.length) $("#zones").innerHTML = C.zones.map(z => `<li>${esc(z)}</li>`).join(""); else masquer("#zones");
-  if (C.etapes.length) {
-    $("#etapes").innerHTML = C.etapes.map(e => `<li><h3>${esc(e.titre)}</h3><p>${esc(e.texte)}</p></li>`).join("");
-  } else { masquer("#col-etapes"); $("#zone .deux-col").classList.add("seule"); }
-
-  if (C.avis.length) {
-    $("#liste-avis").innerHTML = C.avis.map(a => `
-      <blockquote><p>${esc(a.texte)}</p><cite>${esc(a.auteur)}${a.date ? ", " + esc(a.date) : ""}</cite></blockquote>`).join("");
-  } else masquer("#avis");
-
-  if (C.photos.length) {
-    $("#photos").innerHTML = C.photos.map(p => `
-      <figure><img src="${esc(p.src)}" alt="${esc(p.legende)}" loading="lazy"><figcaption>${esc(p.legende)}</figcaption></figure>`).join("");
-  } else masquer("#realisations");
-
-  $("#f-type").innerHTML = C.prestations.map(p => `<option>${esc(p.nom)}</option>`).join("") + "<option>Autre demande</option>";
-  $("#envoyer").textContent = C.whatsapp ? "Envoyer la demande par WhatsApp" : "Envoyer la demande par e-mail";
-  $("#rgpd").textContent = `Vos coordonnées servent uniquement à répondre à votre demande. Elles ne sont ni revendues ni utilisées pour de la publicité. Responsable : ${C.legal.raisonSociale}.`;
-
-  const contact = [
-    ["Téléphone", `<a href="${telLien}">${esc(C.telephone)}</a>`],
-    C.email && ["E-mail", `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`],
-    C.adresse && ["Secteur", esc(C.adresse)]
-  ].filter(Boolean);
-  $("#contact").innerHTML = contact.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
-  $("#horaires").innerHTML = C.horaires.map(([j, h]) => `<dt>${esc(j)}</dt><dd>${esc(h)}</dd>`).join("");
-
-  if (C.faq.length) {
-    $("#liste-faq").innerHTML = C.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.r)}</p></details>`).join("");
-  } else masquer("#faq");
-
-  const L = C.legal;
-  $("#pied").textContent = `${C.nom}, ${C.metier.toLowerCase()} à ${C.ville}. SIRET ${L.siret}.`;
-  $("#texte-legal").innerHTML = `
-    <p><strong>Éditeur du site :</strong> ${esc(L.raisonSociale)}, ${esc(L.adresseSiege)}. SIRET ${esc(L.siret)}. Téléphone : ${esc(C.telephone)}.${C.email ? ` E-mail : ${esc(C.email)}.` : ""} Directeur de la publication : ${esc(L.raisonSociale.split(",")[0])}.</p>
-    ${L.assurance ? `<p>${esc(L.assurance)}.</p>` : ""}
-    <p><strong>Hébergeur :</strong> ${esc(L.hebergeur)}.</p>
-    <p><strong>Données personnelles :</strong> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et sont conservées au maximum 3 ans. Vous pouvez demander leur consultation ou leur suppression ${C.email ? "à " + esc(C.email) : "par téléphone"}. Ce site n'utilise pas de cookies de suivi.</p>
-    ${L.createur ? `<p>${esc(L.createur)}.</p>` : ""}`;
-  $("#ouvrir-legal").addEventListener("click", () => $("#legal").showModal());
-
-  // Données structurées pour Google (fiche entreprise locale)
-  const ld = {
-    "@context": "https://schema.org", "@type": C.typeSchema || "LocalBusiness",
-    name: C.nom, telephone: "+33" + C.telephone.replace(/\D/g, "").replace(/^0/, ""),
-    email: C.email, address: { "@type": "PostalAddress", addressLocality: C.ville, addressCountry: "FR" },
-    areaServed: C.zones, description: C.accroche
-  };
-  if (C.noteGoogle) ld.aggregateRating = { "@type": "AggregateRating", ratingValue: C.noteGoogle.replace(",", "."), reviewCount: C.nombreAvis };
-  const s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
-
-  // Formulaire : prépare un message WhatsApp ou un e-mail, rien n'est stocké sur le site
-  $("#formulaire").addEventListener("submit", e => {
-    e.preventDefault();
-    const f = e.target, err = $("#erreur");
-    const nom = f.nom.value.trim(), tel = f.tel.value.trim(), lieu = f.lieu.value.trim();
-    if (!nom || !lieu) { err.textContent = "Indiquez votre nom et votre quartier pour que je puisse vous répondre."; return; }
-    if (tel.replace(/\D/g, "").length < 10) { err.textContent = "Le numéro de téléphone doit contenir 10 chiffres."; f.tel.focus(); return; }
-    err.textContent = "";
-    const texte = `Bonjour, ${boutique ? "j'ai une demande" : "je souhaite un devis"}.\nNom : ${nom}\nTéléphone : ${tel}\nLieu : ${lieu}\nTravaux : ${f.type.value}\n${f.message.value.trim()}`;
-    const url = C.whatsapp
-      ? `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(texte)}`
-      : `mailto:${C.email}?subject=${encodeURIComponent("Demande de devis : " + f.type.value)}&body=${encodeURIComponent(texte)}`;
-    window.open(url, "_blank", "noopener");
-  });
-})();
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Ange Esthétique","telephone":"+33627281839",
+ "address":{"@type":"PostalAddress","streetAddress":"139 avenue de Toulon","postalCode":"13005","addressLocality":"Marseille","addressCountry":"FR"},
+ "openingHours":["Tu-Fr 10:00-19:00","Sa 10:00-17:00"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"137"}}
 </script>
 </body>
 </html>

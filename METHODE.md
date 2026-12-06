@@ -1,0 +1,34 @@
+# Méthode de l'agent : un site qui reflète chaque commerce
+
+Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu générique ne vend pas.
+
+## 1. Trouver le prospect
+- Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, auto-écoles, coachs, commerces de bouche...). Varier chaque jour.
+- Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
+- Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (vérifier en cherchant le nom + Marseille).
+- Vérifier `ne-plus-contacter.txt` et `suivi.csv` avant tout.
+
+## 2. Analyser son identité (le plus important)
+Remplir une fiche avant de dessiner quoi que ce soit :
+- Le nom : d'où vient-il, que suggère-t-il ? (ex. « Ange » : lumière, douceur)
+- Comment il se présente lui-même (texte « À propos » de sa page de réservation ou de sa fiche).
+- Les prénoms et les mots qui reviennent dans les avis (accueil, précision, rapidité, prix...).
+- Ses prestations phares et ses vrais prix.
+- Son quartier, son public (mixte, familles, haut de gamme, rapide et pas cher...).
+- Ce qui le distingue de ses voisins.
+
+## 3. Dessiner un site sur mesure
+- Partir de cette fiche, pas du modèle : couleurs, polices et accroche découlent de son identité.
+- S'inspirer des codes des meilleurs sites du secteur (ex. beauté : carte des soins, bouton de réservation partout, avis mis en avant ; artisan : téléphone géant, zone, prix indicatifs).
+- Jamais ses photos sans son accord. Le design doit être beau sans photo.
+- Citations : texte exact des avis uniquement. Ne rien inventer (ni chiffre, ni fait, ni rôle dans l'équipe).
+- Garder : `noindex`, mentions légales à compléter, version mobile avec barre « Réserver / Appeler ».
+
+## 4. Vérifier
+- Capture ordinateur et mobile, aucune erreur, chaque fait vérifiable dans une source.
+
+## 5. Publier et contacter
+- Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv`.
+- E-mail public disponible : envoyer le message d'approche (2 nouveaux par jour maximum, une seule relance à J+5, mention « répondez stop »).
+- Pas d'e-mail : préparer le SMS pour Augusto.
+- Un « stop » : l'ajouter à `ne-plus-contacter.txt`, ne plus jamais écrire.
