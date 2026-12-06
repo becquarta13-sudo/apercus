@@ -19,17 +19,22 @@ Remplir une fiche avant de dessiner quoi que ce soit :
 - Son quartier, son public (mixte, familles, haut de gamme, rapide et pas cher...).
 - Ce qui le distingue de ses voisins.
 
-## 3. Dessiner un site sur mesure
+## 3. S'inspirer de vrais sites du même type (obligatoire)
+- Chercher 2 ou 3 vrais commerces réputés du même secteur (sites, articles, descriptions de boutiques) et noter ce qui les rend uniques : couleurs fétiches, mobilier, objets, ton.
+- Trouver UNE idée graphique tirée du métier, de l'histoire ou de l'époque du prospect (ex. mercerie de 1905 : enseigne peinte et cartes de boutons de la Belle Époque, deux encres bleu et orange ; institut « Ange » : lumière douce).
+- Interdit, car ça fait « site fait par une IA » : grilles de cartes toutes identiques, petits traits ou pastilles décoratives devant les titres, pointillés partout, dégradés et halos sans raison, police par défaut, textes passe-partout (« passion », « excellence », « havre de paix »).
+
+## 4. Dessiner un site sur mesure
 - Partir de cette fiche, pas du modèle : couleurs, polices et accroche découlent de son identité.
 - S'inspirer des codes des meilleurs sites du secteur (ex. beauté : carte des soins, bouton de réservation partout, avis mis en avant ; artisan : téléphone géant, zone, prix indicatifs).
 - Jamais ses photos sans son accord. Le design doit être beau sans photo.
 - Citations : texte exact des avis uniquement. Ne rien inventer (ni chiffre, ni fait, ni rôle dans l'équipe).
 - Garder : `noindex`, mentions légales à compléter, version mobile avec barre « Réserver / Appeler ».
 
-## 4. Vérifier
+## 5. Vérifier
 - Capture ordinateur et mobile, aucune erreur, chaque fait vérifiable dans une source.
 
-## 5. Publier et contacter
+## 6. Publier et contacter
 - Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv`.
 - Choisir le message selon le cas : « pas de site » (priorité 1) ou « une page qui n'est qu'à vous » (priorité 2, déjà sur une plateforme).
 - E-mail public disponible : envoyer le message d'approche (2 nouveaux par jour maximum, une seule relance à J+5, mention « répondez stop »).
