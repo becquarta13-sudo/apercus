@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- APERÇU PRIVÉ : laisser "noindex" tant que le client n'a pas validé. À retirer à la mise en ligne. -->
+<meta name="robots" content="noindex">
+<title>Plomberie Ferrandi, plombier à Marseille 8e, 9e et 10e</title>
+<meta name="description" content="Plombier à Marseille : dépannage, fuites, chauffe-eau, salle de bain. Devis gratuit, intervention sous 24 h. Appelez le 06 12 34 56 78.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/600.css">
+
+<script>
+/* =====================================================================
+   FICHE CLIENT : c'est le SEUL bloc à modifier pour chaque client.
+   Laisser un champ vide ("") ou une liste vide ([]) masque la partie.
+   ===================================================================== */
+const CLIENT = {
+  nom: "Plomberie Ferrandi",
+  metier: "Plombier",                       // ex. Électricien, Peintre, Carreleur
+  ville: "Marseille",
+  zonePrincipale: "8e, 9e et 10e",          // affiché dans le grand titre
+  accroche: "Fuites, chauffe-eau, sanitaires et salles de bain. Un seul artisan, du devis à la fin du chantier.",
+  telephone: "06 12 34 56 78",
+  whatsapp: "33612345678",                  // format international sans + ; "" pour envoyer les devis par e-mail
+  email: "contact@plomberie-ferrandi.fr",
+  adresse: "Marseille 8e",                  // ou adresse complète si atelier ouvert au public
+
+  points: [                                 // 3 ou 4 garanties concrètes, courtes
+    "Intervention sous 24 h en semaine",
+    "Devis gratuit et écrit avant tous travaux",
+    "Assurance décennale",
+    "Artisan installé à Marseille depuis 2014"
+  ],
+
+  noteGoogle: "4,8",                        // "" si pas d'avis
+  nombreAvis: 63,
+  lienAvisGoogle: "https://www.google.com/maps",
+
+  prestations: [                            // prix : "" si l'artisan ne veut pas afficher de prix
+    { nom: "Recherche et réparation de fuite", detail: "Robinet, joint, canalisation apparente ou encastrée.", prix: "dès 90 €" },
+    { nom: "Débouchage", detail: "Évier, WC, douche, colonne d'immeuble.", prix: "dès 80 €" },
+    { nom: "Chauffe-eau et ballon", detail: "Remplacement, détartrage, mise aux normes.", prix: "dès 150 €" },
+    { nom: "Remplacement de WC ou de mitigeur", detail: "Fourniture possible, pose et évacuation de l'ancien.", prix: "dès 120 €" },
+    { nom: "Rénovation de salle de bain", detail: "Douche à l'italienne, meuble vasque, carrelage.", prix: "sur devis" }
+  ],
+  mentionPrix: "Prix indicatifs main-d'œuvre, hors pièces. Le prix final figure toujours sur le devis signé.",
+
+  zones: ["Marseille 6e", "7e", "8e", "9e", "10e", "11e", "12e", "Aubagne", "La Penne-sur-Huveaune"],
+
+  etapes: [
+    { titre: "Vous appelez ou envoyez une photo", texte: "Décrivez le problème. Une photo suffit souvent pour estimer le travail." },
+    { titre: "Je passe et je fais le devis", texte: "Devis écrit et gratuit, avec le détail des pièces et de la main-d'œuvre." },
+    { titre: "Travaux et nettoyage", texte: "Je laisse les lieux propres et j'explique ce qui a été fait." }
+  ],
+
+  avis: [                                   // copier les vrais avis Google du client (prénom + initiale)
+    { texte: "Fuite sous l'évier un dimanche soir, il est venu le lundi à 8 h. Travail propre, prix annoncé respecté.", auteur: "Sophie L.", date: "octobre 2026" },
+    { texte: "Remplacement du chauffe-eau en une matinée. Il a pris le temps d'expliquer les options sans pousser au plus cher.", auteur: "Karim B.", date: "septembre 2026" },
+    { texte: "Salle de bain refaite entièrement. Délais tenus et chantier toujours rangé, je recommande.", auteur: "Nathalie M.", date: "juin 2026" }
+  ],
+
+  photos: [                                 // { src: "photos/chantier1.jpg", legende: "Douche à l'italienne, Marseille 9e" } ; [] = partie masquée
+  ],
+
+  horaires: [
+    ["Lundi au vendredi", "7 h 30 – 19 h"],
+    ["Samedi", "8 h – 12 h"],
+    ["Dimanche", "Urgences uniquement"]
+  ],
+
+  faq: [
+    { q: "Le déplacement est-il payant ?", r: "Non pour un devis dans la zone d'intervention. Pour un dépannage, le déplacement est inclus dans le prix annoncé au téléphone." },
+    { q: "Quels moyens de paiement acceptez-vous ?", r: "Carte bancaire, virement et chèque. Pas d'acompte pour les petits dépannages." },
+    { q: "Intervenez-vous en copropriété ?", r: "Oui, pour les particuliers comme pour les syndics, avec facture au nom du syndic si besoin." }
+  ],
+
+  // Mentions légales (obligatoires)
+  legal: {
+    raisonSociale: "Marc Ferrandi, entrepreneur individuel (EI)",
+    siret: "123 456 789 00012",
+    adresseSiege: "12 rue Exemple, 13008 Marseille",
+    assurance: "Assurance décennale : Assureur Exemple, contrat n° 000000, couverture France",
+    hebergeur: "GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
+    createur: "Site réalisé par Auguste Becquart"
+  },
+
+  couleur: "#1f4e8c"                        // couleur principale (bleu de travail par défaut)
+};
+</script>
+
+<style>
+:root{
+  --marque:#1f4e8c;
+  --encre:#14213d;
+  --texte:#2b3443;
+  --gris:#5b6576;
+  --papier:#eef1f4;
+  --trait:#d3d9e1;
+  --jaune:#f2c230;
+  --blanc:#ffffff;
+  --titre:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --corps:"Public Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--corps);font-size:1.0625rem;line-height:1.6;color:var(--texte);background:var(--blanc)}
+img{max-width:100%;display:block}
+a{color:var(--marque)}
+:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+.contenu{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--titre);color:var(--encre);line-height:1.05;margin:0}
+h2{font-size:clamp(2rem,4vw,2.75rem);font-weight:700;margin-bottom:1.5rem}
+h3{font-size:1.375rem;font-weight:600}
+p{margin:0 0 1rem;max-width:38em}
+section{padding:4.5rem 0}
+.fond-gris{background:var(--papier)}
+
+/* En-tête */
+.entete{border-bottom:1px solid var(--trait);background:var(--blanc)}
+.entete .contenu{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.entete .nom{font-family:var(--titre);font-weight:700;font-size:1.5rem;color:var(--encre);text-decoration:none}
+.entete nav{display:flex;gap:1.5rem;align-items:center}
+.entete nav a{color:var(--texte);text-decoration:none;font-weight:600;font-size:.95rem}
+.entete nav a:hover{color:var(--marque)}
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 1rem var(--corps);padding:.8rem 1.25rem;border-radius:4px;border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap}
+.bouton-jaune{background:var(--jaune);color:var(--encre)}
+.bouton-jaune:hover{background:#e3b21d}
+.bouton-contour{border-color:currentColor;color:var(--blanc);background:transparent}
+.bouton-contour:hover{background:rgba(255,255,255,.12)}
+.bouton-plein{background:var(--marque);color:var(--blanc)}
+.bouton-plein:hover{filter:brightness(1.1)}
+
+/* Bandeau principal, façon marquage de camionnette */
+.marquage{background:var(--marque);color:var(--blanc);padding:4rem 0 3.5rem;position:relative;overflow:hidden}
+.marquage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--jaune) 0 18px,var(--encre) 18px 36px)}
+.marquage .grille{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;align-items:end}
+.marquage h1{color:var(--blanc);font-size:clamp(2.75rem,7vw,5.25rem);font-weight:700;letter-spacing:-.01em}
+.marquage .accroche{font-size:1.2rem;margin:1.25rem 0 2rem;color:#e4ebf5;max-width:30em}
+.telephone-xl{display:block;font-family:var(--titre);font-weight:700;font-size:clamp(3rem,8vw,5.5rem);line-height:1;color:var(--jaune);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+.telephone-xl:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.sous-tel{font-size:.95rem;color:#c9d6e8;margin:.5rem 0 1.5rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.garanties{list-style:none;margin:0;padding:0;border-left:3px solid var(--jaune);padding-left:1.25rem}
+.garanties li{padding:.45rem 0;font-weight:600}
+.note{display:inline-flex;align-items:baseline;gap:.5rem;margin-top:1.5rem;color:var(--blanc);text-decoration:none;font-size:.98rem}
+.note strong{font-family:var(--titre);font-size:1.75rem;color:var(--jaune)}
+.note:hover span{text-decoration:underline}
+
+/* Prestations : grille tarifaire */
+.tarifs{list-style:none;margin:0;padding:0;border-top:2px solid var(--encre)}
+.tarifs li{display:grid;grid-template-columns:1fr auto;gap:.25rem 2rem;padding:1.15rem 0;border-bottom:1px solid var(--trait)}
+.tarifs h3{grid-column:1}
+.tarifs .detail{grid-column:1;color:var(--gris);margin:0}
+.tarifs .prix{grid-column:2;grid-row:1 / span 2;align-self:center;font-family:var(--titre);font-weight:600;font-size:1.5rem;color:var(--marque);white-space:nowrap}
+.mention{font-size:.9rem;color:var(--gris);margin-top:1rem}
+.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+
+/* Zone */
+.zones{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0 0;padding:0}
+.zones li{background:var(--blanc);border:1px solid var(--trait);padding:.35rem .8rem;border-radius:4px;font-weight:600;font-size:.95rem}
+
+/* Étapes (vraie séquence) */
+.etapes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;counter-reset:etape}
+.etapes li{counter-increment:etape}
+.etapes li::before{content:counter(etape);display:block;font-family:var(--titre);font-weight:700;font-size:3.5rem;line-height:1;color:var(--marque);margin-bottom:.5rem}
+.etapes p{color:var(--gris);margin-top:.5rem}
+
+/* Avis */
+.avis{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.avis blockquote{margin:0;border-left:3px solid var(--jaune);padding-left:1.25rem}
+.avis blockquote p{font-size:1.05rem;color:var(--encre)}
+.avis cite{font-style:normal;font-size:.92rem;color:var(--gris)}
+.lien-avis{display:inline-block;margin-top:2rem;font-weight:600}
+
+/* Photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem}
+.photos figure{margin:0}
+.photos img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:4px}
+.photos figcaption{font-size:.9rem;color:var(--gris);margin-top:.4rem}
+
+/* Devis + infos */
+.devis{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem}
+form{display:grid;gap:1rem}
+.champ{display:grid;gap:.35rem}
+.champ label{font-weight:600;font-size:.95rem;color:var(--encre)}
+.champ input,.champ select,.champ textarea{font:inherit;padding:.75rem .85rem;border:1px solid #aeb7c4;border-radius:4px;background:var(--blanc);color:var(--texte);width:100%}
+.champ textarea{min-height:7.5rem;resize:vertical}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.erreur{color:#b42318;font-size:.9rem;min-height:1.2em;margin:0}
+.rgpd{font-size:.85rem;color:var(--gris);margin:0}
+.infos dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.5rem}
+.infos dt{font-weight:600;color:var(--encre)}
+.infos dd{margin:0}
+.infos h3{margin:2rem 0 .75rem}
+.infos h3:first-child{margin-top:0}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--trait);padding:1rem 0}
+.faq summary{cursor:pointer;font-weight:600;color:var(--encre);font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--titre);font-size:1.6rem;line-height:1;color:var(--marque)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:.75rem 0 0}
+
+/* Pied de page */
+footer{background:var(--encre);color:#c9d1dc;padding:2.5rem 0 6rem;font-size:.92rem}
+footer .contenu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer button{background:none;border:0;color:var(--blanc);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:40rem;border:0;border-radius:6px;padding:2rem;color:var(--texte)}
+dialog::backdrop{background:rgba(20,33,61,.6)}
+dialog h2{font-size:2rem}
+dialog p{font-size:.95rem}
+
+/* Barre d'appel mobile */
+.barre-mobile{display:none}
+
+@media (max-width:860px){
+  .marquage .grille,.deux-col,.devis{grid-template-columns:1fr;gap:2.5rem}
+  .etapes,.avis{grid-template-columns:1fr;gap:2rem}
+  .entete nav{display:none}
+  section{padding:3.25rem 0}
+  .marquage{padding:2.75rem 0 3rem}
+  .barre-mobile{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;box-shadow:0 -2px 10px rgba(20,33,61,.18)}
+  .barre-mobile a{padding:1rem;text-align:center;font-weight:600;text-decoration:none}
+  .barre-mobile .appel{background:var(--jaune);color:var(--encre)}
+  .barre-mobile .ecrire{background:var(--encre);color:var(--blanc)}
+}
+@media (max-width:480px){
+  .duo{grid-template-columns:1fr}
+  .tarifs li{grid-template-columns:1fr}
+  .tarifs .prix{grid-column:1;grid-row:auto;font-size:1.25rem}
+}
+</style>
+</head>
+<body>
+
+<header class="entete">
+  <div class="contenu">
+    <a class="nom" href="#" data-champ="nom"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#prestations">Prestations</a>
+      <a href="#avis">Avis</a>
+      <a href="#devis">Devis</a>
+      <a class="bouton bouton-jaune" data-tel></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="marquage">
+    <div class="contenu grille">
+      <div>
+        <h1 id="titre"></h1>
+        <p class="accroche" data-champ="accroche"></p>
+        <a class="telephone-xl" data-tel data-texte-tel></a>
+        <p class="sous-tel" id="sous-tel"></p>
+        <div class="actions">
+          <a class="bouton bouton-jaune" data-tel>Appeler maintenant</a>
+          <a class="bouton bouton-contour" href="#devis">Demander un devis gratuit</a>
+        </div>
+      </div>
+      <div>
+        <ul class="garanties" id="garanties"></ul>
+        <a class="note" id="note" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="prestations">
+    <div class="contenu">
+      <h2>Prestations et prix</h2>
+      <ul class="tarifs" id="tarifs"></ul>
+      <p class="mention" data-champ="mentionPrix"></p>
+    </div>
+  </section>
+
+  <section class="fond-gris" id="zone">
+    <div class="contenu deux-col">
+      <div>
+        <h2>Zone d'intervention</h2>
+        <p id="zone-texte"></p>
+        <ul class="zones" id="zones"></ul>
+      </div>
+      <div>
+        <h2>Comment ça se passe</h2>
+        <ol class="etapes" id="etapes" style="grid-template-columns:1fr;gap:1.75rem"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="contenu">
+      <h2 id="titre-avis">Ce qu'en disent les clients</h2>
+      <div class="avis" id="liste-avis"></div>
+      <a class="lien-avis" id="lien-avis" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+
+  <section class="fond-gris" id="realisations">
+    <div class="contenu">
+      <h2>Réalisations</h2>
+      <div class="photos" id="photos"></div>
+    </div>
+  </section>
+
+  <section id="devis">
+    <div class="contenu devis">
+      <div>
+        <h2>Demander un devis gratuit</h2>
+        <p>Décrivez votre besoin, je vous rappelle dans la journée. Vous pouvez aussi joindre une photo une fois la conversation ouverte.</p>
+        <form id="formulaire" novalidate>
+          <div class="duo">
+            <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+            <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="duo">
+            <div class="champ"><label for="f-lieu">Quartier ou commune</label><input id="f-lieu" name="lieu" required></div>
+            <div class="champ"><label for="f-type">Type de travaux</label><select id="f-type" name="type"></select></div>
+          </div>
+          <div class="champ"><label for="f-msg">Votre demande</label><textarea id="f-msg" name="message" placeholder="Ex. : fuite sous l'évier depuis hier, l'eau coule en continu."></textarea></div>
+          <p class="erreur" id="erreur" role="alert"></p>
+          <button class="bouton bouton-plein" type="submit" id="envoyer">Envoyer la demande</button>
+          <p class="rgpd" id="rgpd"></p>
+        </form>
+      </div>
+      <aside class="infos">
+        <h3>Contact</h3>
+        <dl id="contact"></dl>
+        <h3>Horaires</h3>
+        <dl id="horaires"></dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="fond-gris faq" id="faq">
+    <div class="contenu">
+      <h2>Questions fréquentes</h2>
+      <div id="liste-faq"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenu">
+    <span id="pied"></span>
+    <button type="button" id="ouvrir-legal">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="titre-legal">
+  <h2 id="titre-legal">Mentions légales</h2>
+  <div id="texte-legal"></div>
+  <form method="dialog"><button class="bouton bouton-plein">Fermer</button></form>
+</dialog>
+
+<nav class="barre-mobile" aria-label="Contact rapide">
+  <a class="appel" data-tel>Appeler</a>
+  <a class="ecrire" href="#devis">Devis gratuit</a>
+</nav>
+
+<script>
+(function(){
+  const C = CLIENT;
+  const $ = s => document.querySelector(s);
+  const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const masquer = sel => { const el = $(sel); if (el) el.hidden = true; };
+  const telLien = "tel:+33" + C.telephone.replace(/\D/g, "").replace(/^0/, "");
+
+  document.documentElement.style.setProperty("--marque", C.couleur || "#1f4e8c");
+  document.title = `${C.nom}, ${C.metier.toLowerCase()} à ${C.ville} ${C.zonePrincipale}`.trim();
+
+  document.querySelectorAll("[data-champ]").forEach(el => { el.textContent = C[el.dataset.champ] || ""; });
+  document.querySelectorAll("[data-tel]").forEach(el => {
+    el.href = telLien;
+    if (el.hasAttribute("data-texte-tel") || !el.textContent.trim()) el.textContent = C.telephone;
+  });
+  document.querySelectorAll("[data-tel]").forEach(el => el.setAttribute("aria-label", "Appeler le " + C.telephone));
+
+  $("#titre").textContent = `${C.metier} à ${C.ville} ${C.zonePrincipale}`.trim();
+  $("#sous-tel").textContent = (C.horaires[0] ? C.horaires[0].join(" : ") : "") + (C.whatsapp ? ". Réponse aussi par WhatsApp." : "");
+
+  if (C.points.length) $("#garanties").innerHTML = C.points.map(p => `<li>${esc(p)}</li>`).join(""); else masquer("#garanties");
+
+  if (C.noteGoogle) {
+    const n = $("#note");
+    n.href = C.lienAvisGoogle;
+    n.innerHTML = `<strong>${esc(C.noteGoogle)} / 5</strong><span>sur Google, ${esc(C.nombreAvis)} avis</span>`;
+    const l = $("#lien-avis");
+    l.href = C.lienAvisGoogle;
+    l.textContent = `Lire les ${C.nombreAvis} avis sur Google`;
+  } else { masquer("#note"); masquer("#lien-avis"); }
+
+  $("#tarifs").innerHTML = C.prestations.map(p => `
+    <li><h3>${esc(p.nom)}</h3>${p.detail ? `<p class="detail">${esc(p.detail)}</p>` : ""}${p.prix ? `<span class="prix">${esc(p.prix)}</span>` : ""}</li>`).join("");
+  if (!C.prestations.some(p => p.prix)) masquer(".mention");
+
+  $("#zone-texte").textContent = `J'interviens à ${C.ville} et dans les communes proches. Vous êtes juste à côté ? Appelez, on trouve une solution.`;
+  $("#zones").innerHTML = C.zones.map(z => `<li>${esc(z)}</li>`).join("");
+  $("#etapes").innerHTML = C.etapes.map(e => `<li><h3>${esc(e.titre)}</h3><p>${esc(e.texte)}</p></li>`).join("");
+
+  if (C.avis.length) {
+    $("#liste-avis").innerHTML = C.avis.map(a => `
+      <blockquote><p>${esc(a.texte)}</p><cite>${esc(a.auteur)}${a.date ? ", " + esc(a.date) : ""}</cite></blockquote>`).join("");
+  } else masquer("#avis");
+
+  if (C.photos.length) {
+    $("#photos").innerHTML = C.photos.map(p => `
+      <figure><img src="${esc(p.src)}" alt="${esc(p.legende)}" loading="lazy"><figcaption>${esc(p.legende)}</figcaption></figure>`).join("");
+  } else masquer("#realisations");
+
+  $("#f-type").innerHTML = C.prestations.map(p => `<option>${esc(p.nom)}</option>`).join("") + "<option>Autre demande</option>";
+  $("#envoyer").textContent = C.whatsapp ? "Envoyer la demande par WhatsApp" : "Envoyer la demande par e-mail";
+  $("#rgpd").textContent = `Vos coordonnées servent uniquement à répondre à votre demande. Elles ne sont ni revendues ni utilisées pour de la publicité. Responsable : ${C.legal.raisonSociale}.`;
+
+  const contact = [
+    ["Téléphone", `<a href="${telLien}">${esc(C.telephone)}</a>`],
+    C.email && ["E-mail", `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`],
+    C.adresse && ["Secteur", esc(C.adresse)]
+  ].filter(Boolean);
+  $("#contact").innerHTML = contact.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+  $("#horaires").innerHTML = C.horaires.map(([j, h]) => `<dt>${esc(j)}</dt><dd>${esc(h)}</dd>`).join("");
+
+  if (C.faq.length) {
+    $("#liste-faq").innerHTML = C.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.r)}</p></details>`).join("");
+  } else masquer("#faq");
+
+  const L = C.legal;
+  $("#pied").textContent = `${C.nom}, ${C.metier.toLowerCase()} à ${C.ville}. SIRET ${L.siret}.`;
+  $("#texte-legal").innerHTML = `
+    <p><strong>Éditeur du site :</strong> ${esc(L.raisonSociale)}, ${esc(L.adresseSiege)}. SIRET ${esc(L.siret)}. Téléphone : ${esc(C.telephone)}. E-mail : ${esc(C.email)}. Directeur de la publication : ${esc(L.raisonSociale.split(",")[0])}.</p>
+    ${L.assurance ? `<p>${esc(L.assurance)}.</p>` : ""}
+    <p><strong>Hébergeur :</strong> ${esc(L.hebergeur)}.</p>
+    <p><strong>Données personnelles :</strong> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et sont conservées au maximum 3 ans. Vous pouvez demander leur consultation ou leur suppression à ${esc(C.email)}. Ce site n'utilise pas de cookies de suivi.</p>
+    ${L.createur ? `<p>${esc(L.createur)}.</p>` : ""}`;
+  $("#ouvrir-legal").addEventListener("click", () => $("#legal").showModal());
+
+  // Données structurées pour Google (fiche entreprise locale)
+  const ld = {
+    "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness",
+    name: C.nom, telephone: "+33" + C.telephone.replace(/\D/g, "").replace(/^0/, ""),
+    email: C.email, address: { "@type": "PostalAddress", addressLocality: C.ville, addressCountry: "FR" },
+    areaServed: C.zones, description: C.accroche
+  };
+  if (C.noteGoogle) ld.aggregateRating = { "@type": "AggregateRating", ratingValue: C.noteGoogle.replace(",", "."), reviewCount: C.nombreAvis };
+  const s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+
+  // Formulaire : prépare un message WhatsApp ou un e-mail, rien n'est stocké sur le site
+  $("#formulaire").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, err = $("#erreur");
+    const nom = f.nom.value.trim(), tel = f.tel.value.trim(), lieu = f.lieu.value.trim();
+    if (!nom || !lieu) { err.textContent = "Indiquez votre nom et votre quartier pour que je puisse vous répondre."; return; }
+    if (tel.replace(/\D/g, "").length < 10) { err.textContent = "Le numéro de téléphone doit contenir 10 chiffres."; f.tel.focus(); return; }
+    err.textContent = "";
+    const texte = `Bonjour, je souhaite un devis.\nNom : ${nom}\nTéléphone : ${tel}\nLieu : ${lieu}\nTravaux : ${f.type.value}\n${f.message.value.trim()}`;
+    const url = C.whatsapp
+      ? `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(texte)}`
+      : `mailto:${C.email}?subject=${encodeURIComponent("Demande de devis : " + f.type.value)}&body=${encodeURIComponent(texte)}`;
+    window.open(url, "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>

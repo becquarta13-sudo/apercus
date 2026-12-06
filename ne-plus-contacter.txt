@@ -1,0 +1,2 @@
+# Adresses et entreprises à ne plus jamais contacter (une par ligne)
+# Inclut les prospects déjà contactés pour les shorts.
