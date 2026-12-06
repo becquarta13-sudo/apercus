@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>La Petite Mercerie, mercerie rue Bernex à Marseille depuis 1905</title>
+<meta name="description" content="Mercerie au 8 rue Bernex, Marseille 1er, depuis 1905 : rubans, boutons, fermetures, laine, broderie et point de croix. Conseil personnalisé.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/600.css">
+<style>
+:root{
+  --bleu:#1d3b5c;
+  --bleu-nuit:#14293f;
+  --fil:#b23a2e;
+  --toile:#f5f6f7;
+  --blanc:#ffffff;
+  --encre:#1b2533;
+  --gris:#5f6b79;
+  --trait:#d8dde3;
+  --titre:"Fraunces", Georgia, serif;
+  --corps:"Karla", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 1.0625rem/1.65 var(--corps)}
+a{color:var(--bleu)}
+:focus-visible{outline:3px solid var(--fil);outline-offset:3px}
+.cadre{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--titre);color:var(--bleu);margin:0;line-height:1.08;font-weight:600}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:1rem}
+p{margin:0 0 1rem;max-width:36em}
+.couture{border:0;border-top:2px dashed var(--fil);margin:0;opacity:.85}
+
+/* Accueil */
+.accueil{background:var(--bleu);color:#e3eaf2;padding:5rem 0 4.5rem}
+.accueil .cadre{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
+.accueil h1{color:var(--blanc);font-size:clamp(3rem,8vw,6rem);letter-spacing:-.01em;font-weight:400}
+.chapeau{font-size:1.2rem;margin:1.5rem 0 2rem;color:#d4deea}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.4rem;font:600 1rem var(--corps);text-decoration:none;border-radius:3px;white-space:nowrap;border:2px solid transparent}
+.btn-fil{background:var(--fil);color:var(--blanc)}
+.btn-fil:hover{background:#962f25}
+.btn-clair{border-color:#c4d1df;color:var(--blanc)}
+.btn-clair:hover{background:rgba(255,255,255,.1)}
+.btn-bleu{background:var(--bleu);color:var(--blanc)}
+.btn-bleu:hover{background:var(--bleu-nuit)}
+
+/* L'étiquette cousue : l'élément signature */
+.etiquette{position:relative;background:var(--blanc);color:var(--encre);padding:2.4rem 2rem 2rem;border-radius:4px;transform:rotate(-2deg);box-shadow:0 18px 40px -22px rgba(0,0,0,.55);justify-self:center;max-width:21rem;text-align:center}
+.etiquette::before{content:"";position:absolute;inset:9px;border:2px dashed var(--fil);border-radius:3px;pointer-events:none}
+.etiquette .oeillet{width:16px;height:16px;border-radius:50%;background:var(--bleu);margin:0 auto 1rem;box-shadow:inset 0 0 0 4px #e9edf1}
+.etiquette .depuis{font-family:var(--titre);font-size:1.1rem;color:var(--gris);margin:0}
+.etiquette .annee{font-family:var(--titre);font-size:4.5rem;line-height:1;color:var(--bleu);margin:.2rem 0 .6rem}
+.etiquette p{margin:0 auto;font-size:1rem}
+
+/* Rayons */
+.rayons{padding:5.5rem 0}
+.rayons .intro{margin-bottom:2.5rem}
+.tiroirs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.tiroir{border:1px solid var(--trait);border-radius:4px;padding:1.5rem 1.5rem 1.25rem;background:var(--toile)}
+.tiroir h3{font-size:1.35rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.6rem}
+.tiroir h3::before{content:"";width:22px;height:8px;border-radius:4px;background:var(--fil);flex:none}
+.tiroir p{margin:0;color:var(--gris);font-size:.98rem}
+.marques{margin-top:2.5rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 1.75rem}
+.marques span{font-family:var(--titre);font-size:1.35rem;color:var(--bleu)}
+.marques small{color:var(--gris);font-size:.95rem;width:100%}
+
+/* La mercière */
+.merciere{background:var(--toile);padding:5.5rem 0}
+.merciere .cadre{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.note{display:flex;align-items:baseline;gap:.6rem;margin:1.5rem 0 0}
+.note strong{font-family:var(--titre);font-size:3rem;color:var(--fil);line-height:1}
+.note span{color:var(--gris)}
+.avis{display:grid;gap:1.75rem}
+.avis blockquote{margin:0;background:var(--blanc);padding:1.5rem 1.75rem;border-left:4px solid var(--fil);border-radius:2px}
+.avis p{font-family:var(--titre);font-size:1.35rem;color:var(--encre);margin:0 0 .6rem}
+.avis cite{font-style:normal;color:var(--gris);font-size:.92rem}
+
+/* Infos */
+.infos{padding:5.5rem 0}
+.infos .cadre{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.adresse{font-family:var(--titre);font-size:1.75rem;color:var(--bleu);line-height:1.25;margin:0 0 1.5rem}
+table{border-collapse:collapse;width:100%;font-size:1rem}
+th,td{text-align:left;padding:.6rem 0;border-bottom:1px solid var(--trait);vertical-align:top}
+th{font-weight:600;color:var(--encre);padding-right:1.5rem;white-space:nowrap}
+td{color:var(--gris)}
+.paiement{margin-top:1.25rem;color:var(--gris);font-size:.98rem}
+
+footer{background:var(--bleu-nuit);color:#b9c6d4;padding:2rem 0 6rem;font-size:.92rem}
+footer .cadre{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer button{background:none;border:0;color:var(--blanc);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:38rem;border:0;padding:2rem;color:var(--encre)}
+dialog::backdrop{background:rgba(20,41,63,.6)}
+dialog h2{font-size:2rem}
+dialog p{font-size:.95rem}
+
+.barre{display:none}
+@media (max-width:860px){
+  .accueil{padding:3.5rem 0}
+  .accueil .cadre,.merciere .cadre,.infos .cadre{grid-template-columns:1fr;gap:2.5rem}
+  .tiroirs{grid-template-columns:1fr 1fr}
+  .rayons,.merciere,.infos{padding:4rem 0}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20}
+  .barre a{padding:1rem;text-align:center;font-weight:600;text-decoration:none}
+  .barre .a{background:var(--fil);color:var(--blanc)}
+  .barre .b{background:var(--blanc);color:var(--bleu);border-top:1px solid var(--trait)}
+}
+@media (max-width:520px){.tiroirs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<main>
+  <section class="accueil">
+    <div class="cadre">
+      <div>
+        <h1>La Petite Mercerie</h1>
+        <p class="chapeau">Toute la mercerie de A à Z, la laine et les ouvrages, au 8 rue Bernex. La boutique est ouverte depuis 1905, et la même mercière vous y accueille depuis plus de 40 ans.</p>
+        <div class="actions">
+          <a class="btn btn-fil" href="tel:+33684934594">Appeler le 06 84 93 45 94</a>
+          <a class="btn btn-clair" href="#infos">Horaires et adresse</a>
+        </div>
+      </div>
+      <div class="etiquette" aria-label="Mercerie depuis 1905">
+        <div class="oeillet" aria-hidden="true"></div>
+        <p class="depuis">Mercerie</p>
+        <p class="annee">1905</p>
+        <p>8 rue Bernex<br>Marseille 1er</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="couture">
+
+  <section class="rayons" id="rayons">
+    <div class="cadre">
+      <div class="intro">
+        <h2>Ce que vous trouverez</h2>
+        <p>Pour une simple fermeture éclair ou pour un ouvrage de plusieurs semaines, tout est sur place, avec les conseils qui vont avec.</p>
+      </div>
+      <div class="tiroirs">
+        <div class="tiroir"><h3>Rubans et dentelles</h3><p>Rubans, dentelles, galons pour finir un vêtement ou décorer un ouvrage.</p></div>
+        <div class="tiroir"><h3>Boutons et pressions</h3><p>Boutons, boutons recouverts, pressions. Pose de pressions et d'œillets sur place.</p></div>
+        <div class="tiroir"><h3>Fermetures éclair</h3><p>Le petit indispensable des retouches et des créations.</p></div>
+        <div class="tiroir"><h3>Laine et tricot</h3><p>Fils à tricoter, laines et aiguilles pour tous les projets.</p></div>
+        <div class="tiroir"><h3>Broderie et point de croix</h3><p>Canevas, fils et perles à broder, catalogues d'ouvrages.</p></div>
+        <div class="tiroir"><h3>Tissus et linge</h3><p>Tissus de mercerie, linge de maison, sacs, peluches et perles.</p></div>
+      </div>
+      <div class="marques">
+        <small>Les marques que connaissent les brodeuses et les tricoteuses :</small>
+        <span>DMC</span><span>Katia</span><span>Mill Hill</span><span>Charm's</span><span>Swarovski</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="merciere" id="avis">
+    <div class="cadre">
+      <div>
+        <h2>Une mercière, pas un rayon</h2>
+        <p>Ici, on vient avec son vêtement, son patron ou son idée, et on repart avec la bonne fourniture. Le conseil personnalisé fait partie de la maison.</p>
+        <p class="note"><strong>4,8</strong><span>sur 5, d'après 85 avis Google</span></p>
+      </div>
+      <div class="avis">
+        <blockquote><p>« Magasin très bien équipé et un service impeccable »</p><cite>Avis client, octobre 2026</cite></blockquote>
+        <blockquote><p>« Une foultitude d'article... j'adore »</p><cite>Avis client</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="cadre">
+      <div>
+        <h2>Nous trouver</h2>
+        <p class="adresse">8 rue Bernex<br>13001 Marseille</p>
+        <div class="actions">
+          <a class="btn btn-bleu" href="https://www.google.com/maps/search/?api=1&query=La+Petite+Mercerie+8+rue+Bernex+13001+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+          <a class="btn btn-fil" href="tel:+33684934594">06 84 93 45 94</a>
+        </div>
+      </div>
+      <div>
+        <table>
+          <caption hidden>Horaires d'ouverture</caption>
+          <tr><th scope="row">Lundi</th><td>15 h – 19 h</td></tr>
+          <tr><th scope="row">Mardi au vendredi</th><td>9 h 30 – 12 h 30 et 15 h – 19 h</td></tr>
+          <tr><th scope="row">Samedi</th><td>9 h 30 – 12 h 30</td></tr>
+          <tr><th scope="row">Dimanche</th><td>Fermé</td></tr>
+        </table>
+        <p class="paiement">Paiement en espèces ou par chèque.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="cadre">
+    <span>La Petite Mercerie, 8 rue Bernex, Marseille 1er. Depuis 1905.</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> [nom de l'exploitante, forme juridique], 8 rue Bernex, 13001 Marseille. SIRET [à compléter]. Téléphone : 06 84 93 45 94.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button class="btn btn-bleu">Fermer</button></form>
+</dialog>
+
+<nav class="barre" aria-label="Contact rapide">
+  <a class="a" href="tel:+33684934594">Appeler</a>
+  <a class="b" href="https://www.google.com/maps/search/?api=1&query=La+Petite+Mercerie+8+rue+Bernex+13001+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"La Petite Mercerie","telephone":"+33684934594","foundingDate":"1905",
+ "address":{"@type":"PostalAddress","streetAddress":"8 rue Bernex","postalCode":"13001","addressLocality":"Marseille","addressCountry":"FR"},
+ "openingHours":["Mo 15:00-19:00","Tu-Fr 09:30-12:30","Tu-Fr 15:00-19:00","Sa 09:30-12:30"],
+ "paymentAccepted":"Cash, Cheque","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"85"}}
+</script>
+</body>
+</html>
