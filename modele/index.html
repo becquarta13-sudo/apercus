@@ -28,6 +28,15 @@ const CLIENT = {
   email: "contact@plomberie-ferrandi.fr",
   adresse: "Marseille 8e",                  // ou adresse complète si atelier ouvert au public
 
+  // Type : "intervention" (artisan qui se déplace) ou "boutique" (clients reçus sur place : salon, garage, restaurant...)
+  type: "intervention",
+  typeSchema: "HomeAndConstructionBusiness", // pour Google : BeautySalon, HairSalon, AutoRepair, Restaurant, LocalBusiness...
+  sourceAvis: "Google",                     // plateforme d'où viennent la note et les avis
+  boutonPrincipal: { texte: "Demander un devis gratuit", lien: "#devis" },  // ex. { texte: "Réserver en ligne", lien: "https://www.planity.com/..." }
+  zoneTitre: "",                            // vide = "Zone d'intervention" ou "Nous trouver" selon le type
+  zoneTexte: "",                            // vide = texte automatique
+  formulaire: { titre: "Demander un devis gratuit", intro: "Décrivez votre besoin, je vous rappelle dans la journée. Vous pouvez aussi joindre une photo une fois la conversation ouverte.", court: "Devis gratuit" },
+
   points: [                                 // 3 ou 4 garanties concrètes, courtes
     "Intervention sous 24 h en semaine",
     "Devis gratuit et écrit avant tous travaux",
@@ -105,6 +114,7 @@ const CLIENT = {
   --corps:"Public Sans", system-ui, sans-serif;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:var(--corps);font-size:1.0625rem;line-height:1.6;color:var(--texte);background:var(--blanc)}
@@ -137,6 +147,8 @@ section{padding:4.5rem 0}
 /* Bandeau principal, façon marquage de camionnette */
 .marquage{background:var(--marque);color:var(--blanc);padding:4rem 0 3.5rem;position:relative;overflow:hidden}
 .marquage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--jaune) 0 18px,var(--encre) 18px 36px)}
+.marquage.boutique::after{display:none}
+.deux-col.seule{grid-template-columns:1fr}
 .marquage .grille{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;align-items:end}
 .marquage h1{color:var(--blanc);font-size:clamp(2.75rem,7vw,5.25rem);font-weight:700;letter-spacing:-.01em}
 .marquage .accroche{font-size:1.2rem;margin:1.25rem 0 2rem;color:#e4ebf5;max-width:30em}
@@ -244,7 +256,7 @@ dialog p{font-size:.95rem}
     <nav aria-label="Navigation principale">
       <a href="#prestations">Prestations</a>
       <a href="#avis">Avis</a>
-      <a href="#devis">Devis</a>
+      <a href="#devis" id="nav-form">Contact</a>
       <a class="bouton bouton-jaune" data-tel></a>
     </nav>
   </div>
@@ -260,7 +272,7 @@ dialog p{font-size:.95rem}
         <p class="sous-tel" id="sous-tel"></p>
         <div class="actions">
           <a class="bouton bouton-jaune" data-tel>Appeler maintenant</a>
-          <a class="bouton bouton-contour" href="#devis">Demander un devis gratuit</a>
+          <a class="bouton bouton-contour" id="bouton-principal" href="#devis"></a>
         </div>
       </div>
       <div>
@@ -281,11 +293,11 @@ dialog p{font-size:.95rem}
   <section class="fond-gris" id="zone">
     <div class="contenu deux-col">
       <div>
-        <h2>Zone d'intervention</h2>
+        <h2 id="zone-titre"></h2>
         <p id="zone-texte"></p>
         <ul class="zones" id="zones"></ul>
       </div>
-      <div>
+      <div id="col-etapes">
         <h2>Comment ça se passe</h2>
         <ol class="etapes" id="etapes" style="grid-template-columns:1fr;gap:1.75rem"></ol>
       </div>
@@ -310,8 +322,8 @@ dialog p{font-size:.95rem}
   <section id="devis">
     <div class="contenu devis">
       <div>
-        <h2>Demander un devis gratuit</h2>
-        <p>Décrivez votre besoin, je vous rappelle dans la journée. Vous pouvez aussi joindre une photo une fois la conversation ouverte.</p>
+        <h2 id="form-titre"></h2>
+        <p id="form-intro"></p>
         <form id="formulaire" novalidate>
           <div class="duo">
             <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
@@ -319,7 +331,7 @@ dialog p{font-size:.95rem}
           </div>
           <div class="duo">
             <div class="champ"><label for="f-lieu">Quartier ou commune</label><input id="f-lieu" name="lieu" required></div>
-            <div class="champ"><label for="f-type">Type de travaux</label><select id="f-type" name="type"></select></div>
+            <div class="champ"><label for="f-type" id="l-type">Type de travaux</label><select id="f-type" name="type"></select></div>
           </div>
           <div class="champ"><label for="f-msg">Votre demande</label><textarea id="f-msg" name="message" placeholder="Ex. : fuite sous l'évier depuis hier, l'eau coule en continu."></textarea></div>
           <p class="erreur" id="erreur" role="alert"></p>
@@ -359,7 +371,7 @@ dialog p{font-size:.95rem}
 
 <nav class="barre-mobile" aria-label="Contact rapide">
   <a class="appel" data-tel>Appeler</a>
-  <a class="ecrire" href="#devis">Devis gratuit</a>
+  <a class="ecrire" href="#devis" id="mobile-form"></a>
 </nav>
 
 <script>
@@ -381,6 +393,26 @@ dialog p{font-size:.95rem}
   document.querySelectorAll("[data-tel]").forEach(el => el.setAttribute("aria-label", "Appeler le " + C.telephone));
 
   $("#titre").textContent = `${C.metier} à ${C.ville} ${C.zonePrincipale}`.trim();
+  const boutique = C.type === "boutique";
+  if (boutique) { $("#l-type").textContent = "Prestation"; $("#f-msg").placeholder = "Ex. : je souhaite un rendez-vous samedi matin."; }
+  if (boutique) $(".marquage").classList.add("boutique");
+  const bp = $("#bouton-principal");
+  bp.textContent = C.boutonPrincipal.texte;
+  bp.href = C.boutonPrincipal.lien;
+  if (/^https?:/.test(C.boutonPrincipal.lien)) { bp.target = "_blank"; bp.rel = "noopener"; }
+  $("#form-titre").textContent = C.formulaire.titre;
+  $("#form-intro").textContent = C.formulaire.intro;
+  $("#mobile-form").textContent = C.formulaire.court;
+  if (!C.whatsapp && !C.email) {
+    masquer("#formulaire");
+    const a = document.createElement("a");
+    a.className = "bouton bouton-plein";
+    a.textContent = C.boutonPrincipal.texte;
+    a.href = C.boutonPrincipal.lien;
+    if (/^https?:/.test(a.href)) { a.target = "_blank"; a.rel = "noopener"; $("#mobile-form").href = C.boutonPrincipal.lien; $("#mobile-form").target = "_blank"; }
+    $("#form-intro").after(a);
+  }
+  $("#zone-titre").textContent = C.zoneTitre || (boutique ? "Nous trouver" : "Zone d'intervention");
   $("#sous-tel").textContent = (C.horaires[0] ? C.horaires[0].join(" : ") : "") + (C.whatsapp ? ". Réponse aussi par WhatsApp." : "");
 
   if (C.points.length) $("#garanties").innerHTML = C.points.map(p => `<li>${esc(p)}</li>`).join(""); else masquer("#garanties");
@@ -388,19 +420,23 @@ dialog p{font-size:.95rem}
   if (C.noteGoogle) {
     const n = $("#note");
     n.href = C.lienAvisGoogle;
-    n.innerHTML = `<strong>${esc(C.noteGoogle)} / 5</strong><span>sur Google, ${esc(C.nombreAvis)} avis</span>`;
+    n.innerHTML = `<strong>${esc(C.noteGoogle)} / 5</strong><span>sur ${esc(C.sourceAvis)}, ${esc(C.nombreAvis)} avis</span>`;
     const l = $("#lien-avis");
     l.href = C.lienAvisGoogle;
-    l.textContent = `Lire les ${C.nombreAvis} avis sur Google`;
+    l.textContent = `Lire les ${C.nombreAvis} avis sur ${C.sourceAvis}`;
   } else { masquer("#note"); masquer("#lien-avis"); }
 
   $("#tarifs").innerHTML = C.prestations.map(p => `
     <li><h3>${esc(p.nom)}</h3>${p.detail ? `<p class="detail">${esc(p.detail)}</p>` : ""}${p.prix ? `<span class="prix">${esc(p.prix)}</span>` : ""}</li>`).join("");
   if (!C.prestations.some(p => p.prix)) masquer(".mention");
 
-  $("#zone-texte").textContent = `J'interviens à ${C.ville} et dans les communes proches. Vous êtes juste à côté ? Appelez, on trouve une solution.`;
-  $("#zones").innerHTML = C.zones.map(z => `<li>${esc(z)}</li>`).join("");
-  $("#etapes").innerHTML = C.etapes.map(e => `<li><h3>${esc(e.titre)}</h3><p>${esc(e.texte)}</p></li>`).join("");
+  $("#zone-texte").textContent = C.zoneTexte || (boutique
+    ? `${C.adresse}.`
+    : `J'interviens à ${C.ville} et dans les communes proches. Vous êtes juste à côté ? Appelez, on trouve une solution.`);
+  if (C.zones.length) $("#zones").innerHTML = C.zones.map(z => `<li>${esc(z)}</li>`).join(""); else masquer("#zones");
+  if (C.etapes.length) {
+    $("#etapes").innerHTML = C.etapes.map(e => `<li><h3>${esc(e.titre)}</h3><p>${esc(e.texte)}</p></li>`).join("");
+  } else { masquer("#col-etapes"); $("#zone .deux-col").classList.add("seule"); }
 
   if (C.avis.length) {
     $("#liste-avis").innerHTML = C.avis.map(a => `
@@ -431,16 +467,16 @@ dialog p{font-size:.95rem}
   const L = C.legal;
   $("#pied").textContent = `${C.nom}, ${C.metier.toLowerCase()} à ${C.ville}. SIRET ${L.siret}.`;
   $("#texte-legal").innerHTML = `
-    <p><strong>Éditeur du site :</strong> ${esc(L.raisonSociale)}, ${esc(L.adresseSiege)}. SIRET ${esc(L.siret)}. Téléphone : ${esc(C.telephone)}. E-mail : ${esc(C.email)}. Directeur de la publication : ${esc(L.raisonSociale.split(",")[0])}.</p>
+    <p><strong>Éditeur du site :</strong> ${esc(L.raisonSociale)}, ${esc(L.adresseSiege)}. SIRET ${esc(L.siret)}. Téléphone : ${esc(C.telephone)}.${C.email ? ` E-mail : ${esc(C.email)}.` : ""} Directeur de la publication : ${esc(L.raisonSociale.split(",")[0])}.</p>
     ${L.assurance ? `<p>${esc(L.assurance)}.</p>` : ""}
     <p><strong>Hébergeur :</strong> ${esc(L.hebergeur)}.</p>
-    <p><strong>Données personnelles :</strong> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et sont conservées au maximum 3 ans. Vous pouvez demander leur consultation ou leur suppression à ${esc(C.email)}. Ce site n'utilise pas de cookies de suivi.</p>
+    <p><strong>Données personnelles :</strong> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et sont conservées au maximum 3 ans. Vous pouvez demander leur consultation ou leur suppression ${C.email ? "à " + esc(C.email) : "par téléphone"}. Ce site n'utilise pas de cookies de suivi.</p>
     ${L.createur ? `<p>${esc(L.createur)}.</p>` : ""}`;
   $("#ouvrir-legal").addEventListener("click", () => $("#legal").showModal());
 
   // Données structurées pour Google (fiche entreprise locale)
   const ld = {
-    "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness",
+    "@context": "https://schema.org", "@type": C.typeSchema || "LocalBusiness",
     name: C.nom, telephone: "+33" + C.telephone.replace(/\D/g, "").replace(/^0/, ""),
     email: C.email, address: { "@type": "PostalAddress", addressLocality: C.ville, addressCountry: "FR" },
     areaServed: C.zones, description: C.accroche
@@ -456,7 +492,7 @@ dialog p{font-size:.95rem}
     if (!nom || !lieu) { err.textContent = "Indiquez votre nom et votre quartier pour que je puisse vous répondre."; return; }
     if (tel.replace(/\D/g, "").length < 10) { err.textContent = "Le numéro de téléphone doit contenir 10 chiffres."; f.tel.focus(); return; }
     err.textContent = "";
-    const texte = `Bonjour, je souhaite un devis.\nNom : ${nom}\nTéléphone : ${tel}\nLieu : ${lieu}\nTravaux : ${f.type.value}\n${f.message.value.trim()}`;
+    const texte = `Bonjour, ${boutique ? "j'ai une demande" : "je souhaite un devis"}.\nNom : ${nom}\nTéléphone : ${tel}\nLieu : ${lieu}\nTravaux : ${f.type.value}\n${f.message.value.trim()}`;
     const url = C.whatsapp
       ? `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(texte)}`
       : `mailto:${C.email}?subject=${encodeURIComponent("Demande de devis : " + f.type.value)}&body=${encodeURIComponent(texte)}`;
