@@ -22,9 +22,11 @@ Remplir une fiche avant de dessiner quoi que ce soit :
 ## 3. S'inspirer de vrais sites du même type (obligatoire)
 - Chercher 2 ou 3 vrais commerces réputés du même secteur (sites, articles, descriptions de boutiques) et noter ce qui les rend uniques : couleurs fétiches, mobilier, objets, ton.
 - Trouver UNE idée graphique tirée du métier, de l'histoire ou de l'époque du prospect (ex. mercerie de 1905 : enseigne peinte et cartes de boutons de la Belle Époque, deux encres bleu et orange ; institut « Ange » : lumière douce).
-- Interdit, car ça fait « site fait par une IA » : grilles de cartes toutes identiques, petits traits ou pastilles décoratives devant les titres, pointillés partout, dégradés et halos sans raison, police par défaut, textes passe-partout (« passion », « excellence », « havre de paix »).
+- Interdit, car ça fait « site fait par une IA » : grilles de cartes toutes identiques, petits traits ou pastilles décoratives devant les titres, pointillés partout, dégradés et halos sans raison, police par défaut ou duo classique « serif de titre + sans-serif de texte » (Inter, Karla, Jost, Fraunces, Cormorant...), mises en page en blocs centrés et en grilles de chiffres, textes passe-partout (« passion », « excellence », « havre de paix »).
 
 ## 4. Dessiner un site sur mesure
+- Polices choisies pour le métier ou l'époque (ex. mercerie : Young Serif + Libre Caslon, comme un prospectus imprimé).
+- Penser la page comme un objet du métier (prospectus, carte des soins, devis, enseigne) plutôt qu'une suite de sections web.
 - Partir de cette fiche, pas du modèle : couleurs, polices et accroche découlent de son identité.
 - S'inspirer des codes des meilleurs sites du secteur (ex. beauté : carte des soins, bouton de réservation partout, avis mis en avant ; artisan : téléphone géant, zone, prix indicatifs).
 - Jamais ses photos sans son accord. Le design doit être beau sans photo.
