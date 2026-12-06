@@ -6,6 +6,8 @@ Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu gén�
 - Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, auto-écoles, coachs, commerces de bouche...). Varier chaque jour.
 - Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
 - Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (vérifier en cherchant le nom + Marseille).
+- Priorité 1 : commerces sans rien de bien en ligne (seulement une fiche Google ou PagesJaunes). Le site change vraiment leur visibilité.
+- Priorité 2 (1 par jour au maximum) : commerces déjà sur une plateforme (Planity, Fresha, Doctolib...). Le site est un complément : une page qui n'est qu'à eux, qui renvoie vers leur réservation.
 - Vérifier `ne-plus-contacter.txt` et `suivi.csv` avant tout.
 
 ## 2. Analyser son identité (le plus important)
@@ -29,6 +31,7 @@ Remplir une fiche avant de dessiner quoi que ce soit :
 
 ## 5. Publier et contacter
 - Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv`.
+- Choisir le message selon le cas : « pas de site » (priorité 1) ou « une page qui n'est qu'à vous » (priorité 2, déjà sur une plateforme).
 - E-mail public disponible : envoyer le message d'approche (2 nouveaux par jour maximum, une seule relance à J+5, mention « répondez stop »).
 - Pas d'e-mail : préparer le SMS pour Augusto.
 - Un « stop » : l'ajouter à `ne-plus-contacter.txt`, ne plus jamais écrire.
