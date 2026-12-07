@@ -4,7 +4,12 @@ Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu gén�
 Augusto ne valide rien : l'agent vérifie lui-même, sérieusement, avant tout envoi.
 
 ## 1. Trouver le prospect
-- Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, commerces de bouche...). Varier chaque jour.
+- Zone TRÈS LARGE (décision d'Augusto, 7 décembre) : Marseille, toute la région (Aix, Aubagne, Salon, Toulon, Avignon, Nîmes, Montpellier, Nice...) et au-delà si besoin. Plus on vise large, plus on a de chances. Tous secteurs. Varier chaque jour.
+- Choisir des commerces qui ont VRAIMENT besoin d'un site et seraient prêts à payer :
+  1. leurs clients comparent avant de venir : rendez-vous, devis ou commande (toiletteur, garage, artisan, traiteur, institut, réparateur...) plutôt qu'un commerce de passage ;
+  2. le gérant soigne déjà son image : il répond aux avis, publie des photos ;
+  3. il n'est pas déjà débordé (pas d'avis « agenda complet », « impossible d'avoir un rendez-vous ») ; un commerce récent, dont les avis datent de moins de 2 ans, est un plus ;
+  4. bonus : ses concurrents proches ont un site et pas lui (le dire dans le message).
 - Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
 - Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre. Pour le vérifier, faire TROIS recherches : « nom + Marseille », « nom + quartier ou rue », et le NUMÉRO DE TÉLÉPHONE seul entre guillemets (un site existant l'affiche presque toujours). Le moindre domaine au nom du commerce = écarter. Leçon du 7 décembre : Run Auto avait un site complet que l'agent n'avait pas vu. Ne jamais cibler un commerce qui a déjà un site correct (juger son rendu réel, pas son texte).
 - Priorité 1 : rien en ligne à part une fiche. Priorité 2 (1 par jour au maximum) : déjà sur une plateforme de réservation.
