@@ -53,6 +53,17 @@ def build(d):
     paras=''.join(f'<p>{x}</p>' for x in d['presente'])
     cpar=''.join(f'<p>{x}</p>' for x in d['cmd'])
     tel=d['tel']; telh='+33'+tel.replace(' ','')[1:]
+    if d.get('adresse'):
+        adresse_bloc=f'''<address>{d['adresse']}<br>{d['cp']} Marseille</address>
+        <p><a class="lien" href="tel:{telh}">{tel}</a></p>
+        <p><a class="lien" href="{maps}" target="_blank" rel="noopener">Voir l'itinéraire</a></p>'''
+        lieu_pied=f"{d['adresse']}, {d['cp']} Marseille"; lieu_legal=lieu_pied
+        barre2=f'<a class="b" href="{maps}" target="_blank" rel="noopener">Itinéraire</a>'
+    else:
+        adresse_bloc=f'''<p style="font-size:18px">Sur commande, par téléphone.</p>
+        <p><a class="lien" href="tel:{telh}">{tel}</a></p>'''
+        lieu_pied=d.get('pied','sur commande'); lieu_legal='[adresse]'
+        barre2=f'<a class="b" href="sms:{telh}">SMS</a>'
     return f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -60,7 +71,7 @@ def build(d):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Aperçu privé, à retirer à la mise en ligne -->
 <meta name="robots" content="noindex">
-<title>{d['nom']}, {d['metier'].lower()} à Marseille {d['arr']}</title>
+<title>{d['nom']}, {d['metier'].lower()}{(' à Marseille '+d['arr']) if d.get('adresse') else ''}</title>
 <meta name="description" content="{d['desc']}">
 {fonts}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lora@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/400.css">
@@ -131,9 +142,7 @@ def build(d):
     <div class="grille">
       <div>
         <h2>Nous trouver</h2>
-        <address>{d['adresse']}<br>{d['cp']} Marseille</address>
-        <p><a class="lien" href="tel:{telh}">{tel}</a></p>
-        <p><a class="lien" href="{maps}" target="_blank" rel="noopener">Voir l'itinéraire</a></p>
+        {adresse_bloc}
         <p class="plus">{d['plus']}</p>
       </div>
       <div>
@@ -146,14 +155,14 @@ def build(d):
 
 <footer>
   <div class="large">
-    <span>{d['nom']}, {d['adresse']}, {d['cp']} Marseille. Photos d'illustration.</span>
+    <span>{d['nom']}, {lieu_pied}. Photos d'illustration.</span>
     <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
   </div>
 </footer>
 
 <dialog id="legal" aria-labelledby="t-legal">
   <h2 id="t-legal">Mentions légales</h2>
-  <p><strong>Éditeur :</strong> {d['nom']}, [forme juridique], {d['adresse']}, {d['cp']} Marseille. SIRET [à compléter]. Téléphone : {tel}.</p>
+  <p><strong>Éditeur :</strong> {d['nom']}, [forme juridique], {lieu_legal}. SIRET [à compléter]. Téléphone : {tel}.</p>
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <p><strong>Photos :</strong> photos d'illustration Unsplash (licence Unsplash), à remplacer par celles de la boutique.</p>
   <p><strong>Notes et avis :</strong> Google.</p>
@@ -164,11 +173,11 @@ def build(d):
 
 <nav class="barre" aria-label="Contact rapide">
   <a class="a" href="tel:{telh}">Appeler</a>
-  <a class="b" href="{maps}" target="_blank" rel="noopener">Itinéraire</a>
+  {barre2}
 </nav>
 
 <script type="application/ld+json">
-{json.dumps({"@context":"https://schema.org","@type":d['schema'],"name":d['nom'],"telephone":telh,"address":{"@type":"PostalAddress","streetAddress":d['adresse'],"postalCode":d['cp'],"addressLocality":"Marseille","addressCountry":"FR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":d['note'].replace(',','.'),"reviewCount":d['nbavis']}},ensure_ascii=False)}
+{json.dumps({"@context":"https://schema.org","@type":d['schema'],"name":d['nom'],"telephone":telh,**({"address":{"@type":"PostalAddress","streetAddress":d['adresse'],"postalCode":d['cp'],"addressLocality":"Marseille","addressCountry":"FR"}} if d.get('adresse') else {}),"aggregateRating":{"@type":"AggregateRating","ratingValue":d['note'].replace(',','.'),"reviewCount":d['nbavis']}},ensure_ascii=False)}
 </script>
 </body>
 </html>

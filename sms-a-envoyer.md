@@ -47,3 +47,30 @@ Texte :
 Texte :
 > Bonjour Monsieur Manukyan, je m'appelle Auguste, j'habite à Marseille et je crée des sites pour les commerces du coin. Votre atelier a 4,9/5 sur 73 avis Google, mais pas de site : les gens qui cherchent un double de clé dans le 5e ne voient de vous qu'une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/manukyan-cles-cordonnerie/ . S'il vous plaît, il peut être en ligne sous 7 jours pour 249 €, une seule fois, et il vous appartient. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Pawfection (toilettage chiens et chats, Marseille 12e)
+- Numéro : 06 16 42 57 47
+- Meilleur moment : jeudi 10 décembre vers 9 h 30 (ouvert lun, mar, jeu, ven 9 h – 18 h, sam 9 h – 17 h ; fermé le mercredi)
+- Vérifié sur Google Maps le 7 décembre : ouvert, aucun site.
+- Aperçu : https://becquarta13-sudo.github.io/apercus/pawfection/
+
+Texte :
+> Bonjour, je m'appelle Auguste, j'habite à Marseille et je crée des sites pour les commerces du coin. Pawfection a 4,9/5 sur 219 avis Google, et vous répondez à chacun : ça se voit que vous tenez à votre image. Mais sans site, les gens qui cherchent un toiletteur ne voient de vous qu'une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/pawfection/ . S'il vous plaît, il peut être en ligne sous 7 jours pour 249 €, une seule fois, et il vous appartient. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
+## Mh Auto 13 (garage, 10 rue Meissonier, Marseille 4e)
+- Numéro : 07 83 52 62 76
+- Meilleur moment : jeudi 10 décembre vers 10 h (ouvert lun–ven 7 h 30 – 19 h, sam 7 h 30 – 16 h)
+- Vérifié sur Google Maps le 7 décembre : ouvert, aucun site.
+- Aperçu : https://becquarta13-sudo.github.io/apercus/mh-auto-13/
+
+Texte :
+> Bonjour Mohamed, je m'appelle Auguste, j'habite à Marseille et je crée des sites pour les commerces du coin. Mh Auto 13 a 4,9/5 sur 53 avis Google, vos clients parlent d'un garagiste honnête aux prix justes. Mais sans site, ceux qui comparent les garages du 4e ne voient de vous qu'une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/mh-auto-13/ . S'il vous plaît, il peut être en ligne sous 7 jours pour 249 €, une seule fois, et il vous appartient. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
+## Royale Paëlla (traiteur paëlla sur commande, secteur Salon-de-Provence)
+- Numéro : 06 28 62 47 86
+- Meilleur moment : jeudi 10 décembre vers 11 h (commandes 11 h – 22 h tous les jours)
+- Vérifié sur Google Maps le 7 décembre : actif, aucun site. Tous les traiteurs paëlla voisins sur Google Maps ont un site.
+- Aperçu : https://becquarta13-sudo.github.io/apercus/royale-paella/
+
+Texte :
+> Bonjour, je m'appelle Auguste et je crée des sites pour les commerces de la région. Royale Paëlla a 5/5 sur 50 avis Google, mais quand on cherche un traiteur paëlla, tous vos concurrents ont un site et vous seulement une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/royale-paella/ . S'il vous plaît, il peut être en ligne sous 7 jours pour 249 €, une seule fois, et il vous appartient. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
