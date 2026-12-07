@@ -1,5 +1,6 @@
 import re, json, sys, html
-EX=open('__import__('os').path.join(__import__('os').path.dirname(__file__),'..','exemple-boulangerie','index.html')').read()
+import os
+EX=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','exemple-boulangerie','index.html')).read()
 CSS=EX[EX.index('<style>')+7:EX.index('</style>')]
 U='https://images.unsplash.com/'
 def img(i,w): return f'{U}{i}?w={w}&q=80&fm=jpg'
