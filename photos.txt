@@ -1,0 +1,30 @@
+# Photos d ambiance libres (Unsplash), à utiliser directement par leur URL dans le HTML (src="URL").
+# Jamais présentées comme les photos du commerce. Pour en trouver d autres : unsplash.com/s/photos/<métier>?license=free
+photos/boulangerie/pains-papier.jpg https://images.unsplash.com/photo-1599819055803-717bba43890f?w=1600&q=80&fm=jpg
+photos/boulangerie/pains-vitrine.jpg https://images.unsplash.com/photo-1620830958756-46335282c574?w=1600&q=80&fm=jpg
+photos/boulangerie/boulanger-boutique.jpg https://images.unsplash.com/photo-1504128668912-f893e6606db6?w=1600&q=80&fm=jpg
+photos/boulangerie/pains-gros-plan.jpg https://images.unsplash.com/photo-1567752588693-ad10a647c5a3?w=1600&q=80&fm=jpg
+photos/boulangerie/etal-pains.jpg https://images.unsplash.com/photo-1536782896453-61d09f3aaf3e?w=1600&q=80&fm=jpg
+photos/boulangerie/boulangerie-pleine.jpg https://images.unsplash.com/photo-1738898326912-83ec04de4ccf?w=1600&q=80&fm=jpg
+photos/boulangerie/viennoiseries.jpg https://images.unsplash.com/photo-1767379755386-1b213fb63c07?w=1600&q=80&fm=jpg
+photos/boulangerie/pain-papier-blanc.jpg https://images.unsplash.com/photo-1585219644804-af713376a976?w=1600&q=80&fm=jpg
+photos/garage/outils-noirs.jpg https://images.unsplash.com/photo-1570129476815-ba368ac77013?w=1600&q=80&fm=jpg
+photos/garage/mur-atelier.jpg https://images.unsplash.com/photo-1760310936486-4dd450aab2a8?w=1600&q=80&fm=jpg
+photos/garage/mecanicien.jpg https://images.unsplash.com/photo-1676018366904-c083ed678e60?w=1600&q=80&fm=jpg
+photos/garage/pneu-cle.jpg https://images.unsplash.com/photo-1702146713922-613313be011d?w=1600&q=80&fm=jpg
+photos/garage/outils-huile.jpg https://images.unsplash.com/photo-1762604462421-fff920b0c418?w=1600&q=80&fm=jpg
+photos/garage/voiture-pont.jpg https://images.unsplash.com/photo-1723099971299-3789db53604c?w=1600&q=80&fm=jpg
+photos/cordonnerie/cordonnier-stand.jpg https://images.unsplash.com/photo-1777904257871-13b96905467e?w=1600&q=80&fm=jpg
+photos/cordonnerie/atelier-outils.jpg https://images.unsplash.com/photo-1759662232622-6c0754a379f4?w=1600&q=80&fm=jpg
+photos/cordonnerie/vieil-artisan.jpg https://images.unsplash.com/photo-1780929667642-ec9e09a320be?w=1600&q=80&fm=jpg
+photos/cles/trousseau-bois.jpg https://images.unsplash.com/photo-1643804926339-e94f0a655185?w=1600&q=80&fm=jpg
+photos/cles/cles-crochet.jpg https://images.unsplash.com/photo-1685886069739-c1b96bba7953?w=1600&q=80&fm=jpg
+photos/cles/cle-serrure.jpg https://images.unsplash.com/photo-1609770231080-e321deccc34c?w=1600&q=80&fm=jpg
+photos/barbier/fauteuil-briques.jpg https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600&q=80&fm=jpg
+photos/barbier/barbier-tablier.jpg https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1600&q=80&fm=jpg
+photos/barbier/outils-ardoise.jpg https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1600&q=80&fm=jpg
+photos/barbier/coupe-ciseaux.jpg https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1600&q=80&fm=jpg
+photos/coiffure/coupe-femme.jpg https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=1600&q=80&fm=jpg
+photos/coiffure/brushing.jpg https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1600&q=80&fm=jpg
+photos/coiffure/salon-interieur.jpg https://images.unsplash.com/photo-1781450090585-1a511b7066d9?w=1600&q=80&fm=jpg
+photos/coiffure/cape-noire.jpg https://images.unsplash.com/photo-1761839256791-6a93f89fb8b0?w=1600&q=80&fm=jpg
