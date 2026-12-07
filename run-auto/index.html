@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Run Auto, garage indépendant, 52 bd de Roux, Marseille 4e</title>
+<meta name="description" content="Run Auto, mécanicien auto indépendant au 52 boulevard de Roux, Marseille 4e, depuis 2012 : entretien, révision, freinage, embrayage, distribution, diagnostic. 4,7 sur 5 sur idGarages.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/600.css">
+<style>
+:root{
+  --bleu:#16304d;      /* bleu de travail */
+  --bleu-2:#0f2238;
+  --carbone:#f4e7ae;   /* double carbone jaune de l'ordre de réparation */
+  --carbone-2:#e8d88f;
+  --atelier:#ebe6da;
+  --encre:#1d2430;
+  --gris:#5d6470;
+  --tampon:#c0392b;
+  --titre:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --machine:"IBM Plex Mono", ui-monospace, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--atelier);color:var(--encre);font:400 1rem/1.7 var(--machine)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tampon);outline-offset:3px}
+
+/* L'enseigne */
+.enseigne{background:var(--bleu);color:#fff;position:relative;overflow:hidden}
+.enseigne::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;
+  background:repeating-linear-gradient(-45deg,var(--carbone) 0 14px,var(--bleu-2) 14px 28px)}
+.enseigne .dedans{max-width:74rem;margin:0 auto;padding:4rem 1.5rem 5rem;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.surtitre{font-family:var(--titre);font-weight:500;text-transform:uppercase;letter-spacing:.22em;font-size:1rem;color:var(--carbone);margin:0 0 .4rem}
+h1{font-family:var(--titre);font-weight:800;text-transform:uppercase;font-size:clamp(5rem,15vw,11rem);line-height:.82;margin:0;letter-spacing:-.01em}
+.adresse-tete{font-family:var(--titre);font-size:1.5rem;font-weight:500;margin:1.2rem 0 0;color:#cfd8e3}
+.accroche{max-width:30em;margin:1.6rem 0 2rem;color:#dfe5ec}
+.boutons{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.tel{display:inline-block;background:var(--carbone);color:var(--bleu);text-decoration:none;font-family:var(--titre);font-weight:700;font-size:2rem;padding:.35rem 1.2rem;letter-spacing:.02em}
+.tel:hover{background:#fff}
+.lien-clair{color:#fff;font-family:var(--titre);font-size:1.25rem;text-underline-offset:4px}
+
+/* Le bon jaune : les notes idGarages */
+.bon{background:var(--carbone);color:var(--encre);padding:1.6rem 1.6rem 1.3rem;transform:rotate(1.6deg);box-shadow:0 24px 40px -22px rgba(0,0,0,.7);position:relative}
+.bon::before{content:"";position:absolute;left:0;right:0;top:-9px;height:9px;
+  background:radial-gradient(circle at 7px 0,transparent 6px,var(--carbone) 6.5px) 0 0/14px 9px repeat-x}
+.bon h2{font-family:var(--titre);font-weight:700;text-transform:uppercase;font-size:1.25rem;letter-spacing:.08em;margin:0;border-bottom:2px solid var(--encre);padding-bottom:.4rem;display:flex;justify-content:space-between;gap:1rem}
+.bon h2 span{font-weight:500}
+.bon ul{list-style:none;margin:.8rem 0 0;padding:0;font-size:.95rem}
+.bon li{display:flex;justify-content:space-between;gap:1rem;padding:.38rem 0;border-bottom:1px dashed rgba(29,36,48,.35)}
+.bon li b{font-weight:600}
+.case{display:inline-block;width:1.05rem;height:1.05rem;border:1.5px solid var(--encre);margin-right:.55rem;vertical-align:-.15rem;position:relative}
+.case::after{content:"";position:absolute;left:.3rem;top:0;width:.32rem;height:.68rem;border:solid var(--tampon);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
+.total{display:flex;align-items:baseline;justify-content:space-between;margin-top:1rem}
+.total strong{font-family:var(--titre);font-weight:800;font-size:3.4rem;line-height:1}
+.total small{color:var(--gris);font-size:.82rem;text-align:right}
+.tampon{position:absolute;left:44%;bottom:1.4rem;border:3px solid var(--tampon);color:var(--tampon);font-family:var(--titre);font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.15rem .6rem;transform:rotate(-12deg);opacity:.85;font-size:1.05rem;line-height:1.15;text-align:center}
+
+/* Le corps : un formulaire d'atelier */
+main{max-width:74rem;margin:0 auto;padding:4rem 1.5rem 3rem}
+.rubrique{display:grid;grid-template-columns:16rem 1fr;gap:2.5rem;padding:3rem 0;border-top:3px solid var(--encre)}
+.rubrique:first-child{border-top:0;padding-top:0}
+.rubrique h2{font-family:var(--titre);font-weight:800;text-transform:uppercase;font-size:2.6rem;line-height:.95;margin:0;color:var(--bleu)}
+.rubrique h2 small{display:block;font-family:var(--machine);font-weight:400;text-transform:none;font-size:.9rem;color:var(--gris);margin-top:.7rem;line-height:1.5}
+
+.travaux{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--encre);background:#f7f4ec}
+.colonne{padding:1.2rem 1.3rem;border-right:2px solid var(--encre)}
+.colonne:last-child{border-right:0}
+.colonne h3{font-family:var(--titre);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:1.15rem;margin:0 0 .6rem;color:var(--bleu)}
+.colonne ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.colonne li{padding:.28rem 0;border-bottom:1px solid #d8d2c3}
+.colonne li:last-child{border-bottom:0}
+.colonne li::before{content:"";display:inline-block;width:.7rem;height:.7rem;border:1.5px solid var(--encre);margin-right:.55rem}
+.devis{margin:1.2rem 0 0;font-size:.95rem;color:var(--gris)}
+.devis a{color:var(--bleu);font-weight:600}
+
+.atelier p{margin:0 0 1rem;max-width:40rem}
+.citation-maison{font-family:var(--titre);font-weight:500;font-size:1.65rem;line-height:1.3;color:var(--bleu);border-left:6px solid var(--carbone-2);padding-left:1.1rem;margin:0 0 1.4rem;max-width:36rem}
+.source{font-size:.82rem;color:var(--gris)}
+
+.avis{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.avis figure{margin:0;background:#f7f4ec;border:2px solid var(--encre);padding:1.2rem 1.3rem}
+.avis blockquote{margin:0;font-family:var(--titre);font-weight:500;font-size:1.45rem;line-height:1.25}
+.avis figcaption{margin-top:.7rem;font-size:.82rem;color:var(--gris)}
+
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.grand-tel{font-family:var(--titre);font-weight:800;font-size:clamp(2.6rem,6vw,4.2rem);line-height:1;color:var(--bleu);text-decoration:none;display:inline-block;margin:.2rem 0 .8rem}
+.horaires{width:100%;border-collapse:collapse;font-size:.95rem}
+.horaires td{padding:.45rem 0;border-bottom:1px dashed #b9b2a3}
+.horaires td+td{text-align:right;white-space:nowrap}
+
+footer{background:var(--bleu-2);color:#b8c2cf;font-size:.85rem}
+footer .dedans{max-width:74rem;margin:0 auto;padding:1.6rem 1.5rem 6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer button{background:none;border:0;font:inherit;color:#fff;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:38rem;border:0;padding:2rem;background:var(--atelier);color:var(--encre);font-size:.9rem}
+dialog::backdrop{background:rgba(15,34,56,.6)}
+dialog h2{font-family:var(--titre);text-transform:uppercase;color:var(--bleu)}
+dialog button{background:var(--bleu);color:#fff;border:0;padding:.6rem 1.1rem;font:inherit;cursor:pointer}
+
+.barre{display:none}
+@media (max-width:880px){
+  .enseigne .dedans{grid-template-columns:1fr;padding:3rem 1.25rem 4rem;gap:2.5rem}
+  .bon{transform:none}
+  .rubrique{grid-template-columns:1fr;gap:1.25rem;padding:2.4rem 0}
+  .travaux{grid-template-columns:1fr}
+  .colonne{border-right:0;border-bottom:2px solid var(--encre)}
+  .colonne:last-child{border-bottom:0}
+  .avis,.venir{grid-template-columns:1fr}
+  main{padding:3rem 1.25rem 2rem}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;font-family:var(--titre);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem}
+  .barre a{padding:.95rem;text-align:center;text-decoration:none}
+  .barre .a{background:var(--carbone);color:var(--bleu)}
+  .barre .b{background:var(--bleu);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="enseigne">
+  <div class="dedans">
+    <div>
+      <p class="surtitre">Garage indépendant · depuis 2012</p>
+      <h1>Run<br>Auto</h1>
+      <p class="adresse-tete">52 boulevard de Roux, Marseille 4e</p>
+      <p class="accroche">Entretien, révision, freinage, embrayage, distribution, diagnostic électronique. Un artisan mécanicien, un devis respecté, une réparation faite dans les temps.</p>
+      <div class="boutons">
+        <a class="tel" href="tel:+33618318915">06 18 31 89 15</a>
+        <a class="lien-clair" href="#venir">Horaires et accès</a>
+      </div>
+    </div>
+
+    <aside class="bon" aria-label="Notes des clients sur idGarages">
+      <h2>Contrôle client <span>idGarages</span></h2>
+      <ul>
+        <li><span><i class="case"></i>Délai</span><b>5,0</b></li>
+        <li><span><i class="case"></i>Accueil</span><b>5,0</b></li>
+        <li><span><i class="case"></i>Qualité des travaux</span><b>5,0</b></li>
+        <li><span><i class="case"></i>Délai de restitution</span><b>5,0</b></li>
+        <li><span><i class="case"></i>Respect du devis</span><b>5,0</b></li>
+        <li><span><i class="case"></i>Explications</span><b>5,0</b></li>
+      </ul>
+      <div class="tampon">Garage<br>Confiance</div>
+      <div class="total"><strong>4,7/5</strong><small>note globale<br>sur 69 avis</small></div>
+    </aside>
+  </div>
+</header>
+
+<main>
+  <section class="rubrique">
+    <h2>Travaux<small>Ce que l'atelier prend en charge. Le prix se donne sur devis.</small></h2>
+    <div>
+      <div class="travaux">
+        <div class="colonne">
+          <h3>Entretien</h3>
+          <ul>
+            <li>Révision et vidange</li>
+            <li>Diagnostic électronique</li>
+            <li>Check-up sécurité</li>
+            <li>Liquide de frein</li>
+            <li>Liquide de refroidissement</li>
+            <li>Bougies</li>
+            <li>Filtre d'habitacle</li>
+          </ul>
+        </div>
+        <div class="colonne">
+          <h3>Mécanique</h3>
+          <ul>
+            <li>Freinage</li>
+            <li>Embrayage</li>
+            <li>Courroie de distribution</li>
+            <li>Courroie d'accessoires</li>
+            <li>Amortisseurs</li>
+            <li>Échappement, vanne EGR</li>
+            <li>Injecteurs</li>
+          </ul>
+        </div>
+        <div class="colonne">
+          <h3>Électricité</h3>
+          <ul>
+            <li>Batterie</li>
+            <li>Alternateur</li>
+            <li>Démarreur</li>
+          </ul>
+          <h3 style="margin-top:1.2rem">Et aussi</h3>
+          <ul>
+            <li>Cardans</li>
+            <li>Rétroviseurs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="devis">Pour un devis, le plus simple est d'appeler : <a href="tel:+33618318915">06 18 31 89 15</a>.</p>
+    </div>
+  </section>
+
+  <section class="rubrique atelier">
+    <h2>L'atelier<small>Boulevard de Roux, dans le 4e</small></h2>
+    <div>
+      <p class="citation-maison">« Mécanicien auto, artisan indépendant, nous faisons au mieux pour vous proposer un service mécanique satisfaisant. »</p>
+      <p>Run Auto est installé au 52 boulevard de Roux depuis 2012 : un garage indépendant, sans enseigne nationale, tenu par un artisan mécanicien.</p>
+      <p>Sur idGarages, les clients lui donnent la note maximale sur chacun des six critères, de l'accueil au respect du devis.</p>
+    </div>
+  </section>
+
+  <section class="rubrique">
+    <h2>Avis<small>Ce que les clients en disent, mot pour mot</small></h2>
+    <div class="avis">
+      <figure><blockquote>« Vous pouvez y aller les yeux fermés 👌. Garage professionnel. »</blockquote><figcaption>Jeremy C., juillet 2026, 5/5</figcaption></figure>
+      <figure><blockquote>« Service au top et très bonne prise en charge de la voiture »</blockquote><figcaption>Alexandre M., novembre 2026, 5/5</figcaption></figure>
+      <figure><blockquote>« Ponctuel, réparation effectuée et dans les temps. »</blockquote><figcaption>Arnaud J., juillet 2026, 5/5</figcaption></figure>
+      <figure><blockquote>« Bon accueil, respect du devis. »</blockquote><figcaption>Naouel L., juin 2026, 5/5</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="rubrique" id="venir">
+    <h2>Venir<small>Au 52 boulevard de Roux</small></h2>
+    <div class="venir">
+      <div>
+        <a class="grand-tel" href="tel:+33618318915">06 18 31 89 15</a>
+        <p style="margin:0 0 1rem">52 boulevard de Roux<br>13004 Marseille</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Run+Auto+52+boulevard+de+Roux+13004+Marseille" target="_blank" rel="noopener" style="color:var(--bleu);font-weight:600">Voir l'itinéraire</a>
+      </div>
+      <table class="horaires">
+        <tr><td>Lundi au vendredi</td><td>9 h – 12 h · 14 h – 19 h</td></tr>
+        <tr><td>Samedi</td><td>fermé</td></tr>
+        <tr><td>Dimanche</td><td>fermé</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="dedans">
+    <span>Run Auto, mécanique automobile, 52 boulevard de Roux, 13004 Marseille.</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> [nom de l'exploitant], entrepreneur individuel, 52 boulevard de Roux, 13004 Marseille. SIRET [à compléter]. Téléphone : 06 18 31 89 15.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Notes et avis : idGarages. Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="barre" aria-label="Contact rapide">
+  <a class="a" href="tel:+33618318915">Appeler</a>
+  <a class="b" href="https://www.google.com/maps/search/?api=1&query=Run+Auto+52+boulevard+de+Roux+13004+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Run Auto","telephone":"+33618318915","foundingDate":"2012",
+ "address":{"@type":"PostalAddress","streetAddress":"52 boulevard de Roux","postalCode":"13004","addressLocality":"Marseille","addressCountry":"FR"},
+ "openingHours":["Mo-Fr 09:00-12:00","Mo-Fr 14:00-19:00"]}
+</script>
+</body>
+</html>

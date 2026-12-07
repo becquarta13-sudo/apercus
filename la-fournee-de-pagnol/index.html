@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>La Fournée de Pagnol, boulangerie-pâtisserie aux Camoins, Marseille 11e</title>
+<meta name="description" content="La Fournée de Pagnol, boulangerie-pâtisserie au 8 boulevard Notre Dame, Les Camoins, Marseille 11e : pains, pain bio et d'épeautre, viennoiseries pur beurre, pâtisseries, pièces montées sur commande, traiteur. Parking devant, terrasse.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gloock@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5/600.css">
+<style>
+:root{
+  --kraft:#d3b383;
+  --kraft-clair:#ead7b4;
+  --kraft-fonce:#b8935f;
+  --encre:#1f3a73;     /* l'encre bleue du sac à pain */
+  --encre-2:#162b57;
+  --croute:#b5622a;
+  --texte:#2b2620;
+  --gris:#6a5d4b;
+  --titre:"Gloock", Georgia, serif;
+  --corps:"Figtree", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--texte);font:400 1.05rem/1.7 var(--corps);
+  background-color:var(--kraft-clair);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--croute);outline-offset:3px}
+
+/* Le sac à pain : kraft imprimé à une encre */
+.sac{background-color:var(--kraft);background-image:inherit;position:relative;border-bottom:1px solid var(--kraft-fonce)}
+.sac::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;
+  background:linear-gradient(135deg,var(--kraft) 6px,transparent 0) 0 0/12px 12px repeat-x,
+             linear-gradient(225deg,var(--kraft) 6px,transparent 0) 0 0/12px 12px repeat-x}
+.sac .dedans{max-width:70rem;margin:0 auto;padding:3.2rem 1.5rem 4.5rem;display:grid;grid-template-columns:1fr 15rem;gap:2.5rem;align-items:center}
+.cartouche{border:2px solid var(--encre);padding:2.2rem 2rem 2rem;position:relative;color:var(--encre)}
+.cartouche::before{content:"";position:absolute;inset:6px;border:1px solid var(--encre);pointer-events:none}
+.metier{font-weight:600;text-transform:uppercase;letter-spacing:.24em;font-size:.82rem;margin:0 0 .8rem}
+h1{font-family:var(--titre);font-weight:400;font-size:clamp(2.8rem,7.5vw,5.8rem);line-height:.98;margin:0}
+h1 em{font-style:normal;display:block;font-size:.55em;margin-bottom:.15em}
+.quartier{font-family:var(--titre);font-size:1.35rem;margin:1rem 0 0}
+.phrase{max-width:32rem;margin:1.4rem 0 1.6rem;color:var(--texte)}
+.boutons{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center}
+.appel{background:var(--encre);color:var(--kraft-clair);text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:999px}
+.appel:hover{background:var(--encre-2)}
+.discret{color:var(--encre);font-weight:600;text-underline-offset:4px}
+.sceau{width:15rem;height:15rem;color:var(--encre);transform:rotate(-8deg)}
+
+/* Le comptoir */
+main{max-width:70rem;margin:0 auto;padding:4.5rem 1.5rem 2rem}
+h2{font-family:var(--titre);font-weight:400;color:var(--encre);font-size:clamp(2rem,4vw,2.9rem);line-height:1.05;margin:0 0 .4rem}
+.chapeau{color:var(--gris);margin:0 0 2rem;max-width:36rem}
+.vitrine{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem}
+.plateau{background:#f5ead3;border-radius:22px;padding:1.6rem 1.8rem}
+.plateau h3{font-family:var(--titre);font-weight:400;font-size:1.55rem;color:var(--encre);margin:0 0 .6rem}
+.plateau p{margin:0 0 .7rem}
+.plateau .etiq{display:inline-block;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--croute);margin-bottom:.4rem}
+.grand{grid-row:span 2;background:var(--encre);color:var(--kraft-clair);display:flex;flex-direction:column}
+.grand .avis-cite{margin-top:auto;padding-top:1.4rem;color:#e9dcbf;font-size:.98rem}
+.grand .avis-cite b{font-family:var(--titre);font-weight:400;color:#fff;font-size:1.2rem}
+.grand h3{color:#fff;font-size:2.1rem}
+.grand ul{list-style:none;margin:1rem 0 0;padding:0}
+.grand li{padding:.7rem 0;border-top:1px solid rgba(234,215,180,.3);display:flex;justify-content:space-between;gap:1rem}
+.grand li span{color:#c9b890;font-size:.95rem;text-align:right}
+.cites{margin:2.2rem 0 0;padding:1.4rem 1.6rem;border:2px dashed var(--kraft-fonce);border-radius:22px}
+.cites b{font-family:var(--titre);font-weight:400;color:var(--encre);font-size:1.25rem}
+
+.services{display:flex;flex-wrap:wrap;gap:.7rem;margin:0;padding:0;list-style:none}
+.services li{background:#f5ead3;border:1.5px solid var(--encre);color:var(--encre);border-radius:999px;padding:.45rem 1rem;font-weight:600;font-size:.95rem}
+
+.avis{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.avis figure{margin:0;background:#f5ead3;border-radius:22px;padding:1.5rem 1.6rem}
+.avis blockquote{margin:0;font-family:var(--titre);font-size:1.5rem;line-height:1.3;color:var(--encre)}
+.avis figcaption{margin-top:.6rem;color:var(--gris);font-size:.9rem}
+.note{display:flex;align-items:baseline;gap:.8rem;margin:1rem 0 1.6rem}
+.note strong{font-family:var(--titre);font-weight:400;font-size:3.4rem;color:var(--croute);line-height:1}
+
+.bloc{padding:3.5rem 0;border-top:1.5px solid var(--kraft-fonce)}
+.bloc:first-child{border-top:0;padding-top:0}
+
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.adresse{font-family:var(--titre);font-size:1.9rem;line-height:1.2;color:var(--encre);margin:0 0 .8rem}
+.heures{background:#f5ead3;border-radius:22px;padding:1.5rem 1.7rem}
+.heures p{margin:0 0 .4rem}
+.heures strong{font-family:var(--titre);font-weight:400;font-size:1.6rem;color:var(--encre)}
+
+footer{background:var(--encre-2);color:#c8c0ad;font-size:.9rem;margin-top:3rem}
+footer .dedans{max-width:70rem;margin:0 auto;padding:1.6rem 1.5rem 6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer button{background:none;border:0;font:inherit;color:#fff;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:38rem;border:0;border-radius:18px;padding:2rem;background:#f5ead3;color:var(--texte);font-size:.95rem}
+dialog::backdrop{background:rgba(22,43,87,.6)}
+dialog h2{font-size:1.8rem}
+dialog button{background:var(--encre);color:#fff;border:0;border-radius:999px;padding:.6rem 1.2rem;font:inherit;cursor:pointer}
+
+.barre{display:none}
+@media (max-width:860px){
+  .sac .dedans{grid-template-columns:1fr;padding:2rem 1.25rem 3.5rem;gap:1rem}
+  .cartouche{padding:1.6rem 1.3rem}
+  .sceau{width:7.5rem;height:7.5rem;order:-1;justify-self:end;margin-bottom:-.5rem}
+  .vitrine,.avis,.venir{grid-template-columns:1fr}
+  .grand{grid-row:auto}
+  main{padding:3rem 1.25rem 1rem}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;font-weight:600}
+  .barre a{padding:1rem;text-align:center;text-decoration:none}
+  .barre .a{background:var(--croute);color:#fff}
+  .barre .b{background:var(--encre);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="sac">
+  <div class="dedans">
+    <div class="cartouche">
+      <p class="metier">Boulangerie · Pâtisserie · Traiteur</p>
+      <h1><em>La Fournée</em>de Pagnol</h1>
+      <p class="quartier">8 boulevard Notre Dame, aux Camoins</p>
+      <p class="phrase">Le pain du matin, les viennoiseries pur beurre, les gâteaux sur commande, et un café en terrasse. Avec le parking juste devant.</p>
+      <div class="boutons">
+        <a class="appel" href="tel:+33491894599">Appeler : 04 91 89 45 99</a>
+        <a class="discret" href="#venir">Horaires et accès</a>
+      </div>
+    </div>
+    <svg class="sceau" viewBox="0 0 200 200" aria-hidden="true">
+      <defs><path id="rond" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs>
+      <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width="1"/>
+      <text font-family="Figtree, sans-serif" font-weight="600" font-size="14" fill="currentColor"><textPath href="#rond" textLength="460" lengthAdjust="spacing">LES CAMOINS · MARSEILLE 11e · LES CAMOINS · MARSEILLE 11e ·</textPath></text>
+      <text x="100" y="98" text-anchor="middle" font-family="Gloock, serif" font-size="22" fill="currentColor">dès</text>
+      <text x="100" y="140" text-anchor="middle" font-family="Gloock, serif" font-size="50" fill="currentColor">6 h</text>
+      <g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M100 52v22"/><path d="M100 58c-6-4-8-9-8-13M100 58c6-4 8-9 8-13M100 66c-6-4-8-9-8-13M100 66c6-4 8-9 8-13"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+  <section class="bloc">
+    <h2>Au comptoir</h2>
+    <p class="chapeau">Ce que l'on trouve en vitrine, et ce qui se commande.</p>
+    <div class="vitrine">
+      <article class="plateau grand">
+        <span class="etiq" style="color:#e0a46c">Le pain</span>
+        <h3>Chaque matin</h3>
+        <ul>
+          <li>Pains traditionnels <span>farines sélectionnées et labellisées</span></li>
+          <li>Pain à la farine bio</li>
+          <li>Pains d'épeautre</li>
+          <li>Viennoiseries pur beurre <span>faites chaque matin</span></li>
+        </ul>
+        <p class="avis-cite"><b>Et ce que citent les clients :</b> la tarte multifruits, la pizza aux anchois, le chausson au chèvre, les fiadones.</p>
+      </article>
+      <article class="plateau">
+        <span class="etiq">Sur commande</span>
+        <h3>Pièces montées et gâteaux d'anniversaire</h3>
+        <p>Il suffit de passer commande au comptoir ou d'appeler la boulangerie.</p>
+      </article>
+      <article class="plateau">
+        <span class="etiq">Le midi</span>
+        <h3>Traiteur, tartes salées et salades</h3>
+        <p>À emporter ou à manger en terrasse. Ticket Restaurant accepté.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="bloc">
+    <h2>Sur place</h2>
+    <p class="chapeau">Une boulangerie de quartier où l'on peut aussi s'arrêter.</p>
+    <ul class="services">
+      <li>Parking devant</li>
+      <li>Terrasse</li>
+      <li>Café</li>
+      <li>Vente à emporter</li>
+      <li>Service traiteur</li>
+      <li>Ticket Restaurant</li>
+    </ul>
+  </section>
+
+  <section class="bloc">
+    <h2>Ce qu'en disent les clients</h2>
+    <div class="note"><strong>4,6</strong><span>sur 5, d'après plus de 100 avis Google</span></div>
+    <div class="avis">
+      <figure><blockquote>« L équipe est dynamique accueillante et très sympathique. »</blockquote><figcaption>Jean L. S., février 2025</figcaption></figure>
+      <figure><blockquote>« Accueil très agréable de l'ensemble du personnel ! »</blockquote><figcaption>Noelle C., juin 2025</figcaption></figure>
+      <figure><blockquote>« Vous nous offrez le meilleur ! »</blockquote><figcaption>Lucien P., octobre 2024</figcaption></figure>
+      <figure><blockquote>« Cette fournée est à découvrir et à adopter »</blockquote><figcaption>Sophie G., mai 2024</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="bloc" id="venir">
+    <h2>Venir</h2>
+    <p class="chapeau">Aux Camoins, dans le 11e arrondissement.</p>
+    <div class="venir">
+      <div>
+        <p class="adresse">8 boulevard Notre Dame<br>13011 Marseille</p>
+        <p><a href="tel:+33491894599" style="font-weight:600;color:var(--encre)">04 91 89 45 99</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=La+Fourn%C3%A9e+de+Pagnol+8+boulevard+Notre+Dame+13011+Marseille" target="_blank" rel="noopener" style="font-weight:600;color:var(--croute)">Voir l'itinéraire</a></p>
+      </div>
+      <div class="heures">
+        <p><strong>Dès 6 h du matin</strong></p>
+        <p>En semaine jusqu'à 20 h.</p>
+        <p>Le dimanche jusqu'à 14 h.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="dedans">
+    <span>La Fournée de Pagnol, boulangerie-pâtisserie, 8 boulevard Notre Dame, 13011 Marseille.</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> La Fournée de Pagnol, [forme juridique], 8 boulevard Notre Dame, 13011 Marseille. SIRET [à compléter]. Téléphone : 04 91 89 45 99.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="barre" aria-label="Contact rapide">
+  <a class="a" href="tel:+33491894599">Appeler</a>
+  <a class="b" href="https://www.google.com/maps/search/?api=1&query=La+Fourn%C3%A9e+de+Pagnol+8+boulevard+Notre+Dame+13011+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"La Fournée de Pagnol","telephone":"+33491894599",
+ "address":{"@type":"PostalAddress","streetAddress":"8 boulevard Notre Dame","postalCode":"13011","addressLocality":"Marseille","addressCountry":"FR"},
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"109"}}
+</script>
+</body>
+</html>

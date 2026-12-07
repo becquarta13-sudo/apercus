@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Cordonnerie Multiservice, 15 boulevard Notre Dame, Marseille 6e</title>
+<meta name="description" content="Cordonnerie Multiservice du boulevard Notre Dame, Marseille 6e : ressemelage, talons, réparation cuir, maroquinerie, double de clés, télécommandes de portail, plaques gravées.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alfa-slab-one@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/courier-prime@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/courier-prime@5/700.css">
+<style>
+:root{
+  --cuir:#2b1b12;
+  --cuir-2:#3a2518;
+  --cognac:#9a5426;
+  --laiton:#caa24c;
+  --laiton-clair:#e7c873;
+  --creme:#f3ead9;
+  --ticket:#fbf6ea;
+  --encre:#2a201a;
+  --gris:#75685c;
+  --enseigne:"Alfa Slab One", Rockwell, serif;
+  --ticket-f:"Courier Prime", "Courier New", monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--creme);color:var(--encre);font:400 1.05rem/1.7 var(--ticket-f)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laiton);outline-offset:3px}
+
+/* La devanture */
+.devanture{background:var(--cuir);color:var(--creme);position:relative;overflow:hidden}
+.devanture::before{content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0 3px,rgba(0,0,0,.35) 3px 4px),
+             radial-gradient(ellipse at 20% 0,rgba(202,162,76,.35),transparent 60%)}
+.devanture .dedans{position:relative;max-width:72rem;margin:0 auto;padding:4.2rem 1.5rem 4.5rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.lieu{font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:.9rem;color:var(--laiton-clair);margin:0 0 1rem}
+h1{font-family:var(--enseigne);font-weight:400;font-size:clamp(3rem,8vw,6.2rem);line-height:.95;margin:0;color:var(--creme)}
+h1 span{display:block;color:var(--laiton)}
+.metiers{margin:1.6rem 0 0;font-size:1.1rem;color:#e3d6bf;max-width:30rem}
+.note{display:inline-flex;align-items:center;gap:.8rem;margin:1.6rem 0 2rem;border:1.5px solid var(--laiton);padding:.45rem .9rem;color:var(--laiton-clair)}
+.note b{font-family:var(--enseigne);font-weight:400;font-size:1.5rem;color:var(--creme)}
+.boutons{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center}
+.appel{background:var(--laiton);color:var(--cuir);text-decoration:none;font-family:var(--enseigne);font-size:1.25rem;padding:.75rem 1.3rem;border-radius:3px}
+.appel:hover{background:var(--laiton-clair)}
+.discret{color:var(--creme)}
+.cle{width:100%;max-width:27rem;justify-self:center;transform:rotate(-28deg);filter:drop-shadow(0 18px 18px rgba(0,0,0,.55))}
+
+/* L'établi : trois tickets de dépôt */
+main{max-width:72rem;margin:0 auto;padding:4rem 1.5rem 3rem}
+.titre{font-family:var(--enseigne);font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1.05;margin:0 0 .5rem;color:var(--cuir)}
+.sous{margin:0 0 2rem;color:var(--gris);max-width:36rem}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;align-items:start}
+.ticket{background:var(--ticket);position:relative;padding:0 0 1.2rem;box-shadow:0 1px 0 #d9ccb4,0 14px 26px -20px rgba(43,27,18,.6)}
+.ticket:nth-child(1){transform:rotate(-1.2deg)}
+.ticket:nth-child(2){transform:rotate(.8deg);margin-top:1.2rem}
+.ticket:nth-child(3){transform:rotate(-.5deg)}
+.talon{background:var(--cognac);color:var(--ticket);display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.2rem;border-bottom:2px dashed var(--ticket);position:relative}
+.talon::before,.talon::after{content:"";position:absolute;bottom:-9px;width:16px;height:16px;border-radius:50%;background:var(--creme)}
+.talon::before{left:-8px}.talon::after{right:-8px}
+.talon h3{margin:0;font-family:var(--enseigne);font-weight:400;font-size:1.35rem}
+.talon span{font-weight:700;letter-spacing:.06em}
+.ticket ul{list-style:none;margin:1rem 1.2rem 0;padding:0}
+.ticket li{padding:.32rem 0;border-bottom:1px solid #e4d9c4}
+.ticket li:last-child{border-bottom:0}
+
+/* Les avis, comme des mots laissés au comptoir */
+.comptoir{background:var(--cuir-2);color:var(--creme);margin-top:4rem}
+.comptoir .dedans{max-width:72rem;margin:0 auto;padding:4rem 1.5rem}
+.comptoir .titre{color:var(--laiton)}
+.comptoir .sous{color:#cbbda6}
+.grande{font-family:var(--enseigne);font-weight:400;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.2;margin:0 0 .6rem;max-width:46rem}
+.grande-auteur{color:var(--laiton-clair);margin:0 0 2.8rem}
+.mots{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 2.5rem}
+.mots figure{margin:0;border-top:1.5px solid var(--laiton);padding-top:1rem}
+.mots blockquote{margin:0;font-size:1.2rem;line-height:1.5}
+.mots figcaption{margin-top:.5rem;color:#cbbda6;font-size:.9rem}
+
+/* Venir */
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.plaque{background:var(--laiton);color:var(--cuir);padding:1.8rem 1.6rem;border-radius:6px;box-shadow:inset 0 0 0 4px var(--laiton-clair),inset 0 0 0 6px var(--cognac)}
+.plaque p{margin:0;font-family:var(--enseigne);font-size:1.6rem;line-height:1.25}
+.plaque small{display:block;font-family:var(--ticket-f);font-size:.95rem;margin-top:.8rem}
+.gros-tel{font-family:var(--enseigne);font-size:clamp(2.2rem,5vw,3.2rem);text-decoration:none;color:var(--cuir);display:inline-block;margin:.4rem 0 1rem}
+.infos p{margin:0 0 .8rem}
+
+footer{background:var(--cuir);color:#bfae93;font-size:.9rem;margin-top:4rem}
+footer .dedans{max-width:72rem;margin:0 auto;padding:1.6rem 1.5rem 6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer button{background:none;border:0;font:inherit;color:var(--creme);text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:38rem;border:0;padding:2rem;background:var(--ticket);color:var(--encre);font-size:.95rem}
+dialog::backdrop{background:rgba(43,27,18,.65)}
+dialog h2{font-family:var(--enseigne);font-weight:400;color:var(--cuir)}
+dialog button{background:var(--cuir);color:var(--creme);border:0;padding:.6rem 1.1rem;font:inherit;cursor:pointer}
+
+.barre{display:none}
+@media (max-width:860px){
+  .devanture .dedans{grid-template-columns:1fr;padding:3rem 1.25rem 3rem}
+  .cle{max-width:12rem;order:-1;justify-self:start;transform:rotate(-12deg);margin:0 0 .5rem}
+  .tickets,.mots,.venir{grid-template-columns:1fr}
+  .ticket:nth-child(n){transform:none;margin-top:0}
+  main{padding:3rem 1.25rem 2rem}
+  .comptoir .dedans{padding:3rem 1.25rem}
+  .barre{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;font-family:var(--enseigne);font-size:1.05rem}
+  .barre a{padding:.95rem;text-align:center;text-decoration:none}
+  .barre .a{background:var(--laiton);color:var(--cuir)}
+  .barre .b{background:var(--cuir);color:var(--creme)}
+}
+</style>
+</head>
+<body>
+
+<header class="devanture">
+  <div class="dedans">
+    <div>
+      <p class="lieu">15 boulevard Notre Dame · Marseille 6e</p>
+      <h1>Cordonnerie<span>Multiservice</span></h1>
+      <p class="metiers">Chaussures, cuir, double de clés et télécommandes de portail : on y entre avec ce qui est usé, tordu ou cassé, on en ressort réparé.</p>
+      <div class="note"><b>5/5</b> sur Google, plus de 60 avis</div>
+      <div class="boutons">
+        <a class="appel" href="tel:+33484181567">04 84 18 15 67</a>
+        <a class="discret" href="#venir">Adresse et horaires</a>
+      </div>
+    </div>
+    <svg class="cle" viewBox="0 0 400 140" aria-hidden="true">
+      <defs>
+        <linearGradient id="laiton" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f0d68a"/><stop offset=".45" stop-color="#caa24c"/><stop offset="1" stop-color="#8f6a22"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#laiton)" fill-rule="evenodd" d="M70 10a60 60 0 1 0 0 120a60 60 0 0 0 52-30h20v-60h-20A60 60 0 0 0 70 10zm-28 60a14 14 0 1 0 28 0a14 14 0 1 0-28 0z"/>
+      <path fill="url(#laiton)" d="M140 50h240l14 10v20H372l-8 14-10-14h-14l-8 18-9-18h-16l-7 12-8-12h-16l-9 16-8-16H140z"/>
+      <path fill="none" stroke="#8f6a22" stroke-width="2" opacity=".6" d="M150 64h226"/>
+    </svg>
+  </div>
+</header>
+
+<main>
+  <h2 class="titre">Ce qu'on peut lui confier</h2>
+  <p class="sous">Chaussures, cuir et clés au même comptoir. Pour un prix, passez avec la pièce ou appelez.</p>
+  <div class="tickets">
+    <article class="ticket">
+      <div class="talon"><h3>Chaussures</h3><span>N° 1</span></div>
+      <ul>
+        <li>Ressemelage</li>
+        <li>Embouts de talons</li>
+        <li>Fermetures éclair</li>
+        <li>Nettoyage et cirage</li>
+        <li>Orthopédie</li>
+      </ul>
+    </article>
+    <article class="ticket">
+      <div class="talon"><h3>Cuir</h3><span>N° 2</span></div>
+      <ul>
+        <li>Réparation du cuir</li>
+        <li>Maroquinerie</li>
+        <li>Ceintures</li>
+        <li>Sangles en cuir</li>
+      </ul>
+    </article>
+    <article class="ticket">
+      <div class="talon"><h3>Clés</h3><span>N° 3</span></div>
+      <ul>
+        <li>Reproduction de clés</li>
+        <li>Réparation de télécommandes de portail</li>
+        <li>Fabrication de plaques</li>
+        <li>Gravure</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<section class="comptoir">
+  <div class="dedans">
+    <h2 class="titre">Les mots laissés au comptoir</h2>
+    <p class="sous">Des avis Google, recopiés tels quels.</p>
+    <p class="grande">« Les 3 filles avec la clé tordue vous remercie pour votre efficacité. »</p>
+    <p class="grande-auteur">Pascaline B.</p>
+    <div class="mots">
+      <figure><blockquote>« Je recommande +++ ce cordonnier qui est, en plus, très agréable ! »</blockquote><figcaption>Valentine A.</figcaption></figure>
+      <figure><blockquote>« Artisan très consciencieux à recommander ! »</blockquote><figcaption>Avis Google</figcaption></figure>
+      <figure><blockquote>« le travail est propre je recommande ! »</blockquote><figcaption>T. K.</figcaption></figure>
+      <figure><blockquote>« c'était de l'excellent travail. »</blockquote><figcaption>Adisson</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="max-width:72rem;margin:0 auto;padding:4rem 1.5rem 0" id="venir">
+  <h2 class="titre">Passer à la boutique</h2>
+  <p class="sous">Dans le 6e arrondissement.</p>
+  <div class="venir">
+    <div class="plaque">
+      <p>15 boulevard Notre Dame<br>13006 Marseille</p>
+      <small>Ouvert du lundi au vendredi, jusqu'à 19 h.</small>
+    </div>
+    <div class="infos">
+      <a class="gros-tel" href="tel:+33484181567">04 84 18 15 67</a>
+      <p>Un doute sur une réparation ? Le plus simple est d'appeler ou de passer avec la pièce.</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Cordonnerie+Multiservice+15+boulevard+Notre+Dame+13006+Marseille" target="_blank" rel="noopener" style="font-weight:700;color:var(--cognac)">Voir l'itinéraire</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="dedans">
+    <span>Cordonnerie Multiservice, 15 boulevard Notre Dame, 13006 Marseille.</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> [nom de l'exploitant, forme juridique], 15 boulevard Notre Dame, 13006 Marseille. SIRET [à compléter]. Téléphone : 04 84 18 15 67.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="barre" aria-label="Contact rapide">
+  <a class="a" href="tel:+33484181567">Appeler</a>
+  <a class="b" href="https://www.google.com/maps/search/?api=1&query=Cordonnerie+Multiservice+15+boulevard+Notre+Dame+13006+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ShoeStore","name":"Cordonnerie Multiservice","telephone":"+33484181567",
+ "address":{"@type":"PostalAddress","streetAddress":"15 boulevard Notre Dame","postalCode":"13006","addressLocality":"Marseille","addressCountry":"FR"}}
+</script>
+</body>
+</html>
