@@ -6,7 +6,7 @@ Augusto ne valide rien : l'agent vérifie lui-même, sérieusement, avant tout e
 ## 1. Trouver le prospect
 - Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, commerces de bouche...). Varier chaque jour.
 - Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
-- Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (chercher le nom + Marseille). Ne jamais cibler un commerce qui a déjà un site correct (juger son rendu réel, pas son texte).
+- Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre. Pour le vérifier, faire TROIS recherches : « nom + Marseille », « nom + quartier ou rue », et le NUMÉRO DE TÉLÉPHONE seul entre guillemets (un site existant l'affiche presque toujours). Le moindre domaine au nom du commerce = écarter. Leçon du 7 décembre : Run Auto avait un site complet que l'agent n'avait pas vu. Ne jamais cibler un commerce qui a déjà un site correct (juger son rendu réel, pas son texte).
 - Priorité 1 : rien en ligne à part une fiche. Priorité 2 (1 par jour au maximum) : déjà sur une plateforme de réservation.
 - Vérifier `ne-plus-contacter.txt` et `suivi.csv` avant tout.
 
