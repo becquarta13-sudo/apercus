@@ -2,9 +2,43 @@ import re, json, sys, html
 import os
 EX=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','exemple-boulangerie','index.html')).read()
 CSS=EX[EX.index('<style>')+7:EX.index('</style>')]
+
+VARIANTES={
+'A':'',
+'B':"""
+/* Variante B : en-tête blanc, photo d'ouverture coupée en deux, mosaïque, avis sur bandeau coloré */
+.v-B .haut{position:static;background:#fff;color:var(--texte);border-bottom:1px solid var(--ligne)}
+.v-B .logo,.v-B .tel{color:var(--texte)}
+.v-B .menu a{color:var(--doux)}
+.v-B .tel{border-left-color:var(--ligne)}
+.v-B .photo-une{display:grid;grid-template-columns:1fr 1.25fr;height:auto;min-height:0}
+.v-B .photo-une::after{display:none}
+.v-B .photo-une img{height:560px}
+.v-B .photo-une .large{position:static;order:-1;max-width:none;margin:0;background:var(--bleu);color:#fff;padding:64px 56px;display:flex;flex-direction:column;justify-content:center}
+.v-B .trois{grid-template-columns:1.6fr 1fr 1fr}
+.v-B .trois>div:first-child img{aspect-ratio:4/5}
+.v-B .trois>div:not(:first-child) img{aspect-ratio:3/4}
+.v-B .avis{max-width:none;background:var(--bleu);color:#fff;padding:88px max(24px,calc((100% - 1092px)/2))}
+.v-B .avis .note,.v-B .avis .note b,.v-B .citations figcaption{color:rgba(255,255,255,.8)}
+.v-B .commandes{background:transparent}
+@media (max-width:860px){.v-B .photo-une{grid-template-columns:1fr}.v-B .photo-une img{height:300px}.v-B .photo-une .large{order:1;padding:40px 24px}.v-B .trois{grid-template-columns:1fr}.v-B .avis{padding:56px 24px}}
+""",
+'C':"""
+/* Variante C : texte d'ouverture dans un encart clair sur la photo, présentation inversée, photos en paysage */
+.v-C .photo-une::after{background:linear-gradient(to bottom,rgba(20,14,8,.45),rgba(20,14,8,0) 30%)}
+.v-C .photo-une .large{left:max(24px,calc((100% - 1092px)/2));right:auto;max-width:520px;margin:0;background:var(--fond);color:var(--texte);padding:36px 40px;bottom:48px}
+.v-C .presente>img{order:2}
+.v-C .trois img{aspect-ratio:3/2}
+.v-C .commandes{background:transparent;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne)}
+.v-C .commandes .large{grid-template-columns:1fr 1.1fr}
+.v-C .commandes img{order:-1}
+.v-C .citations blockquote{border-left:3px solid var(--bleu);padding-left:18px}
+@media (max-width:860px){.v-C .photo-une .large{left:16px;right:16px;max-width:none;padding:24px;bottom:20px}.v-C .presente>img,.v-C .commandes img{order:0}}
+"""}
 U='https://images.unsplash.com/'
 def img(i,w): return f'{U}{i}?w={w}&q=80&fm=jpg'
 def build(d):
+    v=d.get('variante','A')
     css=CSS.replace('--bleu:#1f3a73','--bleu:'+d['accent']).replace('"Marcellus"',f'"{d["logoFont"]}"')
     fonts=''.join(f'<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/{f}">\n' for f in d['fonts'])
     maps='https://www.google.com/maps/search/?api=1&query='+d['q']
@@ -31,9 +65,9 @@ def build(d):
 {fonts}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lora@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/600.css">
-<style>{css}</style>
+<style>{css}{VARIANTES[v]}</style>
 </head>
-<body>
+<body class="v-{v}">
 
 <header class="haut">
   <div class="large">
