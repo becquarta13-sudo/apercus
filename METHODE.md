@@ -1,7 +1,7 @@
 # Méthode de l'agent : un site qui reflète chaque commerce
 
 Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu générique ne vend pas.
-Règle d'or : rien ne part sans la validation d'Augusto.
+Augusto ne valide rien : l'agent vérifie lui-même, sérieusement, avant tout envoi.
 
 ## 1. Trouver le prospect
 - Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, commerces de bouche...). Varier chaque jour.
@@ -15,7 +15,9 @@ Leçon du 7 décembre : une boulangerie fermée définitivement et une cordonner
 - Écarter tout commerce qu'une source dit « fermé définitivement » ou « probablement fermé ».
 - Croiser nom, adresse et téléphone sur au moins 2 sources différentes. S'ils ne concordent pas : écarter.
 - Exiger des avis récents (moins de 6 mois).
-- Toujours fournir à Augusto le lien Google Maps du commerce (https://www.google.com/maps/search/?api=1&query=NOM+ADRESSE+Marseille) : il vérifie lui-même avant tout envoi.
+- Chercher « NOM Marseille fermé » et « NOM Marseille » : la moindre mention de fermeture (PagesJaunes « probablement fermé », annonce de cession, local à vendre) = écarter.
+- Dans le doute : écarter. Mieux vaut un prospect de moins qu'un message à un commerce fermé ou à une mauvaise adresse.
+- Noter les sources consultées dans suivi.csv (colonne statut).
 
 ## 3. Analyser son identité
 Fiche à remplir avant de dessiner : origine du nom, comment il se présente, mots et prénoms qui reviennent dans les avis, prestations phares et vrais prix, quartier et public, ce qui le distingue.
@@ -39,8 +41,9 @@ Modèle de référence : `exemple-boulangerie/index.html`. Partir de sa structur
 ## 6. Vérifier le rendu
 - Capture Playwright ordinateur et mobile. Les photos Unsplash ne chargent pas dans le bac à sable : vérifier la mise en page, puis le rendu réel est contrôlé par Augusto sur le lien publié.
 
-## 7. Préparer, ne rien envoyer
-- Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv` avec le statut « À valider par Augusto ».
-- Écrire le message prêt à envoyer (e-mail, SMS ou lettre) dans `a-valider.md` : nom, lien Google Maps, lien de l'aperçu, canal, texte exact.
-- Ne jamais envoyer un premier message sans le feu vert d'Augusto. Une fois validé : e-mail envoyé par l'agent, SMS et lettres par Augusto.
-- Relances (une seule, à J+5) et « stop » comme avant : un « stop » va dans `ne-plus-contacter.txt`, on n'écrit plus jamais.
+## 7. Contacter
+- Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv`.
+- E-mail professionnel public : l'agent envoie lui-même le message d'approche (2 nouveaux par jour maximum), statut « Envoyé ».
+- Pas d'e-mail mais un portable professionnel public (06/07) : SMS écrit dans `sms-a-envoyer.md`, envoyé par Augusto.
+- Ni e-mail ni portable : écarter le commerce. Pas de lettre.
+- Une seule relance à J+5 (e-mail). Un « stop » va dans `ne-plus-contacter.txt`, on n'écrit plus jamais.
