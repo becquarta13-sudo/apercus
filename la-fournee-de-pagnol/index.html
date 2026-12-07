@@ -7,8 +7,8 @@
 <meta name="robots" content="noindex">
 <title>La Fournée de Pagnol, boulangerie-pâtisserie aux Camoins, Marseille 11e</title>
 <meta name="description" content="La Fournée de Pagnol, boulangerie-pâtisserie au 8 boulevard Notre Dame, aux Camoins (Marseille 11e) : pains, pain bio et d'épeautre, viennoiseries pur beurre, pâtisseries, pièces montées sur commande, traiteur. Ouvert dès 6 h, parking devant.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/roboto-slab@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/roboto-slab@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/marcellus@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lora@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/600.css">
 <style>
@@ -18,13 +18,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.65 "Open Sans",system-ui,sans-serif}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:600;line-height:1.2;margin:0}
+h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:500;line-height:1.2;margin:0}
 .large{max-width:1140px;margin:0 auto;padding:0 24px}
 
 /* Barre du haut */
 .haut{background:#fff;border-bottom:1px solid var(--ligne)}
-.haut .large{display:flex;align-items:center;gap:32px;height:72px}
-.logo{font-family:"Roboto Slab",serif;font-size:21px;font-weight:600;text-decoration:none;margin-right:auto}
+.haut .large{display:flex;align-items:center;gap:32px;height:76px}
+.logo{font-family:"Marcellus",serif;font-size:23px;letter-spacing:.02em;text-decoration:none;margin-right:auto}
 .menu{display:flex;gap:26px;font-size:15px}
 .menu a{text-decoration:none;color:var(--doux)}
 .menu a:hover{color:var(--texte)}
@@ -35,13 +35,13 @@ h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:600;line-height:1.2
 .photo-une img{width:100%;height:100%;object-fit:cover}
 .photo-une::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,8,.78) 0%,rgba(20,14,8,.25) 55%,rgba(20,14,8,.05) 100%)}
 .photo-une .large{position:absolute;left:0;right:0;bottom:56px;z-index:1;color:#fff}
-.photo-une p.lieu{margin:0 0 10px;font-size:17px;opacity:.92}
-.photo-une h1{font-size:clamp(40px,6vw,68px)}
+.photo-une p.lieu{margin:0 0 14px;font-size:17px;opacity:.92}
+.photo-une h1{font-family:"Marcellus",serif;font-weight:400;font-size:clamp(44px,7vw,84px);letter-spacing:.01em;line-height:1.05}
 .photo-une p.horaire{margin:16px 0 0;font-size:18px}
 
 /* Présentation */
 .presente{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:88px 24px}
-.presente img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.presente img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .presente h2{font-size:34px;margin-bottom:20px}
 .presente p{margin:0 0 16px;color:var(--doux);font-size:17px}
 .presente ul{margin:24px 0 0;padding:0;list-style:none;border-top:1px solid var(--ligne)}
@@ -51,7 +51,7 @@ h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:600;line-height:1.2
 .vitrine{padding:0 24px 88px}
 .vitrine h2{font-size:30px;margin-bottom:28px}
 .trois{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.trois img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px}
+.trois img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .trois h3{font-size:19px;margin:16px 0 4px}
 .trois p{margin:0;color:var(--doux);font-size:15px}
 
@@ -61,7 +61,7 @@ h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:600;line-height:1.2
 .commandes h2{font-size:32px;margin-bottom:18px}
 .commandes p{margin:0 0 14px;font-size:17px}
 .commandes .bouton{display:inline-block;margin-top:12px;background:var(--bleu);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:6px}
-.commandes img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+.commandes img{width:100%;aspect-ratio:4/3;object-fit:cover}
 
 /* Avis */
 .avis{padding:88px 24px}
@@ -70,7 +70,7 @@ h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:600;line-height:1.2
 .avis .note{color:var(--doux)}
 .avis .note b{color:var(--texte);font-size:20px}
 .citations{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 56px}
-.citations blockquote{margin:0;font-family:"Roboto Slab",serif;font-size:21px;line-height:1.45}
+.citations blockquote{margin:0;font-family:"Lora",serif;font-size:21px;line-height:1.45}
 .citations figcaption{margin-top:8px;color:var(--doux);font-size:14px}
 .citations figure{margin:0}
 
@@ -134,7 +134,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #e0a040;outline-offset:2p
 </header>
 
 <section class="photo-une">
-  <img src="https://images.unsplash.com/photo-1504128668912-f893e6606db6?w=2000&q=80&fm=jpg" alt="Un boulanger derrière la vitrine de sa boutique (photo d'illustration)">
+  <img src="https://images.unsplash.com/photo-1620830958756-46335282c574?w=2000&q=80&fm=jpg" alt="Des pains dans une vitrine (photo d'illustration)">
   <div class="large">
     <p class="lieu">Boulangerie-pâtisserie aux Camoins, Marseille 11e</p>
     <h1>La Fournée de Pagnol</h1>
