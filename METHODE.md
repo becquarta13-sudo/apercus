@@ -5,6 +5,7 @@ Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu gén�
 ## 1. Trouver le prospect
 - Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, auto-écoles, coachs, commerces de bouche...). Varier chaque jour.
 - Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
+- Ne jamais cibler un commerce qui a déjà un site correct : juger un site existant sur son rendu réel, pas seulement sur son texte.
 - Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (vérifier en cherchant le nom + Marseille).
 - Priorité 1 : commerces sans rien de bien en ligne (seulement une fiche Google ou PagesJaunes). Le site change vraiment leur visibilité.
 - Priorité 2 (1 par jour au maximum) : commerces déjà sur une plateforme (Planity, Fresha, Doctolib...). Le site est un complément : une page qui n'est qu'à eux, qui renvoie vers leur réservation.
@@ -20,7 +21,7 @@ Remplir une fiche avant de dessiner quoi que ce soit :
 - Ce qui le distingue de ses voisins.
 
 ## Styles validés par Augusto
-Trois aperçus validés, à prendre comme niveau de qualité : `ange-esthetique` (lumière douce, élégant), `la-petite-mercerie` (prospectus imprimé, enseigne 1905), `jhs-entreprise` (chaleureux, inspiré de florinepetit.fr). Chaque site garde son identité propre.
+Trois aperçus validés, à prendre comme niveau de qualité : `ange-esthetique` (lumière douce, élégant), `la-petite-mercerie` (prospectus imprimé, enseigne 1905), le style chaleureux de florinepetit.fr. Chaque site garde son identité propre.
 Ce qu'il aime dans florinepetit.fr :
 - Chaleur et personnalité : fond coloré doux avec un léger grain de papier et un reflet de lumière, jamais un fond blanc ou gris froid.
 - Titres dans une police à empattements carrés (type Roboto Slab) dans une couleur chaude (brun, terre), texte en DM Sans, logo en italique gras.
