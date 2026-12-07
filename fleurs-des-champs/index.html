@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Fleurs des Champs, fleuriste à Marseille 7e</title>
+<meta name="description" content="Fleurs des Champs, fleuriste au 49 rue Sauveur Tobelem, Marseille 7e : bouquets, plantes et conseils, commande par téléphone, retrait et livraison. Ouvert tous les jours.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/young-serif@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lora@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sans@5/600.css">
+<style>
+:root{--fond:#fbf8f3;--texte:#2b2118;--doux:#6b5d50;--bleu:#5c6b34;--ligne:#e6ddd0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{position:relative;margin:0;background:var(--fond);color:var(--texte);font:16px/1.65 "Open Sans",system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:500;line-height:1.2;margin:0}
+.large{max-width:1140px;margin:0 auto;padding:0 24px}
+
+/* Barre du haut, posée sur la photo */
+.haut{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff;background:linear-gradient(to bottom,rgba(20,14,8,.55),rgba(20,14,8,0))}
+.haut .large{display:flex;align-items:center;gap:34px;height:92px}
+.logo{font-family:"Young Serif",serif;font-size:24px;letter-spacing:.02em;text-decoration:none;margin-right:auto;color:#fff}
+.menu{display:flex;gap:30px;font-size:15px}
+.menu a{text-decoration:none;color:rgba(255,255,255,.85)}
+.menu a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.tel{color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding-left:30px;border-left:1px solid rgba(255,255,255,.35)}
+.tel:hover{text-decoration:underline;text-underline-offset:6px}
+
+/* Grande photo */
+.photo-une{position:relative;height:min(86vh,720px);min-height:480px;overflow:hidden}
+.photo-une img{width:100%;height:100%;object-fit:cover}
+.photo-une::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,8,.78) 0%,rgba(20,14,8,.25) 55%,rgba(20,14,8,.05) 100%)}
+.photo-une .large{position:absolute;left:0;right:0;bottom:56px;z-index:1;color:#fff}
+.photo-une p.lieu{margin:0 0 14px;font-size:17px;opacity:.92}
+.photo-une h1{font-family:"Young Serif",serif;font-weight:400;font-size:clamp(44px,7vw,84px);letter-spacing:.01em;line-height:1.05}
+.photo-une p.horaire{margin:16px 0 0;font-size:18px}
+
+/* Présentation */
+.presente{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:88px 24px}
+.presente img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.presente h2{font-size:34px;margin-bottom:20px}
+.presente p{margin:0 0 16px;color:var(--doux);font-size:17px}
+.presente ul{margin:24px 0 0;padding:0;list-style:none;border-top:1px solid var(--ligne)}
+.presente li{padding:12px 0;border-bottom:1px solid var(--ligne)}
+
+/* Trois photos */
+.vitrine{padding:0 24px 88px}
+.vitrine h2{font-size:30px;margin-bottom:28px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.trois img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.trois h3{font-size:19px;margin:16px 0 4px}
+.trois p{margin:0;color:var(--doux);font-size:15px}
+
+/* Commandes */
+.commandes{background:#f1e9dc;padding:80px 0}
+.commandes .large{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.commandes h2{font-size:32px;margin-bottom:18px}
+.commandes p{margin:0 0 14px;font-size:17px}
+.commandes .bouton{display:inline-block;margin-top:12px;background:var(--bleu);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:6px}
+.commandes img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* Avis */
+.avis{padding:88px 24px}
+.avis .tete{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:36px}
+.avis h2{font-size:30px}
+.avis .note{color:var(--doux)}
+.avis .note b{color:var(--texte);font-size:20px}
+.citations{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 56px}
+.citations blockquote{margin:0;font-family:"Lora",serif;font-size:21px;line-height:1.45}
+.citations figcaption{margin-top:8px;color:var(--doux);font-size:14px}
+.citations figure{margin:0}
+
+/* Venir */
+.venir{border-top:1px solid var(--ligne);padding:80px 24px}
+.venir .grille{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.venir h2{font-size:30px;margin-bottom:20px}
+.venir address{font-style:normal;font-size:18px;margin-bottom:14px}
+.venir table{width:100%;border-collapse:collapse;font-size:16px}
+.venir td{padding:12px 0;border-bottom:1px solid var(--ligne)}
+.venir td:last-child{text-align:right}
+.venir .lien{font-weight:600;color:var(--bleu)}
+.venir .plus{color:var(--doux);margin-top:18px}
+
+footer{background:var(--texte);color:#d9cfc2;font-size:14px;padding:28px 0}
+footer .large{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
+dialog{max-width:560px;border:0;border-radius:8px;padding:28px;font-size:15px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h2{font-size:22px;margin-bottom:12px}
+dialog button{margin-top:8px;background:var(--bleu);color:#fff;border:0;padding:9px 16px;border-radius:6px;font:inherit;cursor:pointer}
+
+.barre{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid #e0a040;outline-offset:2px}
+
+@media (max-width:860px){
+  .menu{display:none}
+  .haut .large{height:70px}
+  .tel{display:none}
+  .photo-une{height:72vh;min-height:420px}
+  .photo-une .large{bottom:36px}
+  .presente,.commandes .large,.venir .grille{grid-template-columns:1fr;gap:32px}
+  .presente{padding:56px 24px}
+  .presente img{aspect-ratio:4/3}
+  .trois{grid-template-columns:1fr;gap:28px}
+  .trois img{aspect-ratio:4/3}
+  .vitrine,.avis{padding-bottom:56px}
+  .commandes{padding:56px 0}
+  .citations{grid-template-columns:1fr;gap:28px}
+  .venir{padding:56px 24px 110px}
+  .barre{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;border-top:1px solid var(--ligne);padding:10px 12px;gap:10px}
+  .barre a{flex:1;text-align:center;text-decoration:none;font-weight:600;padding:12px;border-radius:6px}
+  .barre .a{background:var(--bleu);color:#fff}
+  .barre .b{border:1px solid var(--ligne)}
+}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="large">
+    <a class="logo" href="#">Fleurs des Champs</a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#boutique">La boutique</a>
+      <a href="#commandes">Commander</a>
+      <a href="#avis">Avis</a>
+      <a href="#venir">Horaires et accès</a>
+    </nav>
+    <a class="tel" href="tel:+33624763117">06 24 76 31 17</a>
+  </div>
+</header>
+
+<section class="photo-une">
+  <img src="https://images.unsplash.com/photo-1558861122-40aa75d3a841?w=2000&q=80&fm=jpg" alt="L'entrée d'une boutique de fleurs et de plantes (photo d'illustration)">
+  <div class="large">
+    <p class="lieu">Fleuriste, rue Sauveur Tobelem, Marseille 7e</p>
+    <h1>Fleurs des Champs</h1>
+    <p class="horaire">Ouvert tous les jours, de 9 h à 20 h (le dimanche jusqu'à 14 h).</p>
+  </div>
+</section>
+
+<main>
+  <section class="presente large" id="boutique">
+    <img src="https://images.unsplash.com/photo-1586704235550-c4267ca3e6e9?w=1200&q=80&fm=jpg" alt="Des plantes et des fleurs en boutique (photo d'illustration)">
+    <div>
+      <h2>Des fleurs, des plantes et de bons conseils</h2>
+      <p>Une petite boutique de la rue Sauveur Tobelem, tenue par Sofia.</p><p>On y trouve des bouquets et des plantes, et Sofia explique volontiers comment bien les entretenir.</p>
+      <ul><li>Achats en boutique</li><li>Commande par téléphone et retrait</li><li>Livraison</li></ul>
+    </div>
+  </section>
+
+  <section class="vitrine large">
+    <h2>Dans la boutique</h2>
+    <div class="trois">
+      <div>
+        <img src="https://images.unsplash.com/photo-1772988657655-716d1fe75b1d?w=900&q=80&fm=jpg" alt="Des tulipes dans du papier kraft (photo d'illustration)">
+        <h3>Les bouquets</h3>
+        <p>Préparés selon vos envies et votre budget.</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1619707046314-e76ae25d5ab3?w=900&q=80&fm=jpg" alt="Des fleurs de saison (photo d'illustration)">
+        <h3>Les fleurs de saison</h3>
+        <p>À choisir sur place.</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1586704235550-c4267ca3e6e9?w=900&q=80&fm=jpg" alt="Des plantes vertes (photo d'illustration)">
+        <h3>Les plantes</h3>
+        <p>Avec les conseils pour les garder belles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="commandes" id="commandes">
+    <div class="large">
+      <div>
+        <h2>Commander par téléphone</h2>
+        <p>Pour un anniversaire ou pour faire livrer des fleurs à quelqu'un, il suffit d'appeler la boutique.</p><p>Vous pouvez ensuite passer le récupérer ou le faire livrer.</p>
+        <a class="bouton" href="tel:+33624763117">Appeler la boutique : 06 24 76 31 17</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1565695951564-007d8f297e48?w=1200&q=80&fm=jpg" alt="Des bouquets emballés (photo d'illustration)">
+    </div>
+  </section>
+
+  <section class="avis large" id="avis">
+    <div class="tete">
+      <h2>Ce qu'en disent les clients</h2>
+      <p class="note"><b>5,0 sur 5</b> sur 187 avis Google</p>
+    </div>
+    <div class="citations">
+      <figure><blockquote>« Un accueil téléphonique au top, un magnifique bouquet et, en prime, une photo qui m’a été transmise ! 💐📸 »</blockquote><figcaption>Sandrine N., commande depuis la Haute-Savoie</figcaption></figure>
+      <figure><blockquote>« Madame Sofia connaît très bien les plantes et donne de bons conseils pour bien les entretenir. »</blockquote><figcaption>Sonia B.</figcaption></figure>
+      <figure><blockquote>« Une adresse que j’adore à Marseille ! »</blockquote><figcaption>Alma S.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="venir large" id="venir">
+    <div class="grille">
+      <div>
+        <h2>Nous trouver</h2>
+        <address>49 rue Sauveur Tobelem<br>13007 Marseille</address>
+        <p><a class="lien" href="tel:+33624763117">06 24 76 31 17</a></p>
+        <p><a class="lien" href="https://www.google.com/maps/search/?api=1&query=Fleurs+des+Champs+49+rue+Sauveur+Tobelem+13007+Marseille" target="_blank" rel="noopener">Voir l'itinéraire</a></p>
+        <p class="plus">Retrait en boutique et livraison.</p>
+      </div>
+      <div>
+        <h2>Horaires</h2>
+        <table><tr><td>Du lundi au samedi</td><td>9 h – 20 h</td></tr><tr><td>Dimanche</td><td>9 h – 14 h</td></tr></table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="large">
+    <span>Fleurs des Champs, 49 rue Sauveur Tobelem, 13007 Marseille. Photos d'illustration.</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> Fleurs des Champs, [forme juridique], 49 rue Sauveur Tobelem, 13007 Marseille. SIRET [à compléter]. Téléphone : 06 24 76 31 17.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos :</strong> photos d'illustration Unsplash (licence Unsplash), à remplacer par celles de la boutique.</p>
+  <p><strong>Notes et avis :</strong> Google.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="barre" aria-label="Contact rapide">
+  <a class="a" href="tel:+33624763117">Appeler</a>
+  <a class="b" href="https://www.google.com/maps/search/?api=1&query=Fleurs+des+Champs+49+rue+Sauveur+Tobelem+13007+Marseille" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Florist", "name": "Fleurs des Champs", "telephone": "+33624763117", "address": {"@type": "PostalAddress", "streetAddress": "49 rue Sauveur Tobelem", "postalCode": "13007", "addressLocality": "Marseille", "addressCountry": "FR"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "187"}}
+</script>
+</body>
+</html>
