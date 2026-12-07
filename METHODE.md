@@ -1,55 +1,46 @@
 # Méthode de l'agent : un site qui reflète chaque commerce
 
 Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu générique ne vend pas.
+Règle d'or : rien ne part sans la validation d'Augusto.
 
 ## 1. Trouver le prospect
-- Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, auto-écoles, coachs, commerces de bouche...). Varier chaque jour.
+- Marseille, tous secteurs (beauté, coiffure, artisans, garages, traiteurs, commerces de bouche...). Varier chaque jour.
 - Sources : PagesJaunes, Planity, Fresha, Mappy, annuaires. Écarter chaînes et franchises.
-- Ne jamais cibler un commerce qui a déjà un site correct : juger un site existant sur son rendu réel, pas seulement sur son texte.
-- Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (vérifier en cherchant le nom + Marseille).
-- Priorité 1 : commerces sans rien de bien en ligne (seulement une fiche Google ou PagesJaunes). Le site change vraiment leur visibilité.
-- Priorité 2 (1 par jour au maximum) : commerces déjà sur une plateforme (Planity, Fresha, Doctolib...). Le site est un complément : une page qui n'est qu'à eux, qui renvoie vers leur réservation.
+- Garder : bonne note (4,5 et plus, au moins 15 avis), pas de site propre (chercher le nom + Marseille). Ne jamais cibler un commerce qui a déjà un site correct (juger son rendu réel, pas son texte).
+- Priorité 1 : rien en ligne à part une fiche. Priorité 2 (1 par jour au maximum) : déjà sur une plateforme de réservation.
 - Vérifier `ne-plus-contacter.txt` et `suivi.csv` avant tout.
 
-## 2. Analyser son identité (le plus important)
-Remplir une fiche avant de dessiner quoi que ce soit :
-- Le nom : d'où vient-il, que suggère-t-il ? (ex. « Ange » : lumière, douceur)
-- Comment il se présente lui-même (texte « À propos » de sa page de réservation ou de sa fiche).
-- Les prénoms et les mots qui reviennent dans les avis (accueil, précision, rapidité, prix...).
-- Ses prestations phares et ses vrais prix.
-- Son quartier, son public (mixte, familles, haut de gamme, rapide et pas cher...).
-- Ce qui le distingue de ses voisins.
+## 2. Vérifier que le commerce existe encore (obligatoire)
+Leçon du 7 décembre : une boulangerie fermée définitivement et une cordonnerie à une fausse adresse sont passées. Les fiches PagesJaunes peuvent être vieilles de plusieurs années.
+- Écarter tout commerce qu'une source dit « fermé définitivement » ou « probablement fermé ».
+- Croiser nom, adresse et téléphone sur au moins 2 sources différentes. S'ils ne concordent pas : écarter.
+- Exiger des avis récents (moins de 6 mois).
+- Toujours fournir à Augusto le lien Google Maps du commerce (https://www.google.com/maps/search/?api=1&query=NOM+ADRESSE+Marseille) : il vérifie lui-même avant tout envoi.
 
-## Styles validés par Augusto
-Trois aperçus validés, à prendre comme niveau de qualité : `ange-esthetique` (lumière douce, élégant), `la-petite-mercerie` (prospectus imprimé, enseigne 1905), le style chaleureux de florinepetit.fr. Chaque site garde son identité propre.
-Ce qu'il aime dans florinepetit.fr :
-- Chaleur et personnalité : fond coloré doux avec un léger grain de papier et un reflet de lumière, jamais un fond blanc ou gris froid.
-- Titres dans une police à empattements carrés (type Roboto Slab) dans une couleur chaude (brun, terre), texte en DM Sans, logo en italique gras.
-- Grandes cartes aux coins très arrondis, dont une carte de couleur contrastée (ex. bleu ciel) en haut de page ; pastilles numérotées.
-- Boutons en pilule, surtitres en petites capitales espacées, ton humain et direct.
-- Sections dans des blocs arrondis colorés plutôt que des lignes et des traits fins.
-Ce style est une bonne base quand le commerce n'a pas d'identité forte à exploiter. Toujours se demander : « est-ce que ce site est attrayant ? »
+## 3. Analyser son identité
+Fiche à remplir avant de dessiner : origine du nom, comment il se présente, mots et prénoms qui reviennent dans les avis, prestations phares et vrais prix, quartier et public, ce qui le distingue.
 
-## 3. S'inspirer de vrais sites du même type (obligatoire)
-- Chercher 2 ou 3 vrais commerces réputés du même secteur (sites, articles, descriptions de boutiques) et noter ce qui les rend uniques : couleurs fétiches, mobilier, objets, ton.
-- Trouver UNE idée graphique tirée du métier, de l'histoire ou de l'époque du prospect (ex. mercerie de 1905 : enseigne peinte et cartes de boutons de la Belle Époque, deux encres bleu et orange ; institut « Ange » : lumière douce).
-- Interdit, car ça fait « site fait par une IA » : grilles de cartes toutes identiques, petits traits ou pastilles décoratives devant les titres, pointillés partout, dégradés et halos sans raison, police par défaut ou duo classique « serif de titre + sans-serif de texte » (Inter, Karla, Jost, Fraunces, Cormorant...), mises en page en blocs centrés et en grilles de chiffres, textes passe-partout (« passion », « excellence », « havre de paix »).
+## 4. Le style validé par Augusto (décembre 2026)
+Modèle de référence : `exemple-boulangerie/index.html`. Partir de sa structure et l'adapter au métier.
+- Les vrais sites de commerçants reposent sur des PHOTOS. Chaque site a une grande photo en haut et 3 à 5 photos dans la page.
+- Photos : photos d'ambiance libres de droits Unsplash, par leur URL (liste dans `photos.txt` ; d'autres sur unsplash.com/s/photos/<métier>?license=free). Toujours « (photo d'illustration) » dans le alt et « Photos d'illustration » dans le pied de page. Jamais de photo avec des prix, une enseigne ou un nom lisibles. Jamais les photos du commerce lui-même sans son accord.
+- Barre du haut posée sur la grande photo, en texte blanc : nom en police d'enseigne (ex. Marcellus), menu, numéro de téléphone en simple lien. Pas de gros bouton coloré dans la barre.
+- Sous la photo : nom en grand, une ligne métier + quartier, une phrase utile (horaires, parking...).
+- Ensuite : présentation (photo + texte + liste), 3 photos avec légende, bloc commandes ou réservation, avis cités au mot près (sans cadres), horaires et accès.
+- Fond blanc cassé, texte brun foncé, une seule couleur d'accent tirée du métier. Photos aux coins droits, formats réguliers.
+- Interdit (ça fait « IA ») : étiquettes, tampons, fausses fiches, pastilles, petites capitales espacées au-dessus des titres, cartes arrondies en grille, pilules, pointillés, dégradés décoratifs, illustrations SVG d'objets, textes passe-partout.
+- Toujours se demander : « est-ce que ça ressemble à un vrai site de commerçant bien fait ? Est-ce attrayant ? »
+- Les autres pages (`ange-esthetique`, `la-petite-mercerie`) restent valides mais ne servent plus de modèle.
 
-## 4. Dessiner un site sur mesure
-- Polices choisies pour le métier ou l'époque (ex. mercerie : Young Serif + Libre Caslon, comme un prospectus imprimé).
-- Penser la page comme un objet du métier (prospectus, carte des soins, devis, enseigne) plutôt qu'une suite de sections web.
-- Partir de cette fiche, pas du modèle : couleurs, polices et accroche découlent de son identité.
-- S'inspirer des codes des meilleurs sites du secteur (ex. beauté : carte des soins, bouton de réservation partout, avis mis en avant ; artisan : téléphone géant, zone, prix indicatifs).
-- Jamais ses photos sans son accord. Le design doit être beau sans photo.
-- Citations : texte exact des avis uniquement. Ne rien inventer (ni chiffre, ni fait, ni rôle dans l'équipe).
-- Garder : `noindex`, mentions légales à compléter, version mobile avec barre « Réserver / Appeler ».
+## 5. Contenu
+- Citations : texte exact des avis uniquement. Ne rien inventer (ni chiffre, ni fait, ni prix, ni horaire).
+- Garder : `noindex`, mentions légales à compléter (avec la mention des photos Unsplash), version mobile avec barre « Appeler / Itinéraire » ou « Réserver ».
 
-## 5. Vérifier
-- Capture ordinateur et mobile, aucune erreur, chaque fait vérifiable dans une source.
+## 6. Vérifier le rendu
+- Capture Playwright ordinateur et mobile. Les photos Unsplash ne chargent pas dans le bac à sable : vérifier la mise en page, puis le rendu réel est contrôlé par Augusto sur le lien publié.
 
-## 6. Publier et contacter
-- Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv`.
-- Choisir le message selon le cas : « pas de site » (priorité 1) ou « une page qui n'est qu'à vous » (priorité 2, déjà sur une plateforme).
-- E-mail public disponible : envoyer le message d'approche (2 nouveaux par jour maximum, une seule relance à J+5, mention « répondez stop »).
-- Pas d'e-mail : préparer le SMS pour Augusto.
-- Un « stop » : l'ajouter à `ne-plus-contacter.txt`, ne plus jamais écrire.
+## 7. Préparer, ne rien envoyer
+- Dossier `nom-du-commerce/index.html`, une ligne dans `suivi.csv` avec le statut « À valider par Augusto ».
+- Écrire le message prêt à envoyer (e-mail, SMS ou lettre) dans `a-valider.md` : nom, lien Google Maps, lien de l'aperçu, canal, texte exact.
+- Ne jamais envoyer un premier message sans le feu vert d'Augusto. Une fois validé : e-mail envoyé par l'agent, SMS et lettres par Augusto.
+- Relances (une seule, à J+5) et « stop » comme avant : un « stop » va dans `ne-plus-contacter.txt`, on n'écrit plus jamais.
