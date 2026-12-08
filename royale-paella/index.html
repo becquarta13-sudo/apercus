@@ -5,204 +5,233 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Aperçu privé, à retirer à la mise en ligne -->
 <meta name="robots" content="noindex">
-<title>Royale Paëlla, traiteur paëlla sur commande</title>
-<meta name="description" content="Royale Paëlla, traiteur paëlla sur commande : une paëlla copieuse, généreuse et savoureuse pour 10, 12, 30 personnes, livrée à l'heure. 5,0 sur 50 avis Google. Commandes tous les jours de 11 h à 22 h.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lilita-one@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito-sans@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito-sans@5/700.css">
+<title>Royale Paëlla | Traiteur paëlla sur commande, livraison</title>
+<meta name="description" content="Royale Paëlla, traiteur paëlla sur commande : paëlla copieuse, généreuse et savoureuse pour 10, 12, 30 personnes, livrée à l'heure. 5,0 sur 50 avis Google. Commandes tous les jours de 11 h à 22 h au 06 28 62 47 86.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dancing-script@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/merriweather@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/700.css">
 <style>
-:root{--safran:#f2b134;--tomate:#c2361d;--olive:#2e2a1a;--creme:#fff8ea;--doux:#6a5f45}
+:root{--rouge:#a3231a;--rouge-fonce:#7d1a13;--jaune:#f4c542;--fond:#fbf7f0;--texte:#2b2622;--gris:#6d655d;--trait:#e6ddd0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--creme);color:var(--olive);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Lato,Arial,sans-serif}
 img{display:block;max-width:100%}
 a{color:inherit}
-.large{max-width:1120px;margin:0 auto;padding:0 24px}
-.titre{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2,h3{font-family:Merriweather,Georgia,serif;font-weight:700;line-height:1.3;margin:0}
+.page{max-width:1080px;margin:0 auto;padding:0 22px}
 
-/* Barre */
-.barre-haut{background:var(--safran)}
-.barre-haut .large{display:flex;align-items:center;justify-content:space-between;height:68px}
-.marque{font-family:"Lilita One",sans-serif;font-size:26px;text-decoration:none;color:var(--tomate)}
-.barre-haut a.appel{font-weight:700;text-decoration:none;font-size:16px}
+header{background:var(--rouge);color:#fff}
+header .page{display:flex;align-items:center;gap:28px;height:78px}
+.logo{font-family:"Dancing Script",cursive;font-size:36px;text-decoration:none;margin-right:auto;line-height:1}
+.logo span{color:var(--jaune)}
+nav.menu{display:flex;gap:24px;font-size:15px}
+nav.menu a{text-decoration:none;opacity:.9}
+nav.menu a:hover{opacity:1;text-decoration:underline}
+header .tel{font-weight:700;text-decoration:none;background:#fff;color:var(--rouge);padding:9px 14px;border-radius:4px}
 
-/* Ouverture : texte à gauche sur le safran, la poêle qui déborde à droite */
-.ouverture{background:var(--safran);overflow:hidden}
-.ouverture .large{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:24px;min-height:540px}
-.ouverture h1{font-size:clamp(58px,8vw,104px);color:var(--tomate)}
-.ouverture p.dit{font-size:22px;margin:22px 0 30px;max-width:30ch}
-.ouverture .poele{width:118%;max-width:none;aspect-ratio:1/1;object-fit:cover;border-radius:50%;margin:40px -18% 40px 0;box-shadow:0 0 0 14px #1d1a12}
-.boutons{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px}
-.btn.plein{background:var(--tomate);color:#fff}
-.btn.creux{border:2px solid var(--olive)}
+.accueil{position:relative;height:520px;overflow:hidden;background:#3a2a1c}
+.accueil img{width:100%;height:100%;object-fit:cover}
+.accueil .cadre{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(1080px,100%);padding:0 22px}
+.accueil .texte{background:var(--fond);display:inline-block;padding:26px 32px 24px;max-width:560px}
+.accueil h1{font-family:Merriweather,Georgia,serif;font-size:30px;line-height:1.25;margin:0 0 8px}
+.accueil p{margin:0;color:var(--gris)}
 
-/* Ses mots */
-.mots{padding-top:96px;padding-bottom:72px}
-.mots blockquote{margin:0;font-family:"Lilita One",sans-serif;font-size:clamp(34px,5vw,58px);line-height:1.1;color:var(--tomate);max-width:16ch}
-.mots p{margin:18px 0 0;color:var(--doux);font-size:17px;max-width:52ch}
+.bouton{display:inline-block;background:var(--rouge);color:#fff;text-decoration:none;padding:12px 20px;border-radius:4px;border:0;font:inherit;font-weight:700;cursor:pointer}
+.bouton:hover{background:var(--rouge-fonce)}
+.bouton.clair{background:transparent;color:var(--rouge);border:2px solid var(--rouge);padding:10px 18px}
 
-/* Pour combien */
-.combien{padding-bottom:96px}
-.combien h2{font-size:40px;margin-bottom:34px}
-.tablees{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:3px solid var(--olive)}
-.tablee{padding:28px 28px 8px 0;border-right:1px solid #e3d6b8}
-.tablee+.tablee{padding-left:28px}
-.tablee:last-child{border-right:0}
-.tablee .n{font-family:"Lilita One",sans-serif;font-size:88px;line-height:1;color:var(--olive)}
-.tablee .n small{font-size:22px;margin-left:6px;color:var(--doux);font-family:"Nunito Sans",sans-serif;font-weight:700}
-.tablee blockquote{margin:16px 0 6px;font-size:18px}
-.tablee cite{font-style:normal;color:var(--doux);font-size:14px}
+.presentation{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;padding:64px 22px 56px;align-items:start}
+.presentation h2{font-size:26px;margin-bottom:16px}
+.presentation p{margin:0 0 14px}
+.presentation ul{margin:18px 0 22px;padding-left:20px}
+.presentation li{margin-bottom:6px}
+.presentation img{width:100%;height:380px;object-fit:cover;border-radius:3px}
+.presentation .actions{display:flex;gap:10px;flex-wrap:wrap}
 
-/* Bande photos */
-.bande{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px}
-.bande img{width:100%;height:340px;object-fit:cover}
+.galerie{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-bottom:64px}
+.galerie img{width:100%;height:210px;object-fit:cover;border-radius:3px}
 
-/* Comment commander */
-.commande{background:var(--olive);color:var(--creme);padding:88px 0}
-.commande h2{font-size:44px;color:var(--safran);margin-bottom:36px}
-.etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin:0;padding:0;list-style:none;counter-reset:e}
-.etapes li{counter-increment:e}
-.etapes li::before{content:counter(e);font-family:"Lilita One",sans-serif;font-size:54px;color:var(--safran);display:block;line-height:1;margin-bottom:10px}
-.etapes h3{font-size:20px;margin:0 0 6px}
-.etapes p{margin:0;color:#d8cfb8}
-.commande .boutons{margin-top:44px}
-.commande .btn.creux{border-color:var(--creme)}
-.commande .heures{margin-top:22px;color:#d8cfb8}
+.commande{background:#fff;border-top:4px solid var(--jaune);border-bottom:1px solid var(--trait);padding:56px 0}
+.commande .page{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.commande h2{font-size:26px;margin-bottom:12px}
+.commande .infos p{margin:0 0 12px}
+.commande .infos .gros{font-size:24px;font-weight:700;color:var(--rouge);text-decoration:none}
+#demande{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #cfc4b4;border-radius:4px;background:#fff;color:var(--texte)}
+textarea{min-height:84px;resize:vertical}
+.plein{grid-column:1/-1}
+#demande .note{font-size:14px;color:var(--gris);margin:0}
 
-/* Avis */
-.avis{padding-top:88px;padding-bottom:88px}
-.avis .tete{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:30px}
-.avis h2{font-size:40px}
-.avis .note{font-weight:700}
-.avis .note span{color:var(--doux);font-weight:400}
-.citations{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
-.citations figure{margin:0;padding-top:18px;border-top:2px solid var(--safran)}
-.citations blockquote{margin:0;font-size:19px}
-.citations figcaption{margin-top:8px;color:var(--doux);font-size:14px}
+.avis{padding:60px 22px}
+.avis .entete{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.avis h2{font-size:26px}
+.etoiles{color:#f5a623;letter-spacing:2px}
+.avis .total{color:var(--gris);font-size:15px}
+.cartes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.carte{background:#fff;border:1px solid var(--trait);border-radius:6px;padding:18px 18px 16px}
+.carte .qui{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.rond{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.carte .nom{font-weight:700;font-size:15px;line-height:1.2}
+.carte .date{font-size:13px;color:var(--gris)}
+.carte p{margin:6px 0 0;font-size:15.5px}
 
-footer{border-top:1px solid #e3d6b8;padding:26px 0 30px;font-size:14px;color:var(--doux)}
-footer .large{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer{background:var(--texte);color:#e9e2d8;font-size:15px}
+footer .page{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px;padding:40px 22px 30px}
+footer .logo{font-size:30px;color:#fff}
+footer h3{font-family:Lato,sans-serif;font-size:15px;margin:0 0 8px;color:#fff}
+footer p{margin:0 0 6px}
+footer .bas{grid-column:1/-1;border-top:1px solid #4a433c;padding-top:16px;font-size:13px;color:#b9b0a4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
-dialog{max-width:560px;border:0;border-radius:12px;padding:28px;font-size:15px}
+dialog{max-width:560px;border:0;border-radius:6px;padding:26px;font-size:15px}
 dialog::backdrop{background:rgba(0,0,0,.5)}
-dialog h2{font-family:"Lilita One",sans-serif;font-weight:400;font-size:24px;margin:0 0 12px}
-dialog button{margin-top:8px;background:var(--tomate);color:#fff;border:0;padding:9px 16px;border-radius:999px;font:inherit;cursor:pointer}
-.barre-mobile{display:none}
-a:focus-visible,button:focus-visible{outline:3px solid var(--tomate);outline-offset:3px}
+dialog h2{font-size:20px;margin-bottom:10px}
+
+.barre{display:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
 
 @media (max-width:860px){
-  .barre-haut a.appel{display:none}
-  .ouverture .large{grid-template-columns:1fr;min-height:0;padding-top:36px}
-  .ouverture .poele{width:100%;margin:8px 0 40px;box-shadow:0 0 0 8px #1d1a12}
-  .ouverture p.dit{font-size:19px}
-  .mots{padding-top:64px;padding-bottom:48px}
-  .tablees{grid-template-columns:1fr}
-  .tablee,.tablee+.tablee{padding:22px 0 10px;border-right:0;border-bottom:1px solid #e3d6b8}
-  .tablee .n{font-size:68px}
-  .bande{grid-template-columns:1fr 1fr}
-  .bande img{height:200px}
-  .bande img:first-child{grid-column:1/-1;height:240px}
-  .etapes{grid-template-columns:1fr;gap:26px}
-  .citations{grid-template-columns:1fr}
-  .commande{padding:60px 0}
-  .avis{padding-top:60px;padding-bottom:60px}
-  footer{padding-bottom:96px}
-  .barre-mobile{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:10px;padding:10px 12px;background:var(--creme);border-top:1px solid #e3d6b8}
-  .barre-mobile a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:13px;border-radius:999px}
-  .barre-mobile .a{background:var(--tomate);color:#fff}
-  .barre-mobile .b{border:2px solid var(--olive)}
+  nav.menu{display:none}
+  header .page{height:64px}
+  .logo{font-size:30px}
+  header .tel{display:none}
+  .accueil{height:auto}
+  .accueil img{height:260px}
+  .accueil .cadre{position:static;transform:none;padding:0}
+  .accueil .texte{display:block;max-width:none;padding:22px}
+  .accueil h1{font-size:24px}
+  .presentation{grid-template-columns:1fr;gap:26px;padding:36px 22px}
+  .presentation img{height:240px}
+  .galerie{grid-template-columns:1fr 1fr;padding-bottom:40px}
+  .galerie img{height:150px}
+  .commande .page{grid-template-columns:1fr;gap:28px}
+  #demande{grid-template-columns:1fr}
+  .cartes{grid-template-columns:1fr}
+  .avis{padding:40px 22px}
+  footer .page{grid-template-columns:1fr;padding-bottom:96px}
+  .barre{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:8px;padding:10px;background:#fff;border-top:1px solid var(--trait)}
+  .barre a{flex:1;text-align:center}
 }
 </style>
 </head>
 <body>
 
-<header class="barre-haut">
-  <div class="large">
-    <a class="marque" href="#">Royale Paëlla</a>
-    <a class="appel" href="tel:+33628624786">Commander : 06 28 62 47 86</a>
+<header>
+  <div class="page">
+    <a class="logo" href="#">Royale <span>Paëlla</span></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#paella">La paëlla</a>
+      <a href="#commander">Commander</a>
+      <a href="#avis">Avis clients</a>
+    </nav>
+    <a class="tel" href="tel:+33628624786">06 28 62 47 86</a>
   </div>
 </header>
 
-<section class="ouverture">
-  <div class="large">
-    <div>
-      <h1 class="titre">Royale<br>Paëlla</h1>
-      <p class="dit">La paëlla pour toute votre tablée, livrée à l'heure prévue.</p>
-      <div class="boutons">
-        <a class="btn plein" href="tel:+33628624786">Appeler</a>
-        <a class="btn creux" href="sms:+33628624786">Envoyer un SMS</a>
-      </div>
+<section class="accueil">
+  <img src="https://images.unsplash.com/photo-1694685367640-05d6624e57f1?w=2000&q=80&fm=jpg" alt="Une grande paëlla aux fruits de mer (photo d'illustration)">
+  <div class="cadre">
+    <div class="texte">
+      <h1>Traiteur paëlla sur commande, livrée à l'heure</h1>
+      <p>Pour vos repas de famille, anniversaires et fêtes entre amis. Commandes tous les jours de 11 h à 22 h.</p>
     </div>
-    <img class="poele" src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=1400&q=80&fm=jpg" alt="Une paëlla vue du dessus dans sa poêle (photo d'illustration)">
   </div>
 </section>
 
 <main>
-  <section class="mots large">
-    <blockquote>« copieuse, généreuse et savoureuse »</blockquote>
-    <p>C'est comme ça que Royale Paëlla parle de sa paëlla, en répondant à ses clients. Et ses clients disent la même chose, avec leurs mots.</p>
-  </section>
-
-  <section class="combien large">
-    <h2 class="titre">Pour combien de personnes&nbsp;?</h2>
-    <div class="tablees">
-      <div class="tablee">
-        <div class="n">10<small>personnes</small></div>
-        <blockquote>« on aurait même pu manger à 12/13 facile ! livraison à l’heure prévue »</blockquote>
-        <cite>Sébastien M.</cite>
-      </div>
-      <div class="tablee">
-        <div class="n">12<small>personnes</small></div>
-        <blockquote>« La présentation était soignée , tous mes convives ont adoré. »</blockquote>
-        <cite>Audrey C.</cite>
-      </div>
-      <div class="tablee">
-        <div class="n">30<small>personnes</small></div>
-        <blockquote>« Paëlla délicieuse commandée hier pour 30 personnes, on s’est régalés!!! »</blockquote>
-        <cite>Avis Google</cite>
+  <section class="presentation page" id="paella">
+    <div>
+      <h2>Une paëlla copieuse, généreuse et savoureuse</h2>
+      <p>C'est comme ça que nous parlons de notre paëlla, et ce sont aussi les mots qui reviennent chez nos clients : des produits frais, une belle présentation, du riz bien cuit, et des parts qui suffisent largement.</p>
+      <p>Vous nous dites pour combien de personnes, quel jour et à quelle heure : la paëlla arrive chez vous à l'heure prévue, prête à servir.</p>
+      <ul>
+        <li>Paëlla pour 10, 12, 30 personnes ou plus</li>
+        <li>Livraison à l'heure convenue</li>
+        <li>Commande par téléphone ou par SMS</li>
+      </ul>
+      <div class="actions">
+        <a class="bouton" href="#commander">Demander ma paëlla</a>
+        <a class="bouton clair" href="tel:+33628624786">Appeler</a>
       </div>
     </div>
+    <img src="https://images.unsplash.com/photo-1723240906605-1f0ed36b5efb?w=1200&q=80&fm=jpg" alt="Un cuisinier prépare une grande paëlla (photo d'illustration)">
   </section>
 
-  <div class="bande">
-    <img src="https://images.unsplash.com/photo-1723240906605-1f0ed36b5efb?w=1200&q=80&fm=jpg" alt="Une grande paëlla en cuisson (photo d'illustration)">
-    <img src="https://images.unsplash.com/photo-1630175889154-13c84d513e1d?w=900&q=80&fm=jpg" alt="Une paëlla aux crevettes et aux moules (photo d'illustration)">
-    <img src="https://images.unsplash.com/photo-1731009918050-738d0234390d?w=900&q=80&fm=jpg" alt="Une paëlla servie à la cuillère (photo d'illustration)">
+  <div class="galerie page">
+    <img src="https://images.unsplash.com/photo-1630175889154-13c84d513e1d?w=700&q=80&fm=jpg" alt="Paëlla aux crevettes et aux moules (photo d'illustration)">
+    <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=700&q=80&fm=jpg" alt="Paëlla vue du dessus (photo d'illustration)">
+    <img src="https://images.unsplash.com/photo-1731009918050-738d0234390d?w=700&q=80&fm=jpg" alt="Paëlla servie à la cuillère (photo d'illustration)">
+    <img src="https://images.unsplash.com/photo-1630175860333-5131bda75071?w=700&q=80&fm=jpg" alt="Paëlla dans sa poêle sur la table (photo d'illustration)">
   </div>
 
   <section class="commande" id="commander">
-    <div class="large">
-      <h2 class="titre">Commander, c'est simple</h2>
-      <ol class="etapes">
-        <li><h3>Vous appelez ou envoyez un SMS</h3><p>Avec la date, l'heure et le nombre de personnes.</p></li>
-        <li><h3>Royale Paëlla prépare votre paëlla</h3><p>Avec des produits frais, comme le remarquent les clients.</p></li>
-        <li><h3>Elle arrive à l'heure prévue</h3><p>Vous n'avez plus qu'à servir.</p></li>
-      </ol>
-      <div class="boutons">
-        <a class="btn plein" href="tel:+33628624786">06 28 62 47 86</a>
-        <a class="btn creux" href="sms:+33628624786">Envoyer un SMS</a>
+    <div class="page">
+      <div class="infos">
+        <h2>Commander votre paëlla</h2>
+        <p>Remplissez le formulaire : il prépare un SMS avec votre demande, vous n'avez plus qu'à l'envoyer. Nous vous répondons pour confirmer.</p>
+        <p>Vous préférez appeler ?</p>
+        <p><a class="gros" href="tel:+33628624786">06 28 62 47 86</a></p>
+        <p>Tous les jours, de 11 h à 22 h.</p>
       </div>
-      <p class="heures">Commandes tous les jours, de 11 h à 22 h.</p>
+      <form id="demande">
+        <div><label for="nb">Nombre de personnes</label><input id="nb" type="number" min="1" placeholder="12" required></div>
+        <div><label for="jour">Date</label><input id="jour" type="date" required></div>
+        <div><label for="heure">Heure de livraison</label><input id="heure" type="time" value="12:30"></div>
+        <div><label for="ville">Ville de livraison</label><input id="ville" type="text" placeholder="Votre ville"></div>
+        <div class="plein"><label for="prenom">Votre prénom</label><input id="prenom" type="text" autocomplete="given-name"></div>
+        <div class="plein"><label for="mot">Précisions (facultatif)</label><textarea id="mot" placeholder="Occasion, allergies, questions…"></textarea></div>
+        <div class="plein"><button class="bouton" type="submit">Préparer mon SMS de commande</button></div>
+        <p class="note plein">Rien n'est envoyé sans vous : le SMS s'ouvre sur votre téléphone.</p>
+      </form>
     </div>
   </section>
 
-  <section class="avis large">
-    <div class="tete">
-      <h2 class="titre">Ils ont commandé</h2>
-      <p class="note">5,0 sur 5 <span>sur 50 avis Google</span></p>
+  <section class="avis page" id="avis">
+    <div class="entete">
+      <h2>Avis clients</h2>
+      <span class="etoiles" aria-hidden="true">★★★★★</span>
+      <span class="total">5,0 sur 5, 50 avis sur Google</span>
     </div>
-    <div class="citations">
-      <figure><blockquote>« Excellente paella !!! Produit frais, très belle présentation, copieuse et très parfumée »</blockquote><figcaption>Lilia B.</figcaption></figure>
-      <figure><blockquote>« Nous avons commandé la paella pour 12 personnes, c'était excellent! La présentation était soignée , tous mes convives ont adoré. Un grand merci a Royale Paëlla. »</blockquote><figcaption>Audrey C.</figcaption></figure>
+    <div class="cartes">
+      <article class="carte">
+        <div class="qui"><span class="rond" style="background:#8e44ad">A</span><div><div class="nom">Audrey C.</div><div class="date">il y a 3 mois</div></div></div>
+        <div class="etoiles" aria-label="5 étoiles">★★★★★</div>
+        <p>Nous avons commandé la paella pour 12 personnes, c'était excellent! La présentation était soignée , tous mes convives ont adoré. Un grand merci a Royale Paëlla.</p>
+      </article>
+      <article class="carte">
+        <div class="qui"><span class="rond" style="background:#2e7d32">S</span><div><div class="nom">Sébastien M.</div><div class="date">il y a 3 mois</div></div></div>
+        <div class="etoiles" aria-label="5 étoiles">★★★★★</div>
+        <p>Excellente Paella pour 10 personnes, on aurait même pu manger à 12/13 facile ! livraison à l’heure prévue, je recommande !</p>
+      </article>
+      <article class="carte">
+        <div class="qui"><span class="rond" style="background:#c0392b">L</span><div><div class="nom">Lilia B.</div><div class="date">il y a 3 mois</div></div></div>
+        <div class="etoiles" aria-label="5 étoiles">★★★★★</div>
+        <p>Excellente paella !!! Produit frais, très belle présentation, copieuse et très parfumée</p>
+      </article>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="large">
-    <span>Royale Paëlla, traiteur paëlla sur commande. Photos d'illustration.</span>
-    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  <div class="page">
+    <div>
+      <div class="logo">Royale Paëlla</div>
+      <p>Traiteur paëlla sur commande et en livraison.</p>
+    </div>
+    <div>
+      <h3>Commandes</h3>
+      <p><a href="tel:+33628624786">06 28 62 47 86</a></p>
+      <p>Appel ou SMS</p>
+    </div>
+    <div>
+      <h3>Horaires</h3>
+      <p>Tous les jours<br>11 h – 22 h</p>
+    </div>
+    <div class="bas">
+      <span>© Royale Paëlla. Photos d'illustration.</span>
+      <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+    </div>
   </div>
 </footer>
 
@@ -211,19 +240,32 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--tomate);outline-off
   <p><strong>Éditeur :</strong> Royale Paëlla, [forme juridique], [adresse]. SIRET [à compléter]. Téléphone : 06 28 62 47 86.</p>
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <p><strong>Photos :</strong> photos d'illustration Unsplash (licence Unsplash), à remplacer par celles de Royale Paëlla.</p>
-  <p><strong>Notes et avis :</strong> Google.</p>
-  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p><strong>Avis :</strong> extraits d'avis Google, recopiés tels quels.</p>
+  <p><strong>Données personnelles :</strong> le formulaire ne transmet rien au site : il prépare un SMS sur votre téléphone. Aucun cookie de suivi.</p>
   <p>Site réalisé par Auguste Becquart.</p>
-  <form method="dialog"><button>Fermer</button></form>
+  <form method="dialog"><button class="bouton">Fermer</button></form>
 </dialog>
 
-<nav class="barre-mobile" aria-label="Commander">
-  <a class="a" href="tel:+33628624786">Appeler</a>
-  <a class="b" href="sms:+33628624786">SMS</a>
+<nav class="barre" aria-label="Commander">
+  <a class="bouton" href="tel:+33628624786">Appeler</a>
+  <a class="bouton clair" href="#commander">Commander par SMS</a>
 </nav>
 
+<script>
+document.getElementById('demande').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = function (id) { return document.getElementById(id).value.trim(); };
+  var d = v('jour') ? new Date(v('jour') + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+  var t = 'Bonjour, je souhaite commander une paëlla pour ' + v('nb') + ' personnes'
+    + (d ? ', le ' + d : '') + (v('heure') ? ' à ' + v('heure').replace(':', 'h') : '')
+    + (v('ville') ? ', livraison à ' + v('ville') : '') + '.'
+    + (v('mot') ? ' ' + v('mot') : '') + (v('prenom') ? ' ' + v('prenom') : '');
+  window.location.href = 'sms:+33628624786?&body=' + encodeURIComponent(t);
+});
+</script>
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Royale Paëlla","telephone":"+33628624786","servesCuisine":"Paëlla","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"50"}}
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Royale Paëlla","telephone":"+33628624786","servesCuisine":"Paëlla","openingHours":"Mo-Su 11:00-22:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"50"}}
 </script>
 </body>
 </html>
