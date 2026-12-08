@@ -39,6 +39,14 @@ Modèle de référence : `exemple-boulangerie/index.html`. Méthode conseillée 
 - Toujours se demander : « est-ce que ça ressemble à un vrai site de commerçant bien fait ? Est-ce attrayant ? »
 - Les autres pages (`ange-esthetique`, `la-petite-mercerie`) restent valides mais ne servent plus de modèle.
 
+## 4 bis. Personnaliser vraiment (retour d'Augusto du 8 décembre sur Royale Paëlla)
+Le générateur donne une base : ce n'est jamais suffisant tel quel. Chaque site doit être construit autour de ce qui est propre à CE commerçant :
+- ses propres mots (réponses aux avis, description « Du propriétaire » sur Google) ;
+- les détails concrets que racontent ses clients (prénom, spécialité, situations, chiffres) ;
+- une section ou une mise en forme qui n'existe que pour lui (ex. Royale Paëlla : « Pour combien de personnes ? » avec 10 / 12 / 30 et l'avis correspondant).
+Interdit : les légendes passe-partout en un mot (« Généreuse », « Soignée », « Rapide »), les phrases qu'on pourrait coller sur n'importe quel commerce du même métier.
+Exemple de référence fait à la main : `royale-paella/index.html` (ne pas utiliser `outils/donnees/royale-paella.json`, ancienne version refusée).
+
 ## 5. Contenu
 - Citations : texte exact des avis uniquement. Ne rien inventer (ni chiffre, ni fait, ni prix, ni horaire).
 - Garder : `noindex`, mentions légales à compléter (avec la mention des photos Unsplash), version mobile avec barre « Appeler / Itinéraire » ou « Réserver ».
