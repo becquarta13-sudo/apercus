@@ -4,7 +4,7 @@ Objectif : que le commerçant se dise « ce site, c'est moi ». Un aperçu gén�
 Augusto ne valide rien : l'agent vérifie lui-même, sérieusement, avant tout envoi.
 
 ## 1. Trouver le prospect
-- Zone TRÈS LARGE (décision d'Augusto, 7 décembre) : Marseille, toute la région (Aix, Aubagne, Salon, Toulon, Avignon, Nîmes, Montpellier, Nice...) et au-delà si besoin. Plus on vise large, plus on a de chances. Tous secteurs. Varier chaque jour.
+- Zone : TOUTE LA FRANCE (décision d'Augusto, 8 décembre). Varier les villes (grandes villes, villes moyennes, petites villes) et les secteurs chaque jour. Dans les messages, ne pas dire « les commerces du coin » si le commerce est loin de Marseille : « je crée des sites pour des commerçants ».
 - Choisir des commerces qui ont VRAIMENT besoin d'un site et seraient prêts à payer :
   1. leurs clients comparent avant de venir : rendez-vous, devis ou commande (toiletteur, garage, artisan, traiteur, institut, réparateur...) plutôt qu'un commerce de passage ;
   2. le gérant soigne déjà son image : il répond aux avis, publie des photos ;
