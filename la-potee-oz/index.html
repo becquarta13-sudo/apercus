@@ -5,95 +5,113 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Aperçu privé, à retirer à la mise en ligne -->
 <meta name="robots" content="noindex">
-<title>La Potée Oz - Cuisine maison, brunch et produits de saison à Béziers</title>
-<meta name="description" content="La Potée Oz, 65 boulevard de la Liberté à Béziers : la cuisine de Clothilde, produits locaux et de saison, brunch lauréat du meilleur petit déjeuner et brunch de France (catégorie gastronomique). Sur place, à emporter, livraison. 5 sur 5 sur 40 avis Google.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bricolage-grotesque@5/500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bricolage-grotesque@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/literata@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/literata@5/400-italic.css">
+<title>La Potée Oz - Restaurant, brunch primé et traiteur à Béziers</title>
+<meta name="description" content="La Potée Oz, 65 boulevard de la Liberté à Béziers. Lauréat 2023 et 2025, 3e prix 2024 du Concours du Meilleur Petit Déjeuner & Brunch de France (Tables & Auberges). Cuisine maison de Clothilde, produits locaux et de saison. Restaurant, brunch, traiteur, plateaux repas, événements. 5 sur 5 sur 40 avis Google.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/libre-caslon-display@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/600.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#2b2330;font:17px/1.7 Literata,Georgia,serif}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#2a2030;font:16.5px/1.7 "Work Sans",Arial,sans-serif}
 img{display:block;max-width:100%}
 a{color:inherit}
-.l{max-width:1080px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:700;line-height:1.1;margin:0;color:#4b2560}
+.l{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;color:#4e2266}
+p{margin:0 0 14px}
 
-.haut{display:flex;align-items:center;gap:16px;padding:14px 22px}
-.haut img{width:64px;height:64px;object-fit:cover}
-.haut .nom{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:24px;color:#4b2560;text-decoration:none}
-.haut nav{margin-left:auto;display:flex;gap:24px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500;font-size:16px}
+.haut{border-bottom:1px solid #e9e1ec}
+.haut .l{display:flex;align-items:center;gap:18px;height:84px}
+.haut img{width:58px;height:58px;object-fit:contain}
+.haut nav{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
 .haut nav a{text-decoration:none}
-.haut nav .tel{color:#d4621f}
+.haut nav a:hover{color:#d46a1c}
+.btn{display:inline-block;background:#4e2266;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px}
+.btn:hover{background:#3b1850}
+.btn.clair{background:#fff;color:#4e2266;border:1px solid #4e2266}
 
-.salle{height:520px;overflow:hidden}
-.salle img{width:100%;height:520px;object-fit:cover}
+.ouv{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:center;padding-top:56px;padding-bottom:64px}
+.ouv h1{font-size:64px;margin-bottom:22px}
+.ouv .chapo{font-size:19px;max-width:34em;color:#3d3144}
+.ouv .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.ouv figure{margin:0;height:560px;overflow:hidden}
+.ouv figure img{width:100%;height:560px;object-fit:cover}
 
-.accueil{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-top:44px;padding-bottom:56px}
-.accueil h1{font-size:46px;margin-bottom:18px}
-.accueil p{margin:0 0 14px;max-width:60ch}
-.accueil aside{font-size:16px;border-left:4px solid #d4621f;padding-left:20px;align-self:start}
-.accueil aside p{margin:0 0 10px}
-.accueil aside strong{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;color:#4b2560}
+.palmares{background:#120d14;color:#e9dfee;padding:64px 0 70px}
+.palmares h2{color:#fff;font-size:42px;max-width:16em;margin-bottom:12px}
+.palmares .intro{max-width:44em;color:#c9bccf}
+.palmares .banniere{margin:34px 0 40px;width:100%;aspect-ratio:1200/458;object-fit:cover}
+.annees{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3a2e40}
+.annees div{padding:22px 24px 0 0}
+.annees div+div{padding-left:24px;border-left:1px solid #3a2e40}
+.annees b{display:block;font-family:"Libre Caslon Display",serif;font-weight:400;font-size:40px;color:#fff;line-height:1}
+.annees span{display:block;margin-top:8px;color:#f0a35e;font-weight:600}
+.palmares .note{margin-top:30px;font-size:14px;color:#9d8fa4}
 
-.brunch{background:#4b2560;color:#f3eaf6}
-.brunch .l{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-top:56px;padding-bottom:56px;align-items:center}
-.brunch img{width:100%;height:380px;object-fit:cover}
-.brunch h2{color:#fff;font-size:34px;margin-bottom:16px}
-.brunch p{margin:0 0 14px}
-.brunch q{font-style:italic;quotes:"« " " »"}
+.cuisine{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding-top:80px;padding-bottom:80px;align-items:start}
+.cuisine h2{font-size:44px;margin-bottom:22px}
+.cuisine .photos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 260px;gap:12px;overflow:hidden}
+.cuisine .photos img{width:100%;height:260px;object-fit:cover}
+.cuisine .photos .large{grid-column:span 2}
 
-.saison{padding-top:60px;padding-bottom:30px}
-.saison h2{font-size:38px;max-width:20ch;margin-bottom:16px}
-.saison p{max-width:62ch;margin:0 0 14px}
-.trio{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:300px;gap:10px;margin-top:28px;overflow:hidden}
-.trio img{width:100%;height:300px;object-fit:cover}
+.brunch{background:#f7f2f8;padding:80px 0}
+.brunch .tete{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:36px}
+.brunch h2{font-size:44px}
+.brunch .bande{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;grid-template-rows:300px;gap:12px;overflow:hidden}
+.brunch .bande img{width:100%;height:300px;object-fit:cover}
 
-.assiettes{padding-top:40px;padding-bottom:60px}
-.assiettes h2{font-size:30px;margin-bottom:20px}
-.grille{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:10px;overflow:hidden}
-.grille img{width:100%;height:240px;object-fit:cover}
-.grille .grand{grid-row:span 2;height:490px}
-.suite{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px;gap:10px;margin-top:10px;overflow:hidden}
-.suite img{width:100%;height:220px;object-fit:cover}
+.traiteur{padding-top:80px;padding-bottom:80px;display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:start}
+.traiteur .duo{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 240px;gap:12px;overflow:hidden}
+.traiteur .duo img{width:100%;height:240px;object-fit:cover}
+.traiteur .duo .large{grid-column:span 2}
+.traiteur h2{font-size:44px;margin-bottom:22px}
+.traiteur h3{font-size:18px;font-weight:600;color:#4e2266;margin:26px 0 8px}
 
-.avis{background:#fbf3ec;padding:56px 0}
-.avis .l{max-width:820px}
-.avis h2{font-size:30px;margin-bottom:22px}
-.avis blockquote{margin:0 0 8px;font-size:20px;line-height:1.6}
-.avis cite{display:block;font-style:normal;font-size:15px;color:#6d5f72;margin-bottom:30px}
-.avis .elle{font-style:italic;font-size:18px;margin:0 0 8px}
+.avis{border-top:1px solid #e9e1ec;padding:80px 0}
+.avis .tete{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;margin-bottom:40px}
+.avis h2{font-size:44px}
+.avis .score{font-size:17px;color:#6b5d72}
+.avis .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.avis blockquote{margin:0 0 14px;font-family:"Libre Caslon Display",serif;font-size:21px;line-height:1.45;color:#2a2030}
+.avis cite{font-style:normal;font-size:14px;color:#6b5d72}
 
-.infos{padding-top:56px;padding-bottom:60px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.infos h2{font-size:30px;margin-bottom:16px}
-.infos table{border-collapse:collapse;font-size:16px}
-.infos td{padding:4px 22px 4px 0;vertical-align:top}
-.infos p{margin:0 0 12px}
-.infos .gros{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:28px;color:#d4621f;text-decoration:none}
+.infos{background:#4e2266;color:#f1e8f5;padding:72px 0}
+.infos .l{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:56px}
+.infos h2{color:#fff;font-size:34px;margin-bottom:18px}
+.infos table{border-collapse:collapse;font-size:15.5px}
+.infos td{padding:5px 24px 5px 0;vertical-align:top}
+.infos .tel{font-family:"Libre Caslon Display",serif;font-size:34px;color:#fff;text-decoration:none;display:block;margin-bottom:10px}
+.infos a{color:#fff}
 
-footer{font-size:14px;color:#77697b;border-top:1px solid #e6dce9}
-footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:22px}
+footer{font-size:13.5px;color:#7a6c80}
+footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:24px}
 footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
-dialog{max-width:560px;border:0;padding:26px;font-size:15px}
-dialog::backdrop{background:rgba(30,15,35,.5)}
+dialog{max-width:560px;border:0;padding:28px;font-size:15px}
+dialog::backdrop{background:rgba(18,13,20,.6)}
 .mobile{display:none}
-a:focus-visible,button:focus-visible{outline:3px solid #d4621f;outline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid #f0a35e;outline-offset:2px}
 
-@media (max-width:800px){
-  .haut nav a:not(.tel){display:none}
-  .salle,.salle img{height:300px}
-  .accueil,.brunch .l,.infos{grid-template-columns:1fr;gap:28px}
-  .accueil h1{font-size:34px}
-  .brunch img{height:260px}
-  .trio{grid-template-columns:1fr;grid-template-rows:none}
-  .grille{grid-template-columns:1fr 1fr;grid-template-rows:none}
-  .grille .grand{grid-column:span 2;grid-row:auto;height:260px}
-  .grille img{height:180px}
-  .suite{grid-template-columns:1fr 1fr;grid-template-rows:none}
-  .suite img{height:120px}
-  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#4b2560}
-  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
-  .mobile a+a{border-left:1px solid #6d4482}
+@media (max-width:900px){
+  .haut nav a:not(.btn){display:none}
+  .ouv,.cuisine,.brunch .tete,.traiteur,.infos .l{grid-template-columns:1fr;gap:32px}
+  .ouv h1{font-size:44px}
+  .ouv figure,.ouv figure img{height:380px}
+  .palmares h2,.cuisine h2,.brunch h2,.traiteur h2,.avis h2{font-size:34px}
+  .annees b{font-size:30px}
+  .annees div+div{padding-left:14px}
+  .annees div{padding-right:10px}
+  .annees span{font-size:14px}
+  .cuisine .photos{grid-template-rows:180px 180px}
+  .cuisine .photos img{height:180px}
+  .brunch .bande{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px}
+  .brunch .bande img{height:200px}
+  .traiteur .duo{grid-template-rows:180px 180px}
+  .traiteur .duo img{height:180px}
+  .avis .cols{grid-template-columns:1fr;gap:34px}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#4e2266;z-index:5}
+  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-weight:600}
+  .mobile a+a{border-left:1px solid #6e4486}
   footer{padding-bottom:70px}
 }
 </style>
@@ -101,105 +119,148 @@ a:focus-visible,button:focus-visible{outline:3px solid #d4621f;outline-offset:2p
 <body>
 
 <header class="haut">
-  <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SCUCrf0nHHX3QHvShvbAo6QbcI-BunTLnvtkzMu2nZ5zDYGeo6Jnvicnte9tCE0XXdPkB0-SZWCKvHtRJ0vOrF7DLgrc7vkX8vtKBkYomW2fHLbn8C9KmnXNTIbL1mLe1mHE8L9g=w1400-h1400-k-no" alt="Logo de La Potée Oz">
-  <a class="nom" href="#">La Potée Oz</a>
-  <nav>
-    <a href="#brunch">Le brunch</a>
-    <a href="#assiettes">Dans l'assiette</a>
-    <a href="#infos">Horaires</a>
-    <a class="tel" href="tel:+33777850350">07 77 85 03 50</a>
-  </nav>
+  <div class="l">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SCUCrf0nHHX3QHvShvbAo6QbcI-BunTLnvtkzMu2nZ5zDYGeo6Jnvicnte9tCE0XXdPkB0-SZWCKvHtRJ0vOrF7DLgrc7vkX8vtKBkYomW2fHLbn8C9KmnXNTIbL1mLe1mHE8L9g=w1400-h1400-k-no" alt="La Potée Oz">
+    <nav>
+      <a href="#palmares">Palmarès</a>
+      <a href="#cuisine">La cuisine</a>
+      <a href="#brunch">Le brunch</a>
+      <a href="#traiteur">Traiteur et événements</a>
+      <a href="#infos">Horaires</a>
+      <a class="btn" href="tel:+33777850350">Réserver une table</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <div class="salle"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TYUL_3PhdLknfcqesi74lYznYMbZWAzzs0q49aZsOj8K5EUJW04Yf0ynbZtSJ9dwr4YzK9fIV7re4DKaSAjzL6ShcejZ91edYTiUTkWOzYU_DXFRDKp305n6P6DhNgkrrCZUAeLQsWG0Gr=w1400-h1400-k-no" alt="La salle de La Potée Oz"></div>
-
-  <section class="l accueil">
+  <section class="l ouv">
     <div>
-      <h1>La cuisine de Clothilde, boulevard de la Liberté</h1>
-      <p>À La Potée Oz, Clothilde cuisine ce que la saison lui donne, avec des produits d'ici. Elle voulait un endroit « comme à la maison », et c'est souvent elle qui vous sert à table.</p>
-      <p>Le soir en début de semaine, la journée du jeudi au samedi, et le brunch du dimanche. Vous pouvez manger sur place, emporter ou vous faire livrer.</p>
+      <h1>La Potée Oz, restaurant et brunch à Béziers</h1>
+      <p class="chapo">La cuisine maison de Clothilde, faite avec des produits locaux et de saison. Primée trois années de suite au Concours du Meilleur Petit Déjeuner &amp; Brunch de France.</p>
+      <p>Boulevard de la Liberté : le soir du lundi au mercredi, en journée du jeudi au samedi, et le brunch du dimanche. Sur place, à emporter ou en livraison.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+33777850350">Réserver au 07 77 85 03 50</a>
+        <a class="btn clair" href="#traiteur">Traiteur et événements</a>
+      </div>
     </div>
-    <aside>
-      <p><strong>Pensez à réserver votre table</strong></p>
-      <p><a href="tel:+33777850350">07 77 85 03 50</a></p>
-      <p>65 boulevard de la Liberté<br>34500 Béziers</p>
-    </aside>
+    <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TYUL_3PhdLknfcqesi74lYznYMbZWAzzs0q49aZsOj8K5EUJW04Yf0ynbZtSJ9dwr4YzK9fIV7re4DKaSAjzL6ShcejZ91edYTiUTkWOzYU_DXFRDKp305n6P6DhNgkrrCZUAeLQsWG0Gr=w1400-h1400-k-no" alt="La salle de La Potée Oz"></figure>
   </section>
 
-  <section class="brunch" id="brunch">
+  <section class="palmares" id="palmares">
     <div class="l">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RT1DslGeNTlw46XwKOzwPyq255AfLs7alvLbau7iB3E0K1bOw0R3src-w3JRo9mO3a1HHqMg6hJiE1oss6ZG7nF-mS1CufYFGL85XbrU-MLQMgYnGMmxvLR8gxYYKnKuLX8vYXHggU9Kfj=w1400-h1400-k-no" alt="Les trophées du meilleur petit déjeuner et brunch de France">
-      <div>
-        <h2>Trois années de suite parmi les meilleurs brunchs de France</h2>
-        <p>Lauréate en 2023, troisième prix en 2024, et de nouveau lauréate en 2025 du meilleur petit déjeuner et brunch de France, catégorie gastronomique.</p>
-        <p>Clothilde l'annonçait ainsi : <q>Pensez à réserver votre table.</q></p>
+      <h2>Trois trophées en trois ans</h2>
+      <p class="intro">Le Concours du Meilleur Petit Déjeuner &amp; Brunch de France est organisé par Tables &amp; Auberges de France &amp; International. La Potée Oz y concourt dans la catégorie gastronomique.</p>
+      <img class="banniere" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RT1DslGeNTlw46XwKOzwPyq255AfLs7alvLbau7iB3E0K1bOw0R3src-w3JRo9mO3a1HHqMg6hJiE1oss6ZG7nF-mS1CufYFGL85XbrU-MLQMgYnGMmxvLR8gxYYKnKuLX8vYXHggU9Kfj=w1400-h1400-k-no" alt="Les trois trophées du Concours du Meilleur Petit Déjeuner et Brunch de France : lauréat 2023, 3e prix 2024, lauréat 2025">
+      <div class="annees">
+        <div><b>2023</b><span>Lauréat</span></div>
+        <div><b>2024</b><span>3<sup>e</sup> prix</span></div>
+        <div><b>2025</b><span>Lauréat</span></div>
       </div>
     </div>
   </section>
 
-  <section class="l saison">
-    <h2>Local c'est vital, de saison c'est trop bon</h2>
-    <p>C'est la devise de la maison : des produits locaux, et des plats qui suivent la saison.</p>
-    <div class="trio">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S85z5oFoMzLyGjMqJiH8ewB18p8F4jqOf3w_pI536MIxXqVvq8EyNcdWfw4i6FkMy2u7H28-nDLzPdkAnMuUivthl-5EGlVEMNQjYA01dtTQZJP30gtnOFoGgXzGOhDXDp4W62=w1400-h1400-k-no" alt="Framboises">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SyMr-HjdkxZaNtjRbXcdJHDvUrv7iEFXzhXEob-9VXz5_Wc6mq1LYDhTtYvzolmaMTqcDHIW41krLn0XkfmolCbFJ5NyT2p9A_ma3EqX1BDB17qr6D657pRsesQZQuu3uRYp0A=w1400-h1400-k-no" alt="Légumes de saison">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6wtoziRgRkgy0Qt_NXVC5vlL4DnNdVzhB--cWderJdXrGO8tRT-2X-8_s-MGp5YmHP-KSH8hHuN-EnepJMmuG_S0aQQWW35RqQ8DZ6dtNgseuAqUChgw-qEeMkPWTlg2D-rOw=w1400-h1400-k-no" alt="Une assiette de La Potée Oz">
+  <section class="l cuisine" id="cuisine">
+    <div>
+      <h2>Local c'est vital, de saison c'est trop bon</h2>
+      <p>C'est la devise de la maison, et elle se vérifie dans l'assiette. Tout est fait sur place : fruits et légumes de saison, viande et produits frais achetés directement chez les producteurs du coin, que Clothilde va souvent chercher elle-même.</p>
+      <p>La carte suit donc ce qui pousse. Cuisinière et souvent serveuse en salle, Clothilde reçoit dans un lieu qu'elle a voulu « comme à la maison », avec un décor d'objets de toutes origines et de tout temps.</p>
+    </div>
+    <div class="photos">
+      <img class="large" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SyMr-HjdkxZaNtjRbXcdJHDvUrv7iEFXzhXEob-9VXz5_Wc6mq1LYDhTtYvzolmaMTqcDHIW41krLn0XkfmolCbFJ5NyT2p9A_ma3EqX1BDB17qr6D657pRsesQZQuu3uRYp0A=w1400-h1400-k-no" alt="Patates douces d'un producteur local">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S85z5oFoMzLyGjMqJiH8ewB18p8F4jqOf3w_pI536MIxXqVvq8EyNcdWfw4i6FkMy2u7H28-nDLzPdkAnMuUivthl-5EGlVEMNQjYA01dtTQZJP30gtnOFoGgXzGOhDXDp4W62=w1400-h1400-k-no" alt="Framboises cueillies chez le producteur">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6wtoziRgRkgy0Qt_NXVC5vlL4DnNdVzhB--cWderJdXrGO8tRT-2X-8_s-MGp5YmHP-KSH8hHuN-EnepJMmuG_S0aQQWW35RqQ8DZ6dtNgseuAqUChgw-qEeMkPWTlg2D-rOw=w1400-h1400-k-no" alt="Une entrée de La Potée Oz">
     </div>
   </section>
 
-  <section class="l assiettes" id="assiettes">
-    <h2>Dans l'assiette</h2>
-    <div class="grille">
-      <img class="grand" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9d4ip-jASJA7wjHVxT1tn3T78cJ3LrFHSVSZJaHK5rJhnhaSJYPcgh9k_tBxiG6FS0N-1m_x3IclxkiUH_21iL3hnh_uCBxo4N0zH5kQlVXShnOVJbAjw5-zCnuluDGuupYA9=w1400-h1400-k-no" alt="Plat du jour">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6rTDdCGVxzff7Cax_pcBqfltd1L664MPYLljSbrA2q7gjb2vbft3DTrKr_ExHR-3aXSKsgFfkcmvciOAAMJuRE6_NPiNqzyTpSf-rf5YLVJyEA8f4A_mAc9lyALH2ntZQPgcFSQ=w1400-h1400-k-no" alt="Assiette">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7TEgF6Bjs47DUUZwJmjJBDBiJSU4pp7bhphNHtW3vRASx3tvWfWp8uXID8Ce2pKegeCIQynTIQK3d9GtfgveMb1nii_YlM6gsX0mL2WaiGyeq93oEWgfZ1kyHK47eFyeZiHEx9UfF9FTV=w1400-h1400-k-no" alt="Dessert">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAqh6cOQMlVreuO467QXOHtlPVGTujRldPVF9tG5ogpQ2n_htOWkti3rhHju2OiR21I_VeaPaEARKl9-oRQ99W0arJlrq1d4BXK8MmZwluED-B4CKsREQaCWcv3SJOfLG_tMzXug=w1400-h1400-k-no" alt="Verrines">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlCdwllnv0tkGJ8i_Ed_MzMPb2v-eEzcXU-NPBGtlPveO-QCiq1HFLdYbyzeJKW2otqT2wHOi245JR5U6exRK0YYesWK9bxO5OQGyvGuz4rVlmae-YB0A90RA3W0aOriM1ciYT=w1400-h1400-k-no" alt="Brownies maison">
+  <section class="brunch" id="brunch">
+    <div class="l">
+      <div class="tete">
+        <h2>Le brunch du dimanche</h2>
+        <div>
+          <p>Le brunch qui a valu les trophées. La carte se compose sur mesure : plusieurs menus, ou chaque plat au détail.</p>
+          <p>Le dimanche de 10 h 30 à 17 h. Il est conseillé de réserver sa table.</p>
+        </div>
+      </div>
+      <div class="bande">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9d4ip-jASJA7wjHVxT1tn3T78cJ3LrFHSVSZJaHK5rJhnhaSJYPcgh9k_tBxiG6FS0N-1m_x3IclxkiUH_21iL3hnh_uCBxo4N0zH5kQlVXShnOVJbAjw5-zCnuluDGuupYA9=w1400-h1400-k-no" alt="Assiette du brunch">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6rTDdCGVxzff7Cax_pcBqfltd1L664MPYLljSbrA2q7gjb2vbft3DTrKr_ExHR-3aXSKsgFfkcmvciOAAMJuRE6_NPiNqzyTpSf-rf5YLVJyEA8f4A_mAc9lyALH2ntZQPgcFSQ=w1400-h1400-k-no" alt="Assiette de légumes de saison">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7TEgF6Bjs47DUUZwJmjJBDBiJSU4pp7bhphNHtW3vRASx3tvWfWp8uXID8Ce2pKegeCIQynTIQK3d9GtfgveMb1nii_YlM6gsX0mL2WaiGyeq93oEWgfZ1kyHK47eFyeZiHEx9UfF9FTV=w1400-h1400-k-no" alt="Dessert">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAqh6cOQMlVreuO467QXOHtlPVGTujRldPVF9tG5ogpQ2n_htOWkti3rhHju2OiR21I_VeaPaEARKl9-oRQ99W0arJlrq1d4BXK8MmZwluED-B4CKsREQaCWcv3SJOfLG_tMzXug=w1400-h1400-k-no" alt="Verrines aux framboises">
+      </div>
     </div>
-    <div class="suite">
+  </section>
+
+  <section class="l traiteur" id="traiteur">
+    <div class="duo">
+      <img class="large" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlCdwllnv0tkGJ8i_Ed_MzMPb2v-eEzcXU-NPBGtlPveO-QCiq1HFLdYbyzeJKW2otqT2wHOi245JR5U6exRK0YYesWK9bxO5OQGyvGuz4rVlmae-YB0A90RA3W0aOriM1ciYT=w1400-h1400-k-no" alt="Gâteaux maison aux framboises">
       <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoX0foITRJsnCBbDy8EtP8wWPpvJS1qGY00eMfmzxjerhomAeA542ZSZXSGDhNiK1sYvHIPNOpGMhH59Lcz4fsQ1J3C_EUO-zLcmwN5mT6XwGuiAPgvZ2FRMAquPtFZtaufo1v=w1400-h1400-k-no" alt="Verrine">
       <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Si3aDiJbzHCMMdNPM8uCCNPFhOjk_lEelgoKbVrXAx2egQx05BDdXPg3A9G8WfotY4wxf7u_cCosbv76oWK12UjlMu3OF_9gaKHmDbkaJOAwTgVBQ5Rf-XYVBjUz7gSreHUSf9dA=w1400-h1400-k-no" alt="Cookies maison">
+    </div>
+    <div>
+      <h2>Traiteur, entreprises et événements</h2>
+      <p>La même cuisine se déplace. Clothilde prépare des repas pour les anniversaires et les fêtes de famille, et a déjà cuisiné pour un anniversaire de 65 invités. On en parle ensemble pour trouver la formule qui convient à l'événement.</p>
+      <h3>Plateaux repas pour les entreprises</h3>
+      <p>Formule entrée, plat, dessert, livrée chaude et prête à servir, pour les réunions et les déjeuners d'équipe.</p>
+      <p><a class="btn" href="sms:+33777850350?body=Bonjour%20Clothilde%2C%20je%20souhaite%20un%20devis%20traiteur%20pour%20">Demander un devis par SMS</a></p>
     </div>
   </section>
 
   <section class="avis">
     <div class="l">
-      <h2>5 sur 5, sur 40 avis Google</h2>
-      <blockquote>« Un lieu atypique où l'on se sent immédiatement bien. La propriétaire, cuisinière passionnée et talentueuse, nous fait découvrir des saveurs authentiques à travers des mets de grande qualité, élaborés avec des produits locaux. »</blockquote>
-      <cite>Stéphanie Lonjarret</cite>
-      <p class="elle">« Un espace que je voulais comme à la maison… »</p>
-      <cite>Clothilde, en réponse à un avis</cite>
+      <div class="tete">
+        <h2>Ce qu'en disent les clients</h2>
+        <span class="score">5,0 sur 5, 40 avis Google</span>
+      </div>
+      <div class="cols">
+        <div>
+          <blockquote>« Excellente cuisine et un service impeccable! Grâce à son écoute active, sa réactivité et son professionnalisme, nous avons trouvé le format idéal pour mon anniversaire. Tous les invités (65 au total) n'ont fait que des compliments ! »</blockquote>
+          <cite>Fanny Czajkowski</cite>
+        </div>
+        <div>
+          <blockquote>« Une adresse incontournable ! On comprend rapidement pourquoi La Potée Oz a remporté plusieurs fois le titre du meilleur brunch gastronomique de France! »</blockquote>
+          <cite>Julien Moreau</cite>
+        </div>
+        <div>
+          <blockquote>« Son brunch est un véritable moment hors du temps, généreux et raffiné. Une adresse incontournable pour les amateurs de cuisine maison, créative et sincère. »</blockquote>
+          <cite>Stéphanie Lonjarret</cite>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="l infos" id="infos">
-    <div>
-      <h2>Horaires</h2>
-      <table>
-        <tr><td>Lundi, mardi, mercredi</td><td>18 h – 22 h</td></tr>
-        <tr><td>Jeudi, vendredi, samedi</td><td>10 h – 18 h</td></tr>
-        <tr><td>Dimanche</td><td>10 h 30 – 17 h</td></tr>
-      </table>
-      <p style="margin-top:14px">Sur place, à emporter et en livraison.</p>
-    </div>
-    <div>
-      <h2>Réserver</h2>
-      <p><a class="gros" href="tel:+33777850350">07 77 85 03 50</a></p>
-      <p>65 boulevard de la Liberté, 34500 Béziers<br><a href="https://www.google.com/maps/search/?api=1&query=La+Pot%C3%A9e+Oz+65+boulevard+de+la+Libert%C3%A9+34500+B%C3%A9ziers">Voir l'itinéraire</a></p>
+  <section class="infos" id="infos">
+    <div class="l">
+      <div>
+        <h2>Horaires</h2>
+        <table>
+          <tr><td>Lundi au mercredi</td><td>18 h – 22 h</td></tr>
+          <tr><td>Jeudi au samedi</td><td>10 h – 18 h</td></tr>
+          <tr><td>Dimanche, brunch</td><td>10 h 30 – 17 h</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2>Adresse</h2>
+        <p>65 boulevard de la Liberté<br>34500 Béziers</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=La+Pot%C3%A9e+Oz+65+boulevard+de+la+Libert%C3%A9+34500+B%C3%A9ziers">Voir l'itinéraire</a></p>
+      </div>
+      <div>
+        <h2>Réserver</h2>
+        <a class="tel" href="tel:+33777850350">07 77 85 03 50</a>
+        <p>Sur place, à emporter, livraison.</p>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="l">
-    <span>La Potée Oz, 65 boulevard de la Liberté, Béziers</span>
+    <span>La Potée Oz, 65 boulevard de la Liberté, 34500 Béziers</span>
     <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
   </div>
 </footer>
 
 <dialog id="legal" aria-labelledby="t-legal">
-  <h2 id="t-legal" style="font-size:22px;margin-bottom:10px">Mentions légales</h2>
+  <h2 id="t-legal" style="font-size:24px;margin-bottom:12px">Mentions légales</h2>
   <p><strong>Éditeur :</strong> La Potée Oz, [forme juridique], 65 boulevard de la Liberté, 34500 Béziers. SIRET [à compléter]. Téléphone : 07 77 85 03 50.</p>
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <p><strong>Photos :</strong> La Potée Oz (fiche Google).</p>
