@@ -38,11 +38,8 @@ h1,h2,h3{font-family:Fredoka,Arial,sans-serif;font-weight:600;line-height:1.15;m
 
 .poils{background:#1d3557;color:#e8edf3;padding:42px 0}
 .poils h2{color:#fff;font-size:30px;margin-bottom:8px}
-.poils > .l > p{margin:0 0 22px;max-width:640px}
-.races{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 24px;padding:0;list-style:none;font-weight:700;color:#e9a23b;font-size:19px}
-.deux{display:grid;grid-template-columns:1fr 1fr;gap:36px}
-.deux h3{color:#fff;font-size:21px;margin-bottom:6px}
-.deux p{margin:0}
+.poils > .l > p{margin:0 0 14px;max-width:700px}
+.poils .suite{margin:0;max-width:700px}
 
 .histoire{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;padding:46px 20px;align-items:center}
 .histoire img{width:100%;height:380px;object-fit:cover;border-radius:6px}
@@ -83,7 +80,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #e9a23b;outline-offset:2p
   .photos-haut{grid-template-columns:1fr 1fr}
   .photos-haut img{height:170px}
   .une h1{font-size:30px}
-  .deux,.histoire,.cols,.infos{grid-template-columns:1fr;gap:24px}
+  .histoire,.cols,.infos{grid-template-columns:1fr;gap:24px}
   .histoire img{height:260px}
   .grille{grid-template-columns:1fr 1fr}
   footer{padding-bottom:70px}
@@ -126,20 +123,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #e9a23b;outline-offset:2p
   <section class="poils" id="poils">
     <div class="l">
       <h2>Les poils difficiles, c'est son truc</h2>
-      <p>Les chiens à poil de bourre ou à pelage laineux demandent du temps et de la technique. Ce sont eux qui reviennent le plus souvent dans les avis :</p>
-      <ul class="races">
-        <li>Chow-chow</li><li>Spitz</li><li>Samoyède</li><li>Shetland</li><li>Cocker</li><li>Norfolk terrier</li>
-      </ul>
-      <div class="deux">
-        <div>
-          <h3>L'épilation</h3>
-          <p>Tous les toiletteurs ne la pratiquent pas. Sur Gimli, un Norfolk terrier, elle a rendu le poil tout doux.</p>
-        </div>
-        <div>
-          <h3>Le démêlage</h3>
-          <p>Quand le poil est plein de nœuds, Alexandre peut conseiller de préparer le pelage pendant une semaine avant le toilettage, pour ne pas faire mal au chien.</p>
-        </div>
-      </div>
+      <p>Les chiens à poil de bourre ou à pelage laineux demandent du temps et de la technique. Ce sont eux qui reviennent le plus souvent dans les avis.</p>
+      <p class="suite">Chow-chows, spitz, samoyèdes, mais aussi Shetland, cocker ou Norfolk terrier. Alexandre fait aussi l'épilation, que tous les toiletteurs ne pratiquent pas : sur Gimli, un Norfolk terrier, elle a rendu le poil tout doux. Et quand un pelage est plein de nœuds, il peut conseiller de le préparer pendant une semaine avant le toilettage, pour ne pas faire mal au chien.</p>
     </div>
   </section>
 

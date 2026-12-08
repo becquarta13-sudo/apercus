@@ -44,20 +44,10 @@ h1,h2,h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:700;
 .mot blockquote{margin:0;font-size:19px;line-height:1.45}
 .mot p{margin:10px 0 0;font-size:14px;color:#666}
 
-.travaux{background:#f2f2f0;padding:40px 0}
-.travaux h2{font-size:30px;margin-bottom:16px}
-.liste{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin:0;padding:0;list-style:none}
-.liste li{padding:12px 0;border-bottom:1px solid #d9d9d5}
-.liste b{display:block;font-weight:500}
-.liste span{color:#555;font-size:15px}
-
-.voitures{padding:44px 20px 10px}
-.voitures h2{font-size:30px;margin-bottom:6px}
-.voitures > p{margin:0 0 20px;color:#555}
-.cas{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.cas h3{font-size:22px;margin-bottom:6px}
-.cas p{margin:0;font-size:15px}
-.cas .qui{display:block;margin-top:6px;font-size:13px;color:#777}
+.travaux{background:#f2f2f0;padding:42px 0}
+.texte{max-width:760px}
+.travaux h2{font-size:30px;margin-bottom:14px}
+.travaux p{margin:0 0 14px;font-size:17px}
 
 .atelier{padding:44px 20px}
 .atelier h2{font-size:30px;margin-bottom:16px}
@@ -98,8 +88,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #c62f22;outline-offset:2p
   .bande img:first-child{grid-column:1/3;height:220px}
   .une{grid-template-columns:1fr;gap:26px;padding-top:28px}
   .une h1{font-size:34px}
-  .liste{grid-template-columns:1fr}
-  .cas{grid-template-columns:1fr 1fr}
   .grille{grid-template-columns:1fr 1fr}
   .trois,.infos{grid-template-columns:1fr}
   footer{padding-bottom:70px}
@@ -116,7 +104,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #c62f22;outline-offset:2p
     <img class="logo" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TpIfXNbh5Xzcr61MjZMdaO80-CbPnBcUuZn6WU1lFv9IwfwfOFWUfNwWzqhYkOXI1rziG7VGKo_XAK9sX8pn90sUIwKAOUsZlYsLnNZ7ptCIl6_D4Su_z9noWoL5Pag_tesozCcAo9jK_o=w1400-h1400-k-no" alt="Logo DISTRiYAGE Mécanique">
     <a class="nom" href="#">DISTRiYAGE<small>Distribution &amp; embrayage</small></a>
     <nav aria-label="Menu">
-      <a href="#travaux">Travaux</a>
+      <a href="#travaux">Le garage</a>
       <a href="#atelier">L'atelier</a>
       <a href="#avis">Avis</a>
       <a class="tel" href="tel:+33640135894">06 40 13 58 94</a>
@@ -148,27 +136,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #c62f22;outline-offset:2p
   </section>
 
   <section class="travaux" id="travaux">
-    <div class="l">
-      <h2>Les travaux</h2>
-      <ul class="liste">
-        <li><b>Embrayage</b><span>Remplacement rapide, toutes marques</span></li>
-        <li><b>Distribution</b><span>Courroie ou chaîne, toutes marques</span></li>
-        <li><b>Diagnostic</b><span>Recherche de panne, même quand d'autres garages n'ont pas trouvé</span></li>
-        <li><b>Freinage</b><span>Pris en urgence pour rouler en sécurité</span></li>
-        <li><b>Révision et entretien</b><span>Avec des pièces de qualité</span></li>
-        <li><b>Mécanique toutes marques</b><span>Kia, Mercedes, Ford, Volkswagen et les autres</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="voitures l">
-    <h2>Passés par le garage</h2>
-    <p>Ce que racontent les clients, en quelques mots.</p>
-    <div class="cas">
-      <div><h3>Une Kia d'Alsace</h3><p>Embrayage cassé en arrivant en vacances à Aubagne, aucun garage ne voulait la prendre. Réparée.</p><span class="qui">Philippe, juillet</span></div>
-      <div><h3>Une Mercedes récente</h3><p>Plusieurs garages sans solution avant. La panne a été trouvée rapidement.</p><span class="qui">Anass, juillet</span></div>
-      <div><h3>Une Ford Fiesta</h3><p>Embrayage remplacé en pleine période de congés, à un prix correct.</p><span class="qui">Anne Marie, août</span></div>
-      <div><h3>Une Golf GTI</h3><p>« de vrais réparations avec des pièces de qualité »</p><span class="qui">Dylan, septembre</span></div>
+    <div class="l texte">
+      <h2>Ce qu'on fait au garage</h2>
+      <p>Surtout des embrayages et des distributions, courroie ou chaîne, sur toutes les marques. Un client a fait remplacer son embrayage en 3 à 4 heures. Mais aussi le diagnostic quand personne ne trouve la panne, le freinage, la révision et l'entretien courant.</p>
+      <p>Les clients viennent avec des voitures très différentes. L'été dernier, une famille alsacienne en vacances à Aubagne est arrivée avec l'embrayage de sa Kia cassé : aucun autre garage ne voulait la prendre. Un autre client avait une Mercedes récente que plusieurs garages n'avaient pas su réparer ; la panne a été trouvée rapidement. Il y a eu aussi une Ford Fiesta en pleine période de congés, une Golf GTI, et beaucoup d'autres.</p>
     </div>
   </section>
 
