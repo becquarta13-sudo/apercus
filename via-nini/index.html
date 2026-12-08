@@ -37,10 +37,10 @@ h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.15;margi
 .stand{padding:50px 20px 20px}
 .stand h2{font-size:32px;margin-bottom:6px}
 .stand > p{margin:0 0 26px;color:#5c554f;max-width:640px}
-.produits{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 26px}
-.produits img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:10px}
-.produits h3{font-size:22px;margin-bottom:4px}
-.produits p{margin:0;color:#5c554f;font-size:16px}
+.rang{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center;margin-bottom:30px}
+.rang img{width:100%;height:300px;object-fit:cover}
+.rang p{margin:0;font-size:19px;max-width:460px}
+.rang.inverse img{order:2}
 
 .bande{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:46px 0 0}
 .bande img{width:100%;height:220px;object-fit:cover}
@@ -78,7 +78,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #c8102e;outline-offset:2p
   .ouverture img{height:260px}
   .ouverture .txt{padding:28px 20px}
   .ouverture h1{font-size:30px}
-  .produits{grid-template-columns:1fr 1fr}
+  .rang{grid-template-columns:1fr;gap:14px}
+  .rang img{height:220px}
+  .rang.inverse img{order:0}
   .bande{grid-template-columns:1fr 1fr}
   .bande img{height:150px}
   .bande img:nth-child(5){display:none}
@@ -114,14 +116,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #c8102e;outline-offset:2p
 <main>
   <section class="stand l" id="stand">
     <h2>Au stand</h2>
-    <p>Des produits italiens choisis avec soin, et des spécialités faites maison. Les clients reviennent surtout pour ça :</p>
-    <div class="produits">
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxuXYOeEct1HL3Ln198431a8iI_Kiix-8_roOO9YhNKkg4kfJiXQef_pZOb3g9XWZeAORRLSIiZ-SQOIjMFBGVA-WHkcKmoPD9Mf2CscG2wcfC-AyWLP4aJFcAKY0Wuw5eeAOxhj2fdZJF=w1400-h1400-k-no" alt="Arancino coupé en deux" loading="lazy"><h3>Les arancini</h3><p>La spécialité du stand. Celui à la truffe et au gorgonzola est un des grands favoris.</p></div>
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOEjfbusGK6oxRCmHa9gOYmndtrAuHbhRdjwLSpnchknhMvJKAkjDJY_F_I8BUJV0pkRoghLWlc_veLRh46gpsnCJILYZHgDhzW9tDFCOV1nSbyiqJPuy7RiW1iu3N5hwHnTfVv53bnnJ2=w1400-h1400-k-no" alt="Beignets italiens" loading="lazy"><h3>Les beignets</h3><p>Croustillants dehors, moelleux dedans. Au citron, entre autres.</p></div>
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvPD1Ru2q3cqsD6x8jRqg2RZaoANfZqk_OWbYDQDnAESrX3B-l5PIUoZIczDmMTuelutgml9cElslccD8zJjlucMTl9xcPcdioNcDQxffJ57zBBQjRjSvlnEuHIvG-dZ4cQSJbrcho9EFq=w1400-h1400-k-no" alt="Fromages italiens sur l'étal" loading="lazy"><h3>Les fromages</h3><p>Fromages italiens, et un chèvre dont les clients parlent encore.</p></div>
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhM-NDNbiT2Xd3xsNsjGdga73kMT4vHqF7Aa4RD8iApUlnzxq6Ym5MJAhUu_H5nH8ix4OyEQwO3P4ZoWsxfmZBfi3Z7OrboK-0C_iZ69gW3zOxi3sJl1blPZqEVZ3yujYz_G3iwkRqTpyA=w1400-h1400-k-no" alt="Saucissons italiens" loading="lazy"><h3>Les charcuteries</h3><p>Saucissons et charcuteries pour un repas sur le pouce ou à partager.</p></div>
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QE8vq-bbULyJ6JdrByYb9pFEkYLy8_NlUiQpg5lQKW9oTmzcMNP-oBIWQZ2bG-ABHnrEVAwZ5iHRi7ZG1iH44-XxgwvOULPON0JjiVSO_zD4Q20Twbmxdmsw7bB8NAVhCF6hwBwEV17LVi=w1400-h1400-k-no" alt="Plats traiteur au stand" loading="lazy"><h3>Les plats traiteur</h3><p>Généreux et goûteux, à emporter.</p></div>
-      <div><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2uu_uWfuMP15N-6WmRHvXpGJwOUcxJEOeoTeQN_a6niYvzi548tE05chvEJGvKr4WicJsg0yOdCg2YMTWLLcit3HhEJK7pmmYWuDyMG4_cTIMt_LzIFJoP7OlwKzw7gzW9XUtIuoYFRgD=w1400-h1400-k-no" alt="Spécialités maison au stand" loading="lazy"><h3>Les spécialités maison</h3><p>Préparées par Nikita et son mari. « On sent le fait maison », disent les clients.</p></div>
+    <p>Des produits italiens choisis avec soin, et des spécialités faites maison.</p>
+    <div class="rang">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxuXYOeEct1HL3Ln198431a8iI_Kiix-8_roOO9YhNKkg4kfJiXQef_pZOb3g9XWZeAORRLSIiZ-SQOIjMFBGVA-WHkcKmoPD9Mf2CscG2wcfC-AyWLP4aJFcAKY0Wuw5eeAOxhj2fdZJF=w1400-h1400-k-no" alt="Arancino coupé en deux" loading="lazy">
+      <p>Les arancini, c'est la spécialité du stand. Il y en a plusieurs, et celui à la truffe et au gorgonzola fait partie des grands favoris. Beaucoup de clients passent juste pour ça.</p>
+    </div>
+    <div class="rang inverse">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOEjfbusGK6oxRCmHa9gOYmndtrAuHbhRdjwLSpnchknhMvJKAkjDJY_F_I8BUJV0pkRoghLWlc_veLRh46gpsnCJILYZHgDhzW9tDFCOV1nSbyiqJPuy7RiW1iu3N5hwHnTfVv53bnnJ2=w1400-h1400-k-no" alt="Beignets italiens" loading="lazy">
+      <p>Les beignets sont croustillants dehors et moelleux dedans, au citron entre autres. Pour la Saint-Nicolas, il y en a jusqu'au 20 décembre.</p>
+    </div>
+    <div class="rang">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvPD1Ru2q3cqsD6x8jRqg2RZaoANfZqk_OWbYDQDnAESrX3B-l5PIUoZIczDmMTuelutgml9cElslccD8zJjlucMTl9xcPcdioNcDQxffJ57zBBQjRjSvlnEuHIvG-dZ4cQSJbrcho9EFq=w1400-h1400-k-no" alt="Fromages italiens sur l'étal" loading="lazy">
+      <p>Côté épicerie : fromages italiens, un chèvre dont les clients parlent encore, saucissons et charcuteries. Et des plats traiteur généreux, à emporter.</p>
     </div>
   </section>
 
