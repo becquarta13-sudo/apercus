@@ -45,6 +45,7 @@ Le générateur donne une base : ce n'est jamais suffisant tel quel. Chaque site
 - les détails concrets que racontent ses clients (prénom, spécialité, situations, chiffres) ;
 - une section ou une mise en forme qui n'existe que pour lui (ex. Royale Paëlla : « Pour combien de personnes ? » avec 10 / 12 / 30 et l'avis correspondant).
 Interdit : les légendes passe-partout en un mot (« Généreuse », « Soignée », « Rapide »), les phrases qu'on pourrait coller sur n'importe quel commerce du même métier.
+Ce qui fait « site IA » (recherche du 8 décembre) : étiquettes au-dessus des titres, traits et ombres décoratifs, boutons en pilule avec flèche, grands chiffres décoratifs, étapes numérotées 1-2-3, grosse citation en ouverture, phrases interchangeables. Ce qui fait « vrai site de commerçant » : un bandeau avec le nom en police d'enseigne ou manuscrite, une grande photo, des textes concrets à la première personne du pluriel (« nous »), un vrai moyen de commander (formulaire qui prépare un SMS ou un e-mail), des avis présentés comme des avis Google (initiale, nom, date, étoiles), un pied de page avec téléphone et horaires, des boutons simples à coins peu arrondis.
 Exemple de référence fait à la main : `royale-paella/index.html` (ne pas utiliser `outils/donnees/royale-paella.json`, ancienne version refusée).
 
 ## 5. Contenu
