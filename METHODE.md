@@ -15,6 +15,14 @@ Augusto ne valide rien : l'agent vérifie lui-même, sérieusement, avant tout e
 - Priorité 1 : rien en ligne à part une fiche. Priorité 2 (1 par jour au maximum) : déjà sur une plateforme de réservation.
 - Vérifier `ne-plus-contacter.txt` et `suivi.csv` avant tout.
 
+## 1 bis. « Est-ce que ça peut se vendre ? » AVANT de créer le site (exigence d'Augusto, 8 décembre)
+Répondre honnêtement, par écrit dans suivi.csv, et ne créer le site que si la réponse est oui :
+- le site lui rapporterait-il des clients ? (les clients comparent et cherchent sur Google avant de venir : oui ; commerce de passage : non) ;
+- montre-t-il qu'il tient à son image ? (répond aux avis, publie sur sa fiche, a un logo, des photos soignées) ;
+- a-t-il besoin de clients ? (pas débordé, commerce récent, concurrents avec site) ;
+- 249 € est-il un petit montant pour lui ? (panier moyen, activité qui tourne).
+Au moins 3 oui sur 4, sinon on passe au suivant.
+
 ## 2. Vérifier que le commerce existe encore (obligatoire)
 Leçon du 7 décembre : une boulangerie fermée définitivement et une cordonnerie à une fausse adresse sont passées. Les fiches PagesJaunes peuvent être vieilles de plusieurs années.
 - Écarter tout commerce qu'une source dit « fermé définitivement » ou « probablement fermé ».
