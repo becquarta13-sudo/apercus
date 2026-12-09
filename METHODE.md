@@ -96,3 +96,7 @@ Augusto veut des sites plus interactifs et plus attrayants. Outil : outils/inter
 - une phrase à trous propre au métier (« Bonjour Karine, j'ai [un fauteuil] et je voudrais [le refaire entièrement]… ») qui prépare un SMS au commerçant ;
 - une apparition douce des sections au défilement (désactivée si l'utilisateur réduit les animations).
 Pas de panneau « Réserver » : la phrase-formulaire le remplace.
+
+## Formulaire de contact (9/12)
+
+La phrase à trous qui prépare un SMS est abandonnée (« ça gâche tout »). Chaque site a un vrai formulaire : nom, téléphone ou e-mail, message libre, photo facultative, bouton « Envoyer le message », envoi direct depuis le site (outils/formulaire.py, service FormSubmit). Pendant l'aperçu, les messages arrivent à Augusto ; à la mise en ligne, on met l'e-mail du commerçant.
