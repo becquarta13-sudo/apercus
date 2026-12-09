@@ -30,7 +30,7 @@ https://wa.me/33605596334?text=Bonjour%20Madame%2C%20je%20m%27appelle%20Auguste%
 
 Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie ou de la laine à Marseille. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
-## L'EcoPeint (Aurélien, Toulouse) — WhatsApp ou SMS 07 61 43 83 85
+## L'EcoPeint (Aurélien, Toulouse) — 1er message ENVOYÉ le 9/12 — WhatsApp ou SMS 07 61 43 83 85
 
 1er message (sans lien) :
 
@@ -42,7 +42,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/lecopeint/ . Vous y trouverez vos chantiers classés par type de travaux (peinture, parquet, papier peint, extérieur), vos avis et un formulaire de devis où les clients peuvent joindre une photo de la pièce. Avec 89 avis à 4,9, un site qui remplace l'ancienne adresse vous ferait gagner des demandes de devis sans dépendre d'Instagram. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Les Petits Bruits (Aurore, traiteur, Rennes) — WhatsApp ou SMS 06 83 32 15 06
+## Les Petits Bruits (Aurore, traiteur, Rennes) — 1er message ENVOYÉ le 9/12 — WhatsApp ou SMS 06 83 32 15 06
 
 1er message (sans lien) :
 
@@ -54,7 +54,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/les-petits-bruits/ . Il présente votre cuisine, vos événements (mariage, baptême, brunch du lendemain, retraites), vos avis, et un formulaire où les futurs mariés décrivent leur projet. Les couples comparent les traiteurs en ligne bien avant d'appeler : un vrai site rassure plus qu'un compte Instagram pour un mariage de 100 personnes. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Saint-Raymond Paysagiste (Bordeaux) — WhatsApp ou SMS 06 25 25 43 19
+## Saint-Raymond Paysagiste (Bordeaux) — 1er message ENVOYÉ le 9/12 — WhatsApp ou SMS 06 25 25 43 19
 
 1er message (sans lien) :
 
