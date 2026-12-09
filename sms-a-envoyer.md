@@ -1,3 +1,35 @@
+# Nouvelle approche (9/12) : 1er message court SANS lien
+
+Envoyer d'abord le message court. Si la personne répond oui, envoyer le lien avec le message complet plus bas. Pour Marseille, appeler.
+
+## La Curieuse (Karine, Lyon) — WhatsApp ou SMS 06 10 77 78 40
+
+Bonjour Karine, je m'appelle Auguste. J'ai préparé un site pour La Curieuse avec vos photos de fauteuils, pour qu'on vous trouve plus facilement sur Google quand on cherche un tapissier à Lyon. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
+
+https://wa.me/33610777840?text=Bonjour%20Karine%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20La%20Curieuse%20avec%20vos%20photos%20de%20fauteuils%2C%20pour%20qu%27on%20vous%20trouve%20plus%20facilement%20sur%20Google%20quand%20on%20cherche%20un%20tapissier%20%C3%A0%20Lyon.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
+
+## Randretsa (Édouard, Bordeaux) — WhatsApp ou SMS 06 38 69 55 01
+
+Bonjour Édouard, je m'appelle Auguste. J'ai préparé un site pour Randretsa avec vos photos de meubles sur mesure, pour que les gens qui cherchent un menuisier à Bordeaux voient votre travail. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33638695501?text=Bonjour%20%C3%89douard%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Randretsa%20avec%20vos%20photos%20de%20meubles%20sur%20mesure%2C%20pour%20que%20les%20gens%20qui%20cherchent%20un%20menuisier%20%C3%A0%20Bordeaux%20voient%20votre%20travail.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+## Bouquet de vitamines (Bogdan, Avignon) — SMS 07 62 73 17 95
+
+Bonjour Bogdan, je m'appelle Auguste. J'ai préparé un site pour Bouquet de vitamines avec vos photos de bouquets de fruits, pour que les futurs mariés et les entreprises vous trouvent sur Google. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33762731795?text=Bonjour%20Bogdan%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Bouquet%20de%20vitamines%20avec%20vos%20photos%20de%20bouquets%20de%20fruits%2C%20pour%20que%20les%20futurs%20mari%C3%A9s%20et%20les%20entreprises%20vous%20trouvent%20sur%20Google.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+## Djurdjura Couture & Retouches (Marseille 1er) — APPELER le 06 05 59 63 34 (lun-sam 9 h-18 h, éviter midi)
+
+« Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. Je fais des sites pour les commerces du quartier, et j'en ai préparé un pour votre atelier avec vos photos, vos robes et un plan pour vous trouver dans la galerie, parce que vos clients disent que ce n'est pas facile. Je peux vous l'envoyer par message pour que vous le regardiez ? » Si oui : envoyer le lien https://becquarta13-sudo.github.io/apercus/djurdjura-couture/ . Si elle a des questions sur le prix : c'est Augusto qui en parle, on ne donne pas de chiffre par écrit.
+
+## La Petite Mercerie (Marseille 1er) — APPELER le 06 84 93 45 94 (mardi-samedi matin)
+
+« Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie à Marseille. Je peux vous l'envoyer par SMS pour que vous y jetiez un œil ? » Si oui : envoyer https://becquarta13-sudo.github.io/apercus/la-petite-mercerie/
+
+# Messages complets (à envoyer seulement après un oui)
+
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
 
 Un SMS par commerce, une seule fois. Si la personne répond STOP : l'ajouter à `ne-plus-contacter.txt`.
