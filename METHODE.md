@@ -100,3 +100,9 @@ Pas de panneau « Réserver » : la phrase-formulaire le remplace.
 ## Formulaire de contact (9/12)
 
 La phrase à trous qui prépare un SMS est abandonnée (« ça gâche tout »). Chaque site a un vrai formulaire : nom, téléphone ou e-mail, message libre, photo facultative, bouton « Envoyer le message », envoi direct depuis le site (outils/formulaire.py, service FormSubmit). Pendant l'aperçu, les messages arrivent à Augusto ; à la mise en ligne, on met l'e-mail du commerçant.
+
+## Nouvelle approche de contact (9/12, aucune réponse après le 1er envoi)
+
+1. Message en deux temps : d'abord un message court SANS lien, par exemple « Bonjour [prénom], je suis Auguste, j'ai fait un site pour [votre atelier / votre boutique] avec vos photos, je peux vous l'envoyer ? ». Le lien seulement s'ils répondent oui (un lien d'un numéro inconnu fait arnaque).
+2. Commerces de Marseille : appeler plutôt qu'écrire (1 minute au téléphone convainc plus qu'un message).
+3. Cibler en priorité les commerces qui n'ont qu'une page Facebook ou Instagram : ils veulent déjà être visibles en ligne.
