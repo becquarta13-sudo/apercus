@@ -104,6 +104,39 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
   .mobile a+a{border-left:1px solid #3d7b79}
   footer{padding-bottom:70px}
 }
+
+/* interactif */
+.statut{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa0a6}
+.statut.ouvert::before{background:#2e9d4f;box-shadow:0 0 0 3px rgba(46,157,79,.18)}
+main img.zoom{cursor:zoom-in;transition:transform .5s ease,filter .5s ease}
+main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
+.diapo{position:relative;overflow:hidden}
+.diapo img{transition:opacity 1.2s ease}
+.diapo img+img{position:absolute;inset:0;opacity:0}
+.diapo img.vu{opacity:1}
+.diapo .leg{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);color:#222;font-size:13.5px;padding:4px 10px}
+.lb{position:fixed;inset:0;background:rgba(12,12,14,.92);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:14px 20px}
+.lb .pr{left:8px;top:50%;transform:translateY(-50%)}
+.lb .sv{right:8px;top:50%;transform:translateY(-50%)}
+.lb .fe{right:8px;top:8px;font-size:34px}
+.lb .cpt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
+.phrase{padding-top:72px;padding-bottom:76px}
+.phrase h2{margin-bottom:18px}
+.phrase form{font-size:clamp(21px,2.6vw,30px);line-height:1.9;max-width:30em}
+.phrase select,.phrase input{font:inherit;color:#1d5d5b;background:transparent;border:0;border-bottom:2px dashed #1d5d5b;padding:0 2px;margin:0 2px;max-width:100%}
+.phrase input{width:7.5em}
+.phrase input.long{width:100%;max-width:16em}
+.phrase select:focus,.phrase input:focus{outline:none;border-bottom-style:solid}
+.phrase .envoi{margin-top:26px;font-size:17px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.phrase .envoi button{font:inherit;font-weight:700;background:#1d5d5b;color:#fff;border:0;padding:13px 22px;cursor:pointer}
+.phrase .envoi small{color:#666;font-size:14.5px}
+.apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.apparait.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.apparait{opacity:1;transform:none;transition:none}.diapo img{transition:none}main img.zoom{transition:none}}
 </style>
 </head>
 <body>
@@ -112,6 +145,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
   <div class="l">
     <a class="nom" href="#">La Curieuse</a>
     <span class="metier">artisan tapissier, Lyon 4e</span>
+    <span class="statut" aria-live="polite"></span>
     <nav>
       <a href="#metier">L'atelier</a>
       <a href="#tissu">Le tissu</a>
@@ -124,16 +158,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
 
 <main>
   <section class="l ouv">
-    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SaCY7Fle4_yAP7OMeNxBX2eoB1iWgRs1v021XjX0xVs8Q90I7w-VmhFrvRWbYTwyfv-NmbuX8DmIIz-tuduZYWGvNVzG_4opDDZUXoz8YdZ3QM04E7DWVMWc6qwTtdspt4dG9D4A=w1400-h1400-k-no" alt="Fauteuil refait dans un tissu graphique rose et violet">
+    <div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SaCY7Fle4_yAP7OMeNxBX2eoB1iWgRs1v021XjX0xVs8Q90I7w-VmhFrvRWbYTwyfv-NmbuX8DmIIz-tuduZYWGvNVzG_4opDDZUXoz8YdZ3QM04E7DWVMWc6qwTtdspt4dG9D4A=w1400-h1400-k-no" alt="Fauteuil refait dans un tissu graphique"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBOH-XkmMAivV-G1zNJsP384kp_qrGI6k50gcKg51pkRpOoVGBSPfQeJ7s-YvB48P2Sdr0czyIH4Bci-q6uKbjie0F4L3oVnEmq68seVFT26TsWTg2e-Pe5ji_wHS14BxezwMw=w1400-h1400-k-no" alt="Paire de fauteuils en bois refaits en bleu"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RazzBxnZAUYoHz-Z_jCNmnrS2krUcqqtVnRrkGXXf3KwMyQN_8KL4oLA2nsODJuJAWteiuz-gA2ruz72jsZu8EN9nrGkfLr-t4lYv8C32dPAHhol93ybjgqcirEhiBXCLsu1Ga=w1400-h1400-k-no" alt="Fauteuil refait en tissu rayé"><span class="leg"></span></div>
     <div class="texte">
       <h1>Redonner une nouvelle vie à vos fauteuils et à vos chaises</h1>
       <p>Karine Bordet refait les sièges dans son atelier de la Croix-Rousse : réfection traditionnelle de l'assise, nouveau tissu, pièces de famille, vintage ou design.</p>
       <p>Apportez votre siège à l'atelier, au 14 rue Philibert Roussy, ou appelez Karine au <a href="tel:+33610777840"><strong>06 10 77 78 40</strong></a> pour en parler et demander un devis.</p>
     </div>
-    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQVgxW5gF_eQPxa7DtLu_1rJM9cWOyxQS5ap2v-NT6RS-G6E6QCDlFMXqVNQA-m-z03kDGItlLqB10Oe_ZcPeMsPzb9UkuDVTT8T6FeCqLex6ibcREXx13Lw7rRpTgMe82ySaP=w1400-h1400-k-no" alt="Fauteuil crapaud refait en velours vert">
+    <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQVgxW5gF_eQPxa7DtLu_1rJM9cWOyxQS5ap2v-NT6RS-G6E6QCDlFMXqVNQA-m-z03kDGItlLqB10Oe_ZcPeMsPzb9UkuDVTT8T6FeCqLex6ibcREXx13Lw7rRpTgMe82ySaP=w1400-h1400-k-no" alt="Fauteuil crapaud refait en velours vert">
   </section>
 
-  <section class="l metier-s" id="metier">
+  <section class="apparait l metier-s" id="metier">
     <div class="tete">
       <h2>Le fauteuil de famille comme la pièce de designer</h2>
       <div>
@@ -142,19 +176,19 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
       </div>
     </div>
     <div class="rang">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBOH-XkmMAivV-G1zNJsP384kp_qrGI6k50gcKg51pkRpOoVGBSPfQeJ7s-YvB48P2Sdr0czyIH4Bci-q6uKbjie0F4L3oVnEmq68seVFT26TsWTg2e-Pe5ji_wHS14BxezwMw=w1400-h1400-k-no" alt="Paire de fauteuils en bois refaits en bleu">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDfI0a21NrgUYDd1GTcS90Bxyjm9SlTJ6b-iqTU0li8vZgiHvYdG6f1eTyZTPLUhqSruYoDFPXKrDuUFW9jb7Dt8yW0CAuSS_Zamwduhi9nG9kC01qwRYH9tLuyryG_RBQsq-e4w=w1400-h1400-k-no" alt="Chaise traîneau refaite">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiEBL-YNubhqKR1AmPVIa2jA6rF7bSlmZjLGGrg-2YFlyiSXNRmWQCvMo9a-OM9c3qkCesTHqdpUiZnU6w4Uu5MTVIRQG4EjOD3t3U_taSdCdsLHC14T1cguGxTKvYTNS1HglZ=w1400-h1400-k-no" alt="Chaise refaite dans un tissu à rayures">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RazzBxnZAUYoHz-Z_jCNmnrS2krUcqqtVnRrkGXXf3KwMyQN_8KL4oLA2nsODJuJAWteiuz-gA2ruz72jsZu8EN9nrGkfLr-t4lYv8C32dPAHhol93ybjgqcirEhiBXCLsu1Ga=w1400-h1400-k-no" alt="Fauteuil refait dans un tissu rayé coloré">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBOH-XkmMAivV-G1zNJsP384kp_qrGI6k50gcKg51pkRpOoVGBSPfQeJ7s-YvB48P2Sdr0czyIH4Bci-q6uKbjie0F4L3oVnEmq68seVFT26TsWTg2e-Pe5ji_wHS14BxezwMw=w1400-h1400-k-no" alt="Paire de fauteuils en bois refaits en bleu">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDfI0a21NrgUYDd1GTcS90Bxyjm9SlTJ6b-iqTU0li8vZgiHvYdG6f1eTyZTPLUhqSruYoDFPXKrDuUFW9jb7Dt8yW0CAuSS_Zamwduhi9nG9kC01qwRYH9tLuyryG_RBQsq-e4w=w1400-h1400-k-no" alt="Chaise traîneau refaite">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiEBL-YNubhqKR1AmPVIa2jA6rF7bSlmZjLGGrg-2YFlyiSXNRmWQCvMo9a-OM9c3qkCesTHqdpUiZnU6w4Uu5MTVIRQG4EjOD3t3U_taSdCdsLHC14T1cguGxTKvYTNS1HglZ=w1400-h1400-k-no" alt="Chaise refaite dans un tissu à rayures">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RazzBxnZAUYoHz-Z_jCNmnrS2krUcqqtVnRrkGXXf3KwMyQN_8KL4oLA2nsODJuJAWteiuz-gA2ruz72jsZu8EN9nrGkfLr-t4lYv8C32dPAHhol93ybjgqcirEhiBXCLsu1Ga=w1400-h1400-k-no" alt="Fauteuil refait dans un tissu rayé coloré">
     </div>
   </section>
 
-  <section class="tissu" id="tissu">
+  <section class="apparait tissu" id="tissu">
     <div class="l">
       <div class="photos">
-        <img class="large" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtGYv582H0ouZTg5HiEO8lpscr59xDX5RK77DP_9hOK3EdU7sQCKWBeDyrx0Xg1PSUEe0TD2aoBsRVTig0GfSN2TXLvsdlDETMK1hzVgBx4hSP7cVUA0lNaMR-drJDjaO23-k8Ug=w1400-h1400-k-no" alt="Coussins assortis en velours et tissus imprimés">
-        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwR8E-9YMoSqn8j0_pOStz5R8eHbqX8_ZWQ9g70X3NVWCZZjlxmPwnCrY8nA-h1hVcBkcd3Zi-XOu4izE1BFoFjqr1tMVERO01PpTsbB12Z9H3K90vGEnEPx28NHVBZSC0y2V9=w1400-h1400-k-no" alt="Coussins">
-        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0iAkKpIXpPcT9GgnMHyO_9gHkBFLx3P2TLdaapqIe2R1XTtXbfpx6J7g0DkXke_13frdrWoOoqcOhSZ-eLPp47w3J6enFXraTDgUNDugtaotxlE8atcvHutYYQRYT3d1Ms_8=w1400-h1400-k-no" alt="Banc et coussins blancs">
+        <img class="zoom large" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtGYv582H0ouZTg5HiEO8lpscr59xDX5RK77DP_9hOK3EdU7sQCKWBeDyrx0Xg1PSUEe0TD2aoBsRVTig0GfSN2TXLvsdlDETMK1hzVgBx4hSP7cVUA0lNaMR-drJDjaO23-k8Ug=w1400-h1400-k-no" alt="Coussins assortis en velours et tissus imprimés">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwR8E-9YMoSqn8j0_pOStz5R8eHbqX8_ZWQ9g70X3NVWCZZjlxmPwnCrY8nA-h1hVcBkcd3Zi-XOu4izE1BFoFjqr1tMVERO01PpTsbB12Z9H3K90vGEnEPx28NHVBZSC0y2V9=w1400-h1400-k-no" alt="Coussins">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0iAkKpIXpPcT9GgnMHyO_9gHkBFLx3P2TLdaapqIe2R1XTtXbfpx6J7g0DkXke_13frdrWoOoqcOhSZ-eLPp47w3J6enFXraTDgUNDugtaotxlE8atcvHutYYQRYT3d1Ms_8=w1400-h1400-k-no" alt="Banc et coussins blancs">
       </div>
       <div>
         <h2>Choisir LE tissu</h2>
@@ -164,21 +198,21 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
     </div>
   </section>
 
-  <section class="l pros" id="pros">
+  <section class="apparait l pros" id="pros">
     <div>
       <h2>Pour les restaurants, les bars et les décorateurs</h2>
       <p>Banquettes et tabourets d'établissement, sièges pour les clients d'une décoratrice, chaises design en lien avec un ébéniste : La Curieuse travaille aussi pour les professionnels, avec la même réactivité.</p>
     </div>
     <div class="trio">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9zXJAAHjkxt2zhltARJaYUttKuyI4ODh0bNgbrxEOY4sNZPWe31eS3aRTDahdVqFZ7DePIMsEjph4JN3Q4LVnq4Nv1Y1pfUuFCzfB-sVNpJXkqFrnJ5dBpylHVgMOnNmJThJT=w1400-h1400-k-no" alt="Tabourets refaits dans des tissus imprimés">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ShRnjRPZRpGMc6qz39tNedcezSdUgnJxCjacVmKCSc7lgr4v4f_MkTNK9eUKYMNvFFaosx9vv4aYBOJnTX9Eir-r8vQ4g371nORtORahu7YB83w9eiUL2o1ThNJ5B8eYIElnls=w1400-h1400-k-no" alt="Tabourets ronds refaits">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzCV8EruFP4_8mXAkI4UbZMQu0i6QD58HOIPBFu9PGXjAYLk8uBC7Pi63cWjbF_yLQLNziqwl-rJXWYaYx32QqyKMzIIhm5aXj6FajnoTVk2Xl5OMuakziAeqy-H4RVEJoWVvN5Q=w1400-h1400-k-no" alt="Chaises et tabourets aux assises orange">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9zXJAAHjkxt2zhltARJaYUttKuyI4ODh0bNgbrxEOY4sNZPWe31eS3aRTDahdVqFZ7DePIMsEjph4JN3Q4LVnq4Nv1Y1pfUuFCzfB-sVNpJXkqFrnJ5dBpylHVgMOnNmJThJT=w1400-h1400-k-no" alt="Tabourets refaits dans des tissus imprimés">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ShRnjRPZRpGMc6qz39tNedcezSdUgnJxCjacVmKCSc7lgr4v4f_MkTNK9eUKYMNvFFaosx9vv4aYBOJnTX9Eir-r8vQ4g371nORtORahu7YB83w9eiUL2o1ThNJ5B8eYIElnls=w1400-h1400-k-no" alt="Tabourets ronds refaits">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzCV8EruFP4_8mXAkI4UbZMQu0i6QD58HOIPBFu9PGXjAYLk8uBC7Pi63cWjbF_yLQLNziqwl-rJXWYaYx32QqyKMzIIhm5aXj6FajnoTVk2Xl5OMuakziAeqy-H4RVEJoWVvN5Q=w1400-h1400-k-no" alt="Chaises et tabourets aux assises orange">
     </div>
   </section>
 
-  <section class="karine">
+  <section class="apparait karine">
     <div class="l">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDRx1Zi47Sav623ZS-AmqB1C7d0AwL_YLh5ZeI6FRdTIR5NOZu_iVVj4Nd3JHsGvgpHPXylGzduPqMgdP5aZcuEaZKOcudpXGgv0J2qOfBjS_MsFR8F1lIjBSQbjxvPMNn6U4D=w1400-h1400-k-no" alt="Karine Bordet dans son atelier">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDRx1Zi47Sav623ZS-AmqB1C7d0AwL_YLh5ZeI6FRdTIR5NOZu_iVVj4Nd3JHsGvgpHPXylGzduPqMgdP5aZcuEaZKOcudpXGgv0J2qOfBjS_MsFR8F1lIjBSQbjxvPMNn6U4D=w1400-h1400-k-no" alt="Karine Bordet dans son atelier">
       <div>
         <blockquote>« C'est toujours très satisfaisant d'imaginer comment redonner de la modernité à un fauteuil. »</blockquote>
         <p class="sig">Karine Bordet, La Curieuse</p>
@@ -186,7 +220,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
     </div>
   </section>
 
-  <section class="l avis" id="avis">
+  <section class="apparait l avis" id="avis">
     <h2>5 sur 5, sur 27 avis Google</h2>
     <p class="note">Quelques mots de ceux qui lui ont confié un siège.</p>
     <div class="cols">
@@ -205,6 +239,15 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
     </div>
   </section>
 
+  <section class="l phrase" id="devis">
+    <h2 style="font-size:38px">Demander un devis</h2>
+    <form id="phrase">
+      Bonjour Karine, j'ai <select name="siege" aria-label="Siège"><option>un fauteuil</option><option>des chaises</option><option>un canapé</option><option>des tabourets</option><option>une banquette</option><option>un autre siège</option></select>
+      et je voudrais <select name="quoi" aria-label="Travail souhaité"><option>le refaire entièrement</option><option>changer seulement le tissu</option><option>refaire l'assise</option><option>avoir vos conseils</option></select>.
+      Je m'appelle <input name="nom" placeholder="votre prénom" autocomplete="given-name" aria-label="Votre prénom">.
+      <div class="envoi"><button type="submit">Préparer mon SMS</button><small>Le message s'ouvre sur votre téléphone : ajoutez-y une photo du siège.</small></div>
+    </form>
+  </section>
   <section class="venir" id="venir">
     <div class="l">
       <div>
@@ -239,5 +282,72 @@ a:focus-visible,button:focus-visible{outline:3px solid #1d5d5b;outline-offset:2p
   <a href="tel:+33610777840">Appeler</a>
   <a href="https://www.google.com/maps/search/?api=1&query=La+Curieuse+14+rue+Philibert+Roussy+69004+Lyon">Itinéraire</a>
 </nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="fe" type="button" aria-label="Fermer">×</button>
+  <button class="pr" type="button" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="sv" type="button" aria-label="Photo suivante">›</button>
+  <div class="cpt"></div>
+</div>
+<script>
+(function(){
+  /* statut ouvert / fermé, heure de Paris */
+  var H=[null, [570, 1110], [570, 1110], [570, 1110], [570, 1110], [570, 1110], null], J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function fmt(m){var h=Math.floor(m/60),mn=m%60;return h+' h'+(mn?' '+(mn<10?'0':'')+mn:'')}
+  function statut(){
+    var p=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}));
+    var d=p.getDay(),m=p.getHours()*60+p.getMinutes(),t=H[d];
+    var el=document.querySelectorAll('.statut');
+    var txt,ouv=false;
+    if(t&&m>=t[0]&&m<t[1]){ouv=true;txt='Ouvert · ferme à '+fmt(t[1]);}
+    else{
+      for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(!tt)continue;if(i===0&&m>=tt[0])continue;
+        txt='Fermé · ouvre '+(i===0?"aujourd'hui":i===1?'demain':J[dd])+' à '+fmt(tt[0]);break;}
+    }
+    el.forEach(function(e){e.textContent=txt;e.classList.toggle('ouvert',ouv)});
+  }
+  statut();setInterval(statut,60000);
+
+  /* diaporama d'ouverture */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.diapo').forEach(function(d){
+    var im=d.querySelectorAll('img'),i=0,leg=d.querySelector('.leg');
+    if(im.length<2)return;im[0].classList.add('vu');
+    function aller(n){im[i].classList.remove('vu');i=(n+im.length)%im.length;im[i].classList.add('vu');if(leg)leg.textContent=im[i].alt;}
+    if(leg)leg.textContent=im[0].alt;
+    if(!rm)setInterval(function(){aller(i+1)},4500);
+    d.addEventListener('click',function(){aller(i+1)});d.style.cursor='pointer';
+  });
+
+  /* galerie plein écran */
+  var ims=[].slice.call(document.querySelectorAll('main img.zoom')),lb=document.getElementById('lb'),big=lb.querySelector('img'),cpt=lb.querySelector('.cpt'),k=0;
+  function ouvre(n){k=(n+ims.length)%ims.length;big.src=ims[k].src;big.alt=ims[k].alt;cpt.textContent=ims[k].alt+'  ·  '+(k+1)+' / '+ims.length;lb.classList.add('on');}
+  function ferme(){lb.classList.remove('on')}
+  ims.forEach(function(im,n){im.tabIndex=0;im.addEventListener('click',function(){ouvre(n)});im.addEventListener('keydown',function(e){if(e.key==='Enter')ouvre(n)})});
+  lb.querySelector('.pr').onclick=function(e){e.stopPropagation();ouvre(k-1)};
+  lb.querySelector('.sv').onclick=function(e){e.stopPropagation();ouvre(k+1)};
+  lb.querySelector('.fe').onclick=ferme;
+  lb.addEventListener('click',function(e){if(e.target===lb)ferme()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')ferme();if(e.key==='ArrowLeft')ouvre(k-1);if(e.key==='ArrowRight')ouvre(k+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
+
+  /* phrase-formulaire -> SMS */
+  var f=document.getElementById('phrase');
+  if(f)f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var txt="Bonjour Karine, j'ai {siege} et je voudrais {quoi}. Je m'appelle {nom}. Je vous envoie une photo du siège.".replace(/\{(\w+)\}/g,function(_,n){var c=f.elements[n];return c&&c.value.trim()?c.value.trim():'…'});
+    location.href='sms:+33610777840?body='+encodeURIComponent(txt);
+  });
+
+  /* apparition douce des sections */
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
+    document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
+  }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+})();
+</script>
+
 </body>
 </html>
