@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Bouquet de vitamines - Bouquets de fruits et de légumes sculptés, Avignon</title>
+<meta name="description" content="Bouquet de vitamines : Bogdan crée des bouquets de fruits et de légumes frais, sculptés à la main, pour les anniversaires, mariages, baptêmes, repas d'entreprise et cadeaux. Livraison autour d'Avignon. 5 sur 5 sur 175 avis Google. 07 62 73 17 95.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/young-serif@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5/600.css">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#1d2a20;font:17px/1.7 Figtree,Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.l{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0;color:#1e4a2c}
+p{margin:0 0 14px}
+
+.haut .l{display:flex;align-items:center;gap:24px;height:78px}
+.marque{font-family:"Young Serif",serif;font-size:24px;color:#1e4a2c;text-decoration:none}
+.haut nav{margin-left:auto;display:flex;align-items:center;gap:26px;font-size:15.5px;font-weight:600}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{color:#e0731a}
+.btn{display:inline-block;background:#e0731a;color:#fff;text-decoration:none;font-weight:600;padding:13px 24px}
+.btn:hover{background:#c55f0e}
+.btn.vert{background:#1e4a2c}
+.btn.vert:hover{background:#163a22}
+
+.trio{display:grid;grid-template-columns:1fr 1.2fr 1fr;grid-template-rows:520px;gap:6px;overflow:hidden}
+.trio img{width:100%;height:520px;object-fit:cover}
+
+.titre{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;padding-top:48px;padding-bottom:64px;align-items:end}
+.titre h1{font-size:60px}
+.titre p{font-size:18.5px;color:#3a4a3e}
+.titre .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+.bogdan{background:#f3f7f1}
+.bogdan .l{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding-top:72px;padding-bottom:72px;align-items:center}
+.bogdan img{width:100%;height:440px;object-fit:cover;object-position:center 30%}
+.bogdan h2{font-size:40px;margin-bottom:20px}
+
+.occasions{padding-top:80px;padding-bottom:40px}
+.occasions h2{font-size:40px;margin-bottom:28px;max-width:18em}
+.ligne{display:grid;grid-template-columns:360px 1fr;gap:48px;align-items:center;margin-bottom:48px}
+.ligne.inv{grid-template-columns:1fr 360px}
+.ligne.inv img{order:2}
+.ligne img{width:100%;height:300px;object-fit:cover}
+.ligne p{max-width:36em}
+.ligne strong{font-weight:600;color:#1e4a2c}
+
+.pasteques{background:#1e4a2c;color:#e6efe5;padding:72px 0}
+.pasteques .l{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:center}
+.pasteques h2{color:#fff;font-size:40px;margin-bottom:18px}
+.pasteques .duo{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:320px;gap:8px;overflow:hidden}
+.pasteques .duo img{width:100%;height:320px;object-fit:cover}
+
+.galerie{padding-top:80px;padding-bottom:80px}
+.galerie h2{font-size:40px;margin-bottom:24px}
+.mur{columns:4 220px;column-gap:8px}
+.mur img{width:100%;margin-bottom:8px;break-inside:avoid}
+
+.avis{background:#fdf3ea;padding:76px 0}
+.avis h2{font-size:40px;margin-bottom:8px}
+.avis .score{color:#6a5a4c;margin-bottom:36px}
+.avis .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.avis blockquote{margin:0 0 12px;font-family:"Young Serif",serif;font-size:19px;line-height:1.5}
+.avis cite{font-style:normal;font-size:14.5px;color:#6a5a4c}
+
+.commande{padding-top:76px;padding-bottom:80px;display:grid;grid-template-columns:1.2fr 1fr;gap:64px}
+.commande h2{font-size:40px;margin-bottom:18px}
+.commande .tel{font-family:"Young Serif",serif;font-size:38px;color:#e0731a;text-decoration:none;display:block;margin:6px 0 16px}
+.commande table{border-collapse:collapse}
+.commande td{padding:4px 22px 4px 0}
+
+footer{font-size:13.5px;color:#6d786f;border-top:1px solid #e3eae2}
+footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:24px}
+footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
+dialog{max-width:560px;border:0;padding:28px;font-size:15px}
+dialog::backdrop{background:rgba(20,40,25,.55)}
+.mobile{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid #e0731a;outline-offset:2px}
+
+@media (max-width:900px){
+  .haut nav a:not(.btn){display:none}
+  .trio{grid-template-columns:1fr 1fr;grid-template-rows:300px}
+  .trio img{height:300px}
+  .trio img:last-child{display:none}
+  .titre,.bogdan .l,.pasteques .l,.commande{grid-template-columns:1fr;gap:28px}
+  .titre h1{font-size:40px}
+  .bogdan img{height:340px}
+  .ligne,.ligne.inv{grid-template-columns:1fr;gap:18px}
+  .ligne.inv img{order:0}
+  .ligne img{height:240px}
+  .pasteques .duo{grid-template-rows:220px}
+  .pasteques .duo img{height:220px}
+  .avis .cols{grid-template-columns:1fr;gap:30px}
+  h2,.occasions h2,.bogdan h2,.pasteques h2,.galerie h2,.avis h2,.commande h2{font-size:32px}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#1e4a2c;z-index:5}
+  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-weight:600}
+  .mobile a+a{border-left:1px solid #3c6a4a}
+  footer{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="l">
+    <a class="marque" href="#">Bouquet de vitamines</a>
+    <nav>
+      <a href="#bogdan">Le créateur</a>
+      <a href="#occasions">Les occasions</a>
+      <a href="#galerie">Réalisations</a>
+      <a href="#avis">Avis</a>
+      <a class="btn" href="#commande">Commander</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="trio">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOGg9WADHosuWUVYDF1czW8xbb1MY2GUUke9NDQpvVPV9ZvxcJYW1JHIvbx1nm0duEscdhBB2S-XOvLrRxic7YIxrEQ_FwfJTHKPiu9WMVPv0bNtUbC-bNTgZRydUgDOpqcmpo=w1400-h1400-k-no" alt="Bouquet de fruits en forme de fleurs">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGKJ_8vgJ6kAiNx6DyK01ESWJrp-CVnPLoJd87Tp7i1czzboJKIU6-yOx2hS1nFVQUZZvhaSUTW2wAop-FxKfpFfiWKueiGfkYnfqyzZJIq606G2k86DxNH_1pdo8Ocy8c5qS7yQ=w1400-h1400-k-no" alt="Bouquet de kiwis, ananas et fraises">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SPEq_jUao-KC_ARJjmeJsv7JvmrAgvV73Cpw3kg-kivmMkGLSjc1w2lZZodJy207zPb5HtdOyX4dfxRNhysopqAna1sQgW1bBfk4lilTQ67cRpBniRY_Q1YtV7IW8pDzb3SUdv=w1400-h1400-k-no" alt="Bouquet d'agrumes et de mangue">
+  </div>
+
+  <section class="l titre">
+    <h1>Des bouquets de fruits et de légumes frais, sculptés à la main</h1>
+    <div>
+      <p>Ananas taillé en fleurs, fraises, kiwis, raisin, melon : Bogdan compose chaque bouquet à la commande, avec des fruits mûrs, et vous le livre autour d'Avignon.</p>
+      <div class="actions">
+        <a class="btn" href="#commande">Commander un bouquet</a>
+        <a class="btn vert" href="tel:+33762731795">07 62 73 17 95</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bogdan" id="bogdan">
+    <div class="l">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFLfLcGIL2m9nlQ381Ev794m9QNDXAmy2k2WCwhVnPhrXmTdrmXI-2GIn1lf0LOQa1Nj6ga288qEUOmqYS3JxffsXFnLD3DNpgRMR3x7iA9Nx-8rGq4ClR8gHEi_YSl6f6HeguZw=w1400-h1400-k-no" alt="Bogdan, créateur de Bouquet de vitamines, avec un bouquet de fruits">
+      <div>
+        <h2>Bogdan, sculpteur de fruits</h2>
+        <p>Derrière Bouquet de vitamines, il y a Bogdan. Il découpe, taille et assemble les fruits un par un, jusqu'à obtenir un bouquet qui ressemble à des fleurs et qui se mange.</p>
+        <p>Chaque composition est personnalisée : la taille, les fruits, l'occasion. Un client l'a résumé mieux que nous : « C'est de la véritable sculpture autant sur le plan gustatif, que visuel. »</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="l occasions" id="occasions">
+    <h2>Pour un anniversaire, un mariage ou un repas au bureau</h2>
+    <div class="ligne">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RB1Hk96ikZtVUxcSeYpiVA-mCNejEji6FGeCQz5vrJ2AXf339xRXAP5zFv2ZF2arH70LiZO1Qv9-RNj8jGfWcncRwphkLDTPKG1MpRjtzTnBsbJj1QNQ8nxpZrrNsZMLc57jni6w=w1400-h1400-k-no" alt="Bouquet de fruits pour un anniversaire">
+      <p><strong>Les anniversaires.</strong> C'est l'occasion la plus citée dans ses avis. Un bouquet pour huit personnes posé au milieu de la table fait son effet, puis se partage au dessert. On peut aussi le faire livrer en cadeau.</p>
+    </div>
+    <div class="ligne inv">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMBezTFCqabMrd0-hg16RjP6BAeNanmI1WA693phlW1tIgdLJpXODyNVW8T5ckK86yXvGImwKoLwRXnoiXcTTE1_-RxFaX5AP-z9axTO0TWsUeVQsNjXbLBr3FW7vLqnV2OW7g=w1400-h1400-k-no" alt="Plateau de fruits pour une réception">
+      <p><strong>Mariages, baptêmes et réceptions.</strong> Pour un vin d'honneur ou un buffet, Bogdan prépare des compositions de fruits et de légumes de saison, très appréciées même en plein été.</p>
+    </div>
+    <div class="ligne">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Resicfnp6tcTAODkfaW1HGselYfmUFjf7HdLJhqoM-NOgktPVS9r4a3n1oaGx55jD7CwjsM2sOTU81c9oCbXskS1ZD4J4KHpeObp9jGZ4DdPJKeAKYUYSuG5xW8h0-rqvq2nXi=w1400-h1400-k-no" alt="Table de fruits préparée pour un événement">
+      <p><strong>Entreprises et fêtes de fin d'année.</strong> Pour une réunion ou un événement au travail, et pour les fêtes de fin d'année, une corbeille de fruits à partager ou à offrir.</p>
+    </div>
+  </section>
+
+  <section class="pasteques">
+    <div class="l">
+      <div>
+        <h2>Les pastèques sculptées</h2>
+        <p>Bogdan sculpte aussi la pastèque et le melon : roses, motifs et prénoms gravés dans l'écorce. De quoi marquer une table de mariage ou un anniversaire.</p>
+      </div>
+      <div class="duo">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ryx99Xgc32oJHrIbtr03XFTi8KvgJe6zBP-4C-30v_FpvbuTEyU6g67efteQwRVQfdOflQaxMbfieUBXQ64A7yC6BHo_RdoMlRya1ZReTT4BdEq_-RkmzmkJz8OapelBveV8Qh=w1400-h1400-k-no" alt="Pastèque sculptée de roses">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROXZU0rUJCN11tCGv97s7xyL_H1sV0gSF5oq7ESr4vOxet_sI3idcDgWhMG0kykxsbKrxBWkbW6Qqbhk2evovJvFO4M_kVGAOw-c7AK-tKUwnBsJPV3d5UXrXX0SqXE5c9TA5Yag=w1400-h1400-k-no" alt="Melon sculpté">
+      </div>
+    </div>
+  </section>
+
+  <section class="l galerie" id="galerie">
+    <h2>Quelques réalisations</h2>
+    <div class="mur">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBZHYDQKKmfOMf_5dvwQ4TAGeAstO8PtNslqDBQXeB4wlNBey6XcaKmVHETCnb0ca7sd4TwQHLY4VAvyAbm3Q7qlcmBkXskIoPpuKUxVEpTKYGWusU75e4HWSgwWnol429TG3YQQ=w1400-h1400-k-no" alt="Bouquet de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QoqWDxLkPYoou6Pu5WzJNRceFZazeiC0Mw4GEfsNNEPk-PJbe1GoxIjwJ1M4qxIMVKyARQNZq5CW59xmWII2TZipRNIEJ_SZGNPKc5Yohy0JPl1pfO0QVWczYijnkpPIkdJWHF=w1400-h1400-k-no" alt="Bouquet de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2rNwm0yNOsp0Y5XKyPtNcfqU9U739YwCLu4jd4brLAQ4k72Z0dA9gm85rRVo6AV8aieTAfOqpb8UTHakYwimAphaNXIg8Tbzl18jZaz3eqKz09dXFmp5BZmj4ZipgiEsX2nTY=w1400-h1400-k-no" alt="Bouquets et plateaux de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TaDI3ifA05aHadQTWxv9Rm6PdLepST-lZfahG0yiBeEUgo6sUT6R80_gVBgfmjZemy04E9HrdSuV6GOG0gMK9bkgIRN6qhrBluhSzP2Hyv_wNGShXJvKCcDpVuuKzEfUFuqyFX=w1400-h1400-k-no" alt="Bouquet de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TlV0FYqquC-qCjEGTmGdnQibMyZC8SOt8LZs46k-t-4pHMSou7Kg6egv4wgB1tJQPAaIDEw01Xr5aUcF_SkqNDhsFXAotCaAlp60yF60Ns0OazicIVmEXIc52qH_hoEuEc7lB5=w1400-h1400-k-no" alt="Bouquet de fraises et de fruits rouges">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8V3YoPM_WLi59x_ZCjKz9AMRktkNLz-HM36Ue-PxE4gLVE-mkmsKbe7Zy7y1vhfSjyv1ZM7VQczYFNTN6kLvrkGwoqbImjw3_7aj9zxf1FhPvkiJwYhqHdrVCtQx7TjTIioR6=w1400-h1400-k-no" alt="Fruits frais">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QH9AQ2s8LqhXmwekT-JCwLAn-UvECHh2kaRTIXLC2tdHD-ontRtjFL-pexuxTpBrJv7wu55nu3U6Ru2dgboMR-7gZo-NFlGBFQWI7Kp9u9p-52FybPkdn_5GlNWeMLfx-3iUOhBQ=w1400-h1400-k-no" alt="Bouquet de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGSyb2BCbcEg5L9ffgZXp1t4UN9Qf_7PwKLyu-j25bz4H1u4Kh4FZU2ME3K5FzgCfE_2Ccu5SwLzlBwj_xTA6Tn8VkxVv3oST7r_FOR0TLzYxGBc-Z0Kr1D4iC4xNsphqSyGc=w1400-h1400-k-no" alt="Bouquet de fruits">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QgUx1rgXLGeuuUC_HESHs3jBD47A8fjofhFVQ3jD57gkxoHHFuTfWDNPEv0IhRmhefTz8Mikowc5JhEYKHKFn8ZCwmmMxn3HyGdQRZmLd37T0H9ZfiGy-DmSX-f3WEG2eYQWIsDA=w1400-h1400-k-no" alt="Grand bouquet de fruits">
+    </div>
+  </section>
+
+  <section class="avis" id="avis">
+    <div class="l">
+      <h2>5 sur 5, sur 175 avis Google</h2>
+      <p class="score">Mariages, anniversaires, baptêmes : ce que disent ceux qui ont commandé.</p>
+      <div class="cols">
+        <div>
+          <blockquote>« Un grand merci pour vos merveilleuses créations pour notre mariage un régale tant pour les yeux que pour le goût ! »</blockquote>
+          <cite>Débhora, mariage</cite>
+        </div>
+        <div>
+          <blockquote>« Des fruits et légumes de saison, un assemblage très soigné et un effet Wouah pour les invités! »</blockquote>
+          <cite>Nadège Milanesio</cite>
+        </div>
+        <div>
+          <blockquote>« J'ai commandé un bouquet de fruits pour 8 personnes pour mon anniversaire. Et bien je peux vous dire que j'ai fait sensation. »</blockquote>
+          <cite>Samantha Cognet</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="l commande" id="commande">
+    <div>
+      <h2>Commander un bouquet</h2>
+      <p>Dites à Bogdan la date, l'occasion et le nombre de personnes : il vous propose une composition et s'occupe de la livraison.</p>
+      <a class="tel" href="tel:+33762731795">07 62 73 17 95</a>
+      <p><a class="btn" href="sms:+33762731795?body=Bonjour%20Bogdan%2C%20je%20voudrais%20un%20bouquet%20de%20fruits%20pour%20le%20">Envoyer un SMS</a></p>
+    </div>
+    <div>
+      <h2>Horaires</h2>
+      <table>
+        <tr><td>Tous les jours</td><td>9 h – 17 h</td></tr>
+      </table>
+      <p style="margin-top:14px">Livraison autour d'Avignon.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="l">
+    <span>Bouquet de vitamines, bouquets de fruits et de légumes, Avignon</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal" style="font-size:24px;margin-bottom:12px">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> Bouquet de vitamines, [forme juridique], [adresse]. SIRET [à compléter]. Téléphone : 07 62 73 17 95.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos :</strong> Bouquet de vitamines (fiche Google).</p>
+  <p><strong>Avis :</strong> extraits d'avis Google.</p>
+  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="mobile" aria-label="Contact">
+  <a href="tel:+33762731795">Appeler</a>
+  <a href="sms:+33762731795">SMS</a>
+</nav>
+</body>
+</html>
