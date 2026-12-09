@@ -106,3 +106,14 @@ La phrase à trous qui prépare un SMS est abandonnée (« ça gâche tout »). 
 1. Message en deux temps : d'abord un message court SANS lien, par exemple « Bonjour [prénom], je suis Auguste, j'ai fait un site pour [votre atelier / votre boutique] avec vos photos, je peux vous l'envoyer ? ». Le lien seulement s'ils répondent oui (un lien d'un numéro inconnu fait arnaque).
 2. Augusto n'appelle pas pour l'instant (9/12) : tout se fait par message, y compris à Marseille.
 3. Cibler en priorité les commerces qui n'ont qu'une page Facebook ou Instagram : ils veulent déjà être visibles en ligne.
+
+## Liste de contrôle pour chaque nouveau site (résumé au 9/12, à appliquer à chaque fois)
+
+- Prospect trouvé sur Google Maps, partout en France ; priorité à ceux qui n'ont qu'une page Facebook ou Instagram. Vérifier : ouvert, pas de site, avis récents, numéro 06/07. Test « est-ce que ça peut se vendre ? » au moins 3/4, écrit dans suivi.csv.
+- Vraies photos de la fiche (propriétaire de préférence), jamais de clients reconnaissables, ni l'enseigne ou le numéro d'un autre commerce.
+- Site fait main, différent des autres (mise en page, polices, couleurs), personnalisé avec les mots du commerçant et des détails concrets tirés des avis. Aucun fait inventé.
+- Pas de « panneau Réserver/Commander » (gros numéro, bouton plein, colonne horaires) : le téléphone est dans une phrase.
+- Interactif et attrayant (outils/interactif.py) : statut ouvert/fermé en direct, diaporama d'ouverture, photos en plein écran, apparition douce.
+- Vrai formulaire de contact avec message libre et photo (outils/formulaire.py) ; pas de phrase à trous. En aperçu, il affiche qu'il sera activé à la mise en ligne.
+- Pour un commerce primé : site très professionnel qui met en avant le professionnalisme et les prix/trophées.
+- Messages : jamais de prix (Augusto négocie) ; dire ce que le site apporte (visibilité sur Google, image plus pro, ce que ça change pour son métier) ; premier message court SANS lien, le lien seulement après un oui ; pas d'appel pour l'instant ; STOP à la fin ; SMS si pas de WhatsApp.
