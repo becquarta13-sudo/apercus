@@ -86,3 +86,13 @@ Augusto trouve « trop IA » le bloc de fin type « Commander un bouquet / Rése
 ## Dire ce que le site apporte (9/12)
 
 Chaque message doit dire concrètement ce que le site apporte au commerçant, pour qu'il accepte de payer : plus de visibilité (on le trouve sur Google quand on cherche son métier dans sa ville, pas seulement sa fiche), plus de professionnalisme (une vraie vitrine à envoyer aux clients, qui rassure avant une commande ou une réservation), et ce que ça change pour lui en particulier (devis traiteur, commandes de mariage, réservations…). Une ou deux phrases, adaptées au commerce, pas une liste.
+
+## Interactif et attrayant (9/12)
+
+Augusto veut des sites plus interactifs et plus attrayants. Outil : outils/interactif.py (appliqué par outils/appliquer_interactif.py). Il ajoute, à adapter à chaque commerce :
+- un statut « Ouvert · ferme à … / Fermé · ouvre … » calculé en direct à l'heure de Paris, à côté du nom ;
+- un diaporama d'ouverture qui passe d'une photo à l'autre (clic pour avancer), avec une petite légende ;
+- toutes les photos s'ouvrent en grand au clic (flèches, clavier, glissement sur téléphone) ;
+- une phrase à trous propre au métier (« Bonjour Karine, j'ai [un fauteuil] et je voudrais [le refaire entièrement]… ») qui prépare un SMS au commerçant ;
+- une apparition douce des sections au défilement (désactivée si l'utilisateur réduit les animations).
+Pas de panneau « Réserver » : la phrase-formulaire le remplace.
