@@ -123,6 +123,24 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
 .apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
 .apparait.vu{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.apparait{opacity:1;transform:none;transition:none}.diapo img{transition:none}main img.zoom{transition:none}}
+
+.ecrire{padding-top:72px;padding-bottom:76px;display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.ecrire h2{margin-bottom:16px}
+.ecrire .cote img{width:100%;height:300px;object-fit:cover;margin-top:22px}
+.ecrire form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.ecrire label{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:#444}
+.ecrire .plein{grid-column:span 2}
+.ecrire input,.ecrire textarea{width:100%;font:inherit;font-size:16.5px;border:0;border-bottom:1.5px solid #bbb;background:transparent;padding:8px 2px;color:#222;border-radius:0}
+.ecrire textarea{min-height:150px;resize:vertical;border:1.5px solid #ccc;padding:10px}
+.ecrire input:focus,.ecrire textarea:focus{outline:none;border-color:#1d3577}
+.ecrire input[type=file]{border:0;padding:4px 0;font-size:14.5px}
+.ecrire button{justify-self:start;font:inherit;font-weight:700;background:#1d3577;color:#fff;border:0;padding:13px 26px;cursor:pointer}
+.ecrire button[disabled]{opacity:.6;cursor:wait}
+.ecrire .retour{font-size:15.5px;margin:0;align-self:center}
+.ecrire .retour.ok{color:#2e7d46;font-weight:600}
+.ecrire .retour.ko{color:#b3261e}
+.ecrire .note{font-size:13px;color:#777;margin:0}
+@media (max-width:900px){.ecrire{grid-template-columns:1fr;gap:26px}.ecrire form{grid-template-columns:1fr}.ecrire .plein{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -213,14 +231,21 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
     </div>
   </section>
 
-  <section class="l phrase" id="devis">
-    <h2 style="font-size:36px">Préparer votre retouche</h2>
-    <form id="phrase">
-      Bonjour, j'ai <select name="vet" aria-label="Vêtement"><option>un pantalon</option><option>une jupe</option><option>une robe</option><option>une robe de soirée</option><option>une tenue traditionnelle</option><option>une veste</option><option>plusieurs vêtements</option></select>
-      à <select name="ret" aria-label="Retouche"><option>raccourcir</option><option>reprendre à la taille</option><option>ajuster</option><option>réparer</option></select>,
-      pour <input name="quand" placeholder="samedi prochain" aria-label="Pour quand">.
-      Je m'appelle <input name="nom" placeholder="votre prénom" autocomplete="given-name" aria-label="Votre prénom">.
-      <div class="envoi"><button type="submit">Préparer mon SMS</button><small>Le message s'ouvre sur votre téléphone. Vous pouvez aussi passer directement à l'atelier.</small></div>
+  <section class="l ecrire apparait" id="devis">
+    <div class="cote">
+      <h2 style="font-size:36px">Une question sur une retouche ?</h2>
+      <p>Écrivez ce que vous voulez faire retoucher et pour quand. Vous pouvez aussi passer directement à l'atelier, du lundi au samedi.</p>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TaCB1a09P8msHtzinI-ELBql8v00TvnoobI4R8rPBrz98LhZabTYbNuIZe3otw5LWdkXjX-2cuHKzK82nDPbBXrE5LXKE8q_sdpHy-rG_S3NNFYYi1N1Xwok4eFa1wBIEez5o=w1400-h1400-k-no" alt="Machine à coudre de l'atelier">
+    </div>
+    <form id="contact" enctype="multipart/form-data">
+      <div><label for="f-nom">Votre prénom et nom</label><input id="f-nom" name="Nom" required autocomplete="name"></div>
+      <div><label for="f-tel">Téléphone ou e-mail</label><input id="f-tel" name="Contact" required autocomplete="tel"></div>
+      <div class="plein"><label for="f-msg">Votre message</label><textarea id="f-msg" name="Message" required placeholder="Ex. : une robe de soirée à reprendre à la taille, pour un mariage le 20 décembre…"></textarea></div>
+      <div class="plein"><label for="f-photo">Une photo du vêtement (facultatif)</label><input id="f-photo" type="file" name="attachment" accept="image/*"></div>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Envoyer le message</button>
+      <p class="retour" role="status"></p>
+      <p class="note plein">Votre message est envoyé directement par e-mail. Il sert seulement à vous répondre.</p>
     </form>
   </section>
   <section class="trouver" id="trouver">
@@ -248,7 +273,7 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <p><strong>Photos :</strong> Djurdjura Couture &amp; Retouches (fiche Google).</p>
   <p><strong>Avis :</strong> extraits d'avis Google.</p>
-  <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise pas de cookies de suivi.</p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Pendant l'aperçu, ces messages arrivent à Auguste Becquart, qui les transmet.</em></p>
   <p>Site réalisé par Auguste Becquart.</p>
   <form method="dialog"><button>Fermer</button></form>
 </dialog>
@@ -308,19 +333,29 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
   var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
   lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
 
-  /* phrase-formulaire -> SMS */
-  var f=document.getElementById('phrase');
-  if(f)f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var txt="Bonjour, j'ai {vet} à {ret}, pour {quand}. Je m'appelle {nom}.".replace(/\{(\w+)\}/g,function(_,n){var c=f.elements[n];return c&&c.value.trim()?c.value.trim():'…'});
-    location.href='sms:+33605596334?body='+encodeURIComponent(txt);
-  });
 
   /* apparition douce des sections */
   if('IntersectionObserver' in window&&!rm){
     var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
     document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
   }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+})();
+</script>
+
+
+<script>
+(function(){
+  var f=document.getElementById('contact');if(!f)return;
+  var r=f.querySelector('.retour'),b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();b.disabled=true;r.className='retour';r.textContent='Envoi…';
+    var d=new FormData(f);d.append('_subject','Nouveau message depuis le site Djurdjura Couture');d.append('_template','table');
+    fetch('https://formsubmit.co/ajax/FORM_ALIAS',{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(x){return x.json()})
+      .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti. On vous répond rapidement.';f.reset();}else throw 0;})
+      .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le 06 05 59 63 34.";})
+      .finally(function(){b.disabled=false});
+  });
 })();
 </script>
 
