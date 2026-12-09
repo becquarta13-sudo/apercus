@@ -20,7 +20,7 @@ Répondre honnêtement, par écrit dans suivi.csv, et ne créer le site que si l
 - le site lui rapporterait-il des clients ? (les clients comparent et cherchent sur Google avant de venir : oui ; commerce de passage : non) ;
 - montre-t-il qu'il tient à son image ? (répond aux avis, publie sur sa fiche, a un logo, des photos soignées) ;
 - a-t-il besoin de clients ? (pas débordé, commerce récent, concurrents avec site) ;
-- 249 € est-il un petit montant pour lui ? (panier moyen, activité qui tourne).
+- Le prix d'un site est-il un petit montant pour lui ? (panier moyen, activité qui tourne).
 Au moins 3 oui sur 4, sinon on passe au suivant.
 
 ## 2. Vérifier que le commerce existe encore (obligatoire)
@@ -72,3 +72,8 @@ Exemple de référence fait à la main : `royale-paella/index.html` (ne pas util
 - Pas d'e-mail mais un portable professionnel public (06/07) : SMS écrit dans `sms-a-envoyer.md`, envoyé par Augusto.
 - Ni e-mail ni portable : écarter le commerce. Pas de lettre.
 - Une seule relance à J+5 (e-mail). Un « stop » va dans `ne-plus-contacter.txt`, on n'écrit plus jamais.
+
+
+## Prix (règle du 9/12)
+
+On n'annonce jamais de prix dans les messages ni sur les aperçus. Augusto négocie lui-même avec le commerçant quand il répond. Formule à utiliser : « S'il vous plaît, on peut en parler ensemble et le mettre en ligne rapidement, il vous appartiendrait. »

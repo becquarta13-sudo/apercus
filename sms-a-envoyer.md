@@ -9,7 +9,7 @@ Un SMS par commerce, une seule fois. Si la personne répond STOP : l'ajouter à 
 - Aperçu : https://becquarta13-sudo.github.io/apercus/la-petite-mercerie/
 
 Texte :
-> Bonjour, je m'appelle Auguste, j'habite à Marseille et je crée des sites pour les commerces du coin. La Petite Mercerie a 4,8/5 sur 85 avis Google, mais pas de site : les gens qui cherchent une mercerie à Marseille ne voient de vous qu'une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/la-petite-mercerie/ . S'il vous plaît, il peut être en ligne sous 7 jours pour 249 €, une seule fois, et il vous appartient. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+> Bonjour, je m'appelle Auguste, j'habite à Marseille et je crée des sites pour les commerces du coin. La Petite Mercerie a 4,8/5 sur 85 avis Google, mais pas de site : les gens qui cherchent une mercerie à Marseille ne voient de vous qu'une fiche. Je vous ai préparé un aperçu : https://becquarta13-sudo.github.io/apercus/la-petite-mercerie/ . S'il vous plaît, on peut en parler ensemble et le mettre en ligne rapidement, il vous appartiendrait. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
 ## La Potée Oz (Béziers) — WhatsApp 07 77 85 03 50 (pas de prix dans le message, on voit avec elle)
 
