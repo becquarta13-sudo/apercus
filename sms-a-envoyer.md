@@ -1,6 +1,6 @@
 # Nouvelle approche (9/12) : 1er message court SANS lien
 
-Envoyer d'abord le message court. Si la personne répond oui, envoyer le lien avec le message complet plus bas. Pour Marseille, appeler.
+Envoyer d'abord le message court. Si la personne répond oui, envoyer le lien avec le message complet plus bas. Augusto n'appelle pas pour l'instant : tout par message.
 
 ## La Curieuse (Karine, Lyon) — WhatsApp ou SMS 06 10 77 78 40
 
@@ -20,13 +20,15 @@ Bonjour Bogdan, je m'appelle Auguste. J'ai préparé un site pour Bouquet de vit
 
 https://wa.me/33762731795?text=Bonjour%20Bogdan%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Bouquet%20de%20vitamines%20avec%20vos%20photos%20de%20bouquets%20de%20fruits%2C%20pour%20que%20les%20futurs%20mari%C3%A9s%20et%20les%20entreprises%20vous%20trouvent%20sur%20Google.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
 
-## Djurdjura Couture & Retouches (Marseille 1er) — APPELER le 06 05 59 63 34 (lun-sam 9 h-18 h, éviter midi)
+## Djurdjura Couture & Retouches (Marseille 1er) — WhatsApp ou SMS 06 05 59 63 34
 
-« Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. Je fais des sites pour les commerces du quartier, et j'en ai préparé un pour votre atelier avec vos photos, vos robes et un plan pour vous trouver dans la galerie, parce que vos clients disent que ce n'est pas facile. Je peux vous l'envoyer par message pour que vous le regardiez ? » Si oui : envoyer le lien https://becquarta13-sudo.github.io/apercus/djurdjura-couture/ . Si elle a des questions sur le prix : c'est Augusto qui en parle, on ne donne pas de chiffre par écrit.
+Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour Djurdjura Couture & Retouches avec vos photos de robes, et un plan pour trouver l'atelier dans la galerie, parce que vos clients disent que ce n'est pas facile. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
-## La Petite Mercerie (Marseille 1er) — APPELER le 06 84 93 45 94 (mardi-samedi matin)
+https://wa.me/33605596334?text=Bonjour%20Madame%2C%20je%20m%27appelle%20Auguste%2C%20j%27habite%20%C3%A0%20Marseille.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Djurdjura%20Couture%20%26%20Retouches%20avec%20vos%20photos%20de%20robes%2C%20et%20un%20plan%20pour%20trouver%20l%27atelier%20dans%20la%20galerie%2C%20parce%20que%20vos%20clients%20disent%20que%20ce%20n%27est%20pas%20facile.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
 
-« Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie à Marseille. Je peux vous l'envoyer par SMS pour que vous y jetiez un œil ? » Si oui : envoyer https://becquarta13-sudo.github.io/apercus/la-petite-mercerie/
+## La Petite Mercerie (Marseille 1er) — SMS 06 84 93 45 94 (pas de WhatsApp)
+
+Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie ou de la laine à Marseille. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
 # Messages complets (à envoyer seulement après un oui)
 

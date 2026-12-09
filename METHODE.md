@@ -104,5 +104,5 @@ La phrase à trous qui prépare un SMS est abandonnée (« ça gâche tout »). 
 ## Nouvelle approche de contact (9/12, aucune réponse après le 1er envoi)
 
 1. Message en deux temps : d'abord un message court SANS lien, par exemple « Bonjour [prénom], je suis Auguste, j'ai fait un site pour [votre atelier / votre boutique] avec vos photos, je peux vous l'envoyer ? ». Le lien seulement s'ils répondent oui (un lien d'un numéro inconnu fait arnaque).
-2. Commerces de Marseille : appeler plutôt qu'écrire (1 minute au téléphone convainc plus qu'un message).
+2. Augusto n'appelle pas pour l'instant (9/12) : tout se fait par message, y compris à Marseille.
 3. Cibler en priorité les commerces qui n'ont qu'une page Facebook ou Instagram : ils veulent déjà être visibles en ligne.

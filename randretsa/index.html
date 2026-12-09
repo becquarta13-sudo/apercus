@@ -255,7 +255,7 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
   <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <p><strong>Photos :</strong> Randretsa (fiche Google).</p>
   <p><strong>Avis :</strong> extraits d'avis Google.</p>
-  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Pendant l'aperçu, ces messages arrivent à Auguste Becquart, qui les transmet.</em></p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Sur cet aperçu, le formulaire n'envoie encore rien : il sera relié à votre adresse e-mail à la mise en ligne.</em></p>
   <p>Site réalisé par Auguste Becquart.</p>
   <form method="dialog"><button>Fermer</button></form>
 </dialog>
@@ -327,12 +327,13 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
 
 <script>
 (function(){
+  var ENDPOINT='https://formsubmit.co/ajax/FORM_ALIAS';
   var f=document.getElementById('contact');if(!f)return;
   var r=f.querySelector('.retour'),b=f.querySelector('button');
   f.addEventListener('submit',function(e){
-    e.preventDefault();b.disabled=true;r.className='retour';r.textContent='Envoi…';
+    e.preventDefault();if(ENDPOINT.indexOf('FORM_ALIAS')>-1){r.className='retour';r.textContent="Aperçu : l'envoi sera activé à la mise en ligne du site, avec votre adresse e-mail.";return;}b.disabled=true;r.className='retour';r.textContent='Envoi…';
     var d=new FormData(f);d.append('_subject','Nouveau message depuis le site Randretsa');d.append('_template','table');
-    fetch('https://formsubmit.co/ajax/FORM_ALIAS',{method:'POST',body:d,headers:{'Accept':'application/json'}})
+    fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
       .then(function(x){return x.json()})
       .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti. Édouard vous recontacte rapidement.';f.reset();}else throw 0;})
       .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le 06 38 69 55 01.";})
