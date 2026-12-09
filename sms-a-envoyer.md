@@ -54,6 +54,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/les-petits-bruits/ . Il présente votre cuisine, vos événements (mariage, baptême, brunch du lendemain, retraites), vos avis, et un formulaire où les futurs mariés décrivent leur projet. Les couples comparent les traiteurs en ligne bien avant d'appeler : un vrai site rassure plus qu'un compte Instagram pour un mariage de 100 personnes. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Saint-Raymond Paysagiste (Bordeaux) — WhatsApp ou SMS 06 25 25 43 19
+
+1er message (sans lien) :
+
+Bonjour Monsieur Saint-Raymond, je m'appelle Auguste. J'ai préparé un site pour Saint-Raymond Paysagiste avec vos photos de jardins et vos avis, pour que les gens qui cherchent un paysagiste à Bordeaux voient votre travail. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33625254319?text=Bonjour%20Monsieur%20Saint-Raymond%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Saint-Raymond%20Paysagiste%20avec%20vos%20photos%20de%20jardins%20et%20vos%20avis%2C%20pour%20que%20les%20gens%20qui%20cherchent%20un%20paysagiste%20%C3%A0%20Bordeaux%20voient%20votre%20travail.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/saint-raymond-paysagiste/ . On y voit vos réalisations triées (jardins, bois et clôtures, bassins, grimpantes), votre façon de dessiner le projet avant les travaux, vos jardins d'échoppe et vos avis, avec un formulaire où les clients décrivent leur jardin et joignent une photo. Une cliente raconte avoir comparé plusieurs paysagistes à Bordeaux avant de vous choisir : un site vous met en avant à ce moment-là, et vous donne une vitrine pro à envoyer avant un devis. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
