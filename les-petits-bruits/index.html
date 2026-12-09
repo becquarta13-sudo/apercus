@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Les Petits Bruits - Traiteur végétarien, local et de saison autour de Rennes</title>
+<meta name="description" content="Les Petits Bruits, traiteur d'Aurore autour de Rennes : cuisine végétarienne, locale et de saison, souvent bio. Mariages, baptêmes, anniversaires, brunchs, retraites. Menus sur mesure, régimes alimentaires respectés. 5 sur 5 sur 40 avis Google.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/petrona@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/petrona@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hanken-grotesk@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hanken-grotesk@5/600.css">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#2f332c;font:17px/1.7 "Hanken Grotesk",Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+a strong{white-space:nowrap}
+.l{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Petrona,Georgia,serif;font-weight:500;line-height:1.12;margin:0;color:#4f5b42}
+p{margin:0 0 14px}
+
+.haut .l{display:flex;align-items:center;gap:18px;height:92px}
+.haut .logo{height:70px;width:auto}
+.haut nav{margin-left:auto;display:flex;gap:26px;font-size:15.5px;font-weight:600}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{color:#c97d3a}
+
+.ouv{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;align-items:center;padding-top:20px;padding-bottom:72px}
+.ouv h1{font-size:52px;margin-bottom:22px}
+.ouv .chapo{font-size:19px}
+.ouv .diapo{height:540px}
+.ouv .diapo img{width:100%;height:540px;object-fit:cover}
+
+.cuisine{background:#f4f1ea}
+.cuisine .l{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;padding-top:76px;padding-bottom:76px}
+.cuisine h2{font-size:38px;margin-bottom:18px}
+.cuisine .trio{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:230px 230px;gap:10px;overflow:hidden}
+.cuisine .trio img{width:100%;height:230px;object-fit:cover}
+.cuisine .trio .grand{grid-row:span 2;height:470px}
+.cuisine blockquote{margin:20px 0 0;font-family:Petrona,serif;font-style:italic;font-size:22px;line-height:1.4;color:#4f5b42}
+.cuisine cite{display:block;font-style:normal;font-size:14px;color:#777;margin-top:6px;font-family:"Hanken Grotesk",sans-serif}
+
+.evenements{padding-top:76px;padding-bottom:76px}
+.evenements h2{font-size:38px;margin-bottom:24px}
+.choix{display:flex;gap:28px;flex-wrap:wrap;border-bottom:1px solid #ddd8cc;margin-bottom:34px}
+.choix button{font:600 17px "Hanken Grotesk",sans-serif;background:none;border:0;border-bottom:3px solid transparent;padding:0 0 12px;cursor:pointer;color:#6b6f66}
+.choix button[aria-selected=true]{color:#2f332c;border-bottom-color:#e3a35f}
+.panneau{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.panneau[hidden]{display:none}
+.panneau img{width:100%;height:380px;object-fit:cover}
+.panneau h3{font-size:28px;margin-bottom:14px}
+
+.galerie{padding-bottom:76px}
+.galerie .mur{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px}
+.galerie .mur img{width:100%;height:100%;object-fit:cover}
+
+.avis{background:#4f5b42;color:#eef0e8;padding:72px 0}
+.avis h2{color:#fff;font-size:36px;margin-bottom:30px}
+.avis .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.avis blockquote{margin:0 0 10px;font-family:Petrona,serif;font-size:20px;line-height:1.45;color:#fff}
+.avis .qui{color:#f3c08e;font-size:14.5px;font-weight:600}
+
+.zone .l{padding-top:10px;padding-bottom:70px;max-width:760px}
+.zone h2{font-size:30px;margin-bottom:14px}
+
+footer{font-size:13.5px;color:#7a7d74;border-top:1px solid #e6e2d8}
+footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:22px}
+footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
+dialog{max-width:560px;border:0;padding:28px;font-size:15px}
+dialog::backdrop{background:rgba(40,45,35,.55)}
+.mobile{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid #e3a35f;outline-offset:2px}
+
+@media (max-width:900px){
+  .haut nav{display:none}
+  .haut .l{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  .ouv,.cuisine .l,.panneau{grid-template-columns:1fr;gap:26px}
+  .ouv h1{font-size:36px}
+  .ouv .diapo,.ouv .diapo img{height:340px}
+  .cuisine .trio{grid-template-rows:170px 170px}
+  .cuisine .trio img{height:170px}
+  .cuisine .trio .grand{height:350px}
+  .panneau img{height:260px}
+  .galerie .mur{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .avis .cols{grid-template-columns:1fr;gap:26px}
+  .cuisine h2,.evenements h2,.avis h2{font-size:30px}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#4f5b42;z-index:5}
+  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-weight:600}
+  .mobile a+a{border-left:1px solid #6d7a5e}
+  footer{padding-bottom:70px}
+}
+
+/* interactif */
+.statut{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa0a6}
+.statut.ouvert::before{background:#2e9d4f;box-shadow:0 0 0 3px rgba(46,157,79,.18)}
+main img.zoom{cursor:zoom-in;transition:transform .5s ease,filter .5s ease}
+main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
+.diapo{position:relative;overflow:hidden}
+.diapo img{transition:opacity 1.2s ease}
+.diapo img+img{position:absolute;inset:0;opacity:0}
+.diapo img.vu{opacity:1}
+.diapo .leg{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);color:#222;font-size:13.5px;padding:4px 10px}
+.lb{position:fixed;inset:0;background:rgba(12,12,14,.92);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:14px 20px}
+.lb .pr{left:8px;top:50%;transform:translateY(-50%)}
+.lb .sv{right:8px;top:50%;transform:translateY(-50%)}
+.lb .fe{right:8px;top:8px;font-size:34px}
+.lb .cpt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
+.phrase{padding-top:72px;padding-bottom:76px}
+.phrase h2{margin-bottom:18px}
+.phrase form{font-size:clamp(21px,2.6vw,30px);line-height:1.9;max-width:30em}
+.phrase select,.phrase input{font:inherit;color:#4f5b42;background:transparent;border:0;border-bottom:2px dashed #4f5b42;padding:0 2px;margin:0 2px;max-width:100%}
+.phrase input{width:9.5em}
+.phrase input.long{width:100%;max-width:16em}
+.phrase select:focus,.phrase input:focus{outline:none;border-bottom-style:solid}
+.phrase .envoi{margin-top:26px;font-size:17px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.phrase .envoi button{font:inherit;font-weight:700;background:#4f5b42;color:#fff;border:0;padding:13px 22px;cursor:pointer}
+.phrase .envoi small{color:#666;font-size:14.5px}
+.apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.apparait.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.apparait{opacity:1;transform:none;transition:none}.diapo img{transition:none}main img.zoom{transition:none}}
+
+.ecrire{padding-top:72px;padding-bottom:76px;display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.ecrire h2{margin-bottom:16px}
+.ecrire .cote img{width:100%;height:300px;object-fit:cover;margin-top:22px}
+.ecrire form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.ecrire label{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:#444}
+.ecrire .plein{grid-column:span 2}
+.ecrire input,.ecrire textarea{width:100%;font:inherit;font-size:16.5px;border:0;border-bottom:1.5px solid #bbb;background:transparent;padding:8px 2px;color:#222;border-radius:0}
+.ecrire textarea{min-height:150px;resize:vertical;border:1.5px solid #ccc;padding:10px}
+.ecrire input:focus,.ecrire textarea:focus{outline:none;border-color:#c97d3a}
+.ecrire input[type=file]{border:0;padding:4px 0;font-size:14.5px}
+.ecrire button{justify-self:start;font:inherit;font-weight:700;background:#c97d3a;color:#fff;border:0;padding:13px 26px;cursor:pointer}
+.ecrire button[disabled]{opacity:.6;cursor:wait}
+.ecrire .retour{font-size:15.5px;margin:0;align-self:center}
+.ecrire .retour.ok{color:#2e7d46;font-weight:600}
+.ecrire .retour.ko{color:#b3261e}
+.ecrire .note{font-size:13px;color:#777;margin:0}
+@media (max-width:900px){.ecrire{grid-template-columns:1fr;gap:26px}.ecrire form{grid-template-columns:1fr}.ecrire .plein{grid-column:auto}}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="l">
+    <img class="logo" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdQRANywWnmQiJgmhPP-mBQbWZnCc1obS7NQCgcR-ydMkcrTZfYhELSDGh65Gz9OyjE8e-r4f2EkeTKmZflFCX2vPj3k8epRJZhuHJgrEX9yD9KLoVk-qhdjtegvSJpqClqbM8nA=w1400-h1400-k-no" alt="Les Petits Bruits">
+    <span class="statut" aria-live="polite"></span>
+    <nav>
+      <a href="#cuisine">La cuisine</a>
+      <a href="#evenements">Vos événements</a>
+      <a href="#avis">Avis</a>
+      <a href="#devis">Demander un devis</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="l ouv">
+    <div>
+      <h1>Une cuisine végétarienne, locale et de saison pour vos fêtes</h1>
+      <p class="chapo">Aurore cuisine pour les mariages, les baptêmes, les anniversaires et les week-ends autour de Rennes. Des plats colorés, pensés avec vous, qui plaisent à tous les invités.</p>
+      <p>Pour un devis : <a href="tel:+33683321506"><strong>06 83 32 15 06</strong></a>, ou écrivez-lui plus bas.</p>
+    </div>
+    <div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tstl7SlkM5Yc-fdlU_Td6Dx8uDzhVfWgi8NooE2jXLgQCYWwhLbRCb6qwS4_-PDk5HFc9fNB6_AK6v5500jRoUxWLwoAlf5Ixgs-8Rw9ovtVrEVxOX9xPquwXyTywNwv5QbztiSw=w1400-h1400-k-no" alt="Aurore derrière son buffet"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKxAmroHuEeLDfjuZg2M7zKEfGnRTlR49_D1VjxU0Q5i8wWD4RcJvNmeuC035D4MVyR3qyREuRH2QETKOJDs5Q7pN152el6yrVJ9PQX8qXYYjHx7TvR0uvhj9DiZI8tKcgMfEL=w1400-h1400-k-no" alt="Une table de mariage dressée"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qv0pYAPfE92oORMgdmt8meCiumOXMJkBFdv8rrcYP00J1S8WF2EAY2bBERP2ordTMMGG-WYJvq1vpSmPavQnhkKLA_r-Rof8DIiurTHyErBy3EVjU-KGL7ojuV8i8s3HsUgpeNRg=w1400-h1400-k-no" alt="Carottes rôties et herbes fraîches"><span class="leg"></span></div>
+  </section>
+
+  <section class="apparait cuisine" id="cuisine">
+    <div class="l">
+      <div>
+        <h2>Même les plus carnivores repartent conquis</h2>
+        <p>La cuisine des Petits Bruits est entièrement végétarienne, faite au maximum avec des produits locaux et de saison, souvent bio. Chaque menu est construit avec vous, parfois autour d'un thème : le champignon pour un mariage de 150 convives, l'automne et le sarrasin pour un autre.</p>
+        <p>Aurore s'adapte aux enfants et aux régimes alimentaires, comme l'intolérance au lactose, et peut être accompagnée d'Elise pour les grands événements.</p>
+        <blockquote>« Ses plats ont trouvé écho chez les invités, même les plus viandards d'entre eux, et je pense qu'ils en ont converti plus d'un ;) ! »<cite>Mariage végétarien de 75 personnes</cite></blockquote>
+      </div>
+      <div class="trio">
+        <img class="zoom grand" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SSmM-IrjzQkSp7gfeestS-zoxZdA4Xh-qU5T0TLuMuoOae_OV_Mj5vppHHkXosGRp9TCB02eX6PsN4stYHG1j8ty6qAJf_BWaDvwCbSk_VpWdh4Qa0ofarO0ikqlmK82uslY921g=w1400-h1400-k-no" alt="Sandwich végétarien coloré">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RnEvtS7f-fqzEFCLJ0AkgVDa6Rav3qqXBz0w8LPk79y7ImhJLyMhxgRz60dS4tMaPYuXgpD8tW2GeI5IccYWGH1PtE1Qfpyg2r4UMOl6BzoxDBqFj6Cf12w5ArMv7hP5QGnFRp=w1400-h1400-k-no" alt="Bouchées apéritives">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qf5aofkApKoF2ntM0LD8fOG8EaYYmdrHmuy_ZUqyX1TGAOAWywfNmlkFuc3IfFvWIlseGYqIMsCXfee8nWEW1ZJAjuckgZ0MDwEH6UxIlXIL672QLcLd0vw2CNQARYJ9maeR6o3w=w1400-h1400-k-no" alt="Verrine de saison">
+      </div>
+    </div>
+  </section>
+
+  <section class="apparait l evenements" id="evenements">
+    <h2>Pour quel événement ?</h2>
+    <div class="choix" role="tablist" aria-label="Types d'événements">
+      <button type="button" role="tab" aria-selected="true" aria-controls="ev-mariage" id="t-mariage">Mariage</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="ev-famille" id="t-famille">Baptême, anniversaire</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="ev-brunch" id="t-brunch">Brunch du lendemain</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="ev-retraite" id="t-retraite">Retraites et week-ends</button>
+    </div>
+    <div class="panneau" role="tabpanel" id="ev-mariage" aria-labelledby="t-mariage">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKxAmroHuEeLDfjuZg2M7zKEfGnRTlR49_D1VjxU0Q5i8wWD4RcJvNmeuC035D4MVyR3qyREuRH2QETKOJDs5Q7pN152el6yrVJ9PQX8qXYYjHx7TvR0uvhj9DiZI8tKcgMfEL=w1400-h1400-k-no" alt="Table de mariage">
+      <div>
+        <h3>Le vin d'honneur et le repas</h3>
+        <p>Aurore prépare le menu avec vous pendant plusieurs mois, s'occupe du vin d'honneur et du dîner, et gère la journée de A à Z, jusqu'à 150 convives.</p>
+        <p>« Communication très fluide, organisation parfaite, nourriture délicieuse », résume un marié.</p>
+      </div>
+    </div>
+    <div class="panneau" role="tabpanel" id="ev-famille" aria-labelledby="t-famille" hidden>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHSuTAQoaP0_23vkK8QDVskV7wJ_FMa-Z5dtMlcpsxFtlgaFhj07sU-WVdWFLXUe_CzQ1lmarhX54ob-DFYT0uf2Uco1TvasUA72fN4tlSfMjbZCBhobmsmCZjWP83pTP0gP7xZA=w1400-h1400-k-no" alt="Plateaux de biscuits et de tartes salées">
+      <div>
+        <h3>Goûters, apéros et buffets</h3>
+        <p>Un goûter-apéro pour le baptême d'une petite fille, un buffet 100 % végétarien pour une soirée d'anniversaire : des plats raffinés, sans être compliqués, qui plaisent à tous les âges. Aurore peut venir cuisiner et servir chez vous.</p>
+      </div>
+    </div>
+    <div class="panneau" role="tabpanel" id="ev-brunch" aria-labelledby="t-brunch" hidden>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdhPpeQHJJyyV-0VV78xElGFjip9sImy4CWaC8f0vrJ0ATYos4josf6nELVy6ySp0qpPcnnA8MzQkfmLA5HLLjb39jpn1kMjuzyakvi6fDiS0ReVz8OC4S40JjA5OGWsyUxHHl=w1400-h1400-k-no" alt="Madeleines maison">
+      <div>
+        <h3>Le lendemain de la fête</h3>
+        <p>Après un mariage, le brunch du lendemain fait souvent partie de la commande : salé, sucré, gourmand, pour prolonger le week-end avec les invités. « Le brunch du lendemain était tout aussi magique », écrit un couple.</p>
+      </div>
+    </div>
+    <div class="panneau" role="tabpanel" id="ev-retraite" aria-labelledby="t-retraite" hidden>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJGAkTPOQppwHAwxUHrykIA_-8DacN8wAFTnrFLJe8l06ThNpYCaAHnMmkbg6bwNRLAvUewELJLsUhUat1Dl-nn0l7B5ZOavTo20Rt7OI502jaVhKaqRCYnch5y2UPgUGx-8FHBw=w1400-h1400-k-no" alt="Plateau de sandwichs">
+      <div>
+        <h3>Retraites de yoga et week-ends</h3>
+        <p>Aurore cuisine aussi pour des retraites et des week-ends, plusieurs repas de suite, en équipe avec les organisatrices. « Original, savoureux, local, végétarien. Quelle joyeuse inventivité ! »</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="l galerie">
+    <div class="mur">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToGUB_7qo9c7LH1rxZUFP7qff-kCvCj5ZxdCOg6SuGq9ZFnF-G8eoQFDrkhXbUdo5VFo46YVt5VWaZvslFzJR7eM0MrYHIe76l0yLUcpDoP6kumsTZGVPQvk3OM4wpVdbq4yWJ=w1400-h1400-k-no" alt="Bouchées végétariennes">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qv0pYAPfE92oORMgdmt8meCiumOXMJkBFdv8rrcYP00J1S8WF2EAY2bBERP2ordTMMGG-WYJvq1vpSmPavQnhkKLA_r-Rof8DIiurTHyErBy3EVjU-KGL7ojuV8i8s3HsUgpeNRg=w1400-h1400-k-no" alt="Carottes rôties">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHSuTAQoaP0_23vkK8QDVskV7wJ_FMa-Z5dtMlcpsxFtlgaFhj07sU-WVdWFLXUe_CzQ1lmarhX54ob-DFYT0uf2Uco1TvasUA72fN4tlSfMjbZCBhobmsmCZjWP83pTP0gP7xZA=w1400-h1400-k-no" alt="Biscuits et tartes">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qf5aofkApKoF2ntM0LD8fOG8EaYYmdrHmuy_ZUqyX1TGAOAWywfNmlkFuc3IfFvWIlseGYqIMsCXfee8nWEW1ZJAjuckgZ0MDwEH6UxIlXIL672QLcLd0vw2CNQARYJ9maeR6o3w=w1400-h1400-k-no" alt="Bocal de saison">
+    </div>
+  </section>
+
+  <section class="apparait avis" id="avis">
+    <div class="l">
+      <h2>5 sur 5, sur 40 avis Google</h2>
+      <div class="cols">
+        <div>
+          <blockquote>« Aurore a gérée de A à Z le dîner de mon mariage avec 150 convives. Tout a été pensé avec Aurore pour un menu autour du champignon. »</blockquote>
+          <p class="qui">Quentin Tizon</p>
+        </div>
+        <div>
+          <blockquote>« Le menu a été entièrement adapté pour convenir aux enfants et à l'intolérance au lactose avec une thématique autour de l'automne et du sarrasin. »</blockquote>
+          <p class="qui">Sarah P., mariage et brunch</p>
+        </div>
+        <div>
+          <blockquote>« Le petit plus c'est qu'elle utilise au maximum des produits locaux et de saison, souvent bio. »</blockquote>
+          <p class="qui">Cléo Dubourg</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="l ecrire apparait" id="devis">
+    <div class="cote">
+      <h2 style="font-size:36px">Parlez-lui de votre événement</h2>
+      <p>La date, le lieu, le nombre d'invités, ce que vous imaginez : Aurore vous répond avec une proposition de menu et un devis.</p>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tstl7SlkM5Yc-fdlU_Td6Dx8uDzhVfWgi8NooE2jXLgQCYWwhLbRCb6qwS4_-PDk5HFc9fNB6_AK6v5500jRoUxWLwoAlf5Ixgs-8Rw9ovtVrEVxOX9xPquwXyTywNwv5QbztiSw=w1400-h1400-k-no" alt="Aurore et son buffet">
+    </div>
+    <form id="contact" enctype="multipart/form-data">
+      <div><label for="f-nom">Votre prénom et nom</label><input id="f-nom" name="Nom" required autocomplete="name"></div>
+      <div><label for="f-tel">Téléphone ou e-mail</label><input id="f-tel" name="Contact" required autocomplete="tel"></div>
+      <div class="plein"><label for="f-msg">Votre message</label><textarea id="f-msg" name="Message" required placeholder="Ex. : mariage le 14 juin près de Rennes, 90 invités, vin d'honneur et dîner, un invité sans gluten…"></textarea></div>
+      <div class="plein"><label for="f-photo">Une photo ou une inspiration (facultatif)</label><input id="f-photo" type="file" name="attachment" accept="image/*"></div>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Envoyer le message</button>
+      <p class="retour" role="status"></p>
+      <p class="note plein">Votre message est envoyé directement par e-mail. Il sert seulement à vous répondre.</p>
+    </form>
+  </section>
+  <section class="zone" id="zone">
+    <div class="l">
+      <h2>Où et quand</h2>
+      <p>Les Petits Bruits se déplacent dans le bassin rennais et autour. Aurore répond du lundi au samedi, de 9 h à 17 h, au <a href="tel:+33683321506"><strong>06 83 32 15 06</strong></a>, et partage ses créations sur <a href="https://www.instagram.com/lespetitsbruits_traiteur/">Instagram</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="l">
+    <span>Les Petits Bruits · traiteur végétarien · bassin rennais · 06 83 32 15 06</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal" style="font-size:24px;margin-bottom:12px">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> Les Petits Bruits, [forme juridique], [adresse]. SIRET [à compléter]. Téléphone : 06 83 32 15 06.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos :</strong> Les Petits Bruits (fiche Google).</p>
+  <p><strong>Avis :</strong> extraits d'avis Google.</p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Sur cet aperçu, le formulaire n'envoie encore rien : il sera relié à votre adresse e-mail à la mise en ligne.</em></p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="mobile" aria-label="Contact">
+  <a href="tel:+33683321506">Appeler</a>
+  <a href="#devis">Demander un devis</a>
+</nav>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.choix [role=tab]'));
+  function ouvrir(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){ouvrir(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){tabs[(i+1)%tabs.length].focus();ouvrir(tabs[(i+1)%tabs.length])}if(e.key==='ArrowLeft'){var j=(i-1+tabs.length)%tabs.length;tabs[j].focus();ouvrir(tabs[j])}})});
+})();
+</script>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="fe" type="button" aria-label="Fermer">×</button>
+  <button class="pr" type="button" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="sv" type="button" aria-label="Photo suivante">›</button>
+  <div class="cpt"></div>
+</div>
+<script>
+(function(){
+  /* statut ouvert / fermé, heure de Paris */
+  var H=[null, [540, 1020], [540, 1020], [540, 1020], [540, 1020], [540, 1020], [540, 1020]], J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function fmt(m){var h=Math.floor(m/60),mn=m%60;return h+' h'+(mn?' '+(mn<10?'0':'')+mn:'')}
+  function statut(){
+    var p=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}));
+    var d=p.getDay(),m=p.getHours()*60+p.getMinutes(),t=H[d];
+    var el=document.querySelectorAll('.statut');
+    var txt,ouv=false;
+    if(t&&m>=t[0]&&m<t[1]){ouv=true;txt='Ouvert · ferme à '+fmt(t[1]);}
+    else{
+      for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(!tt)continue;if(i===0&&m>=tt[0])continue;
+        txt='Fermé · ouvre '+(i===0?"aujourd'hui":i===1?'demain':J[dd])+' à '+fmt(tt[0]);break;}
+    }
+    el.forEach(function(e){e.textContent=txt;e.classList.toggle('ouvert',ouv)});
+  }
+  statut();setInterval(statut,60000);
+
+  /* diaporama d'ouverture */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.diapo').forEach(function(d){
+    var im=d.querySelectorAll('img'),i=0,leg=d.querySelector('.leg');
+    if(im.length<2)return;im[0].classList.add('vu');
+    function aller(n){im[i].classList.remove('vu');i=(n+im.length)%im.length;im[i].classList.add('vu');if(leg)leg.textContent=im[i].alt;}
+    if(leg)leg.textContent=im[0].alt;
+    if(!rm)setInterval(function(){aller(i+1)},4500);
+    d.addEventListener('click',function(){aller(i+1)});d.style.cursor='pointer';
+  });
+
+  /* galerie plein écran */
+  var ims=[].slice.call(document.querySelectorAll('main img.zoom')),lb=document.getElementById('lb'),big=lb.querySelector('img'),cpt=lb.querySelector('.cpt'),k=0;
+  function ouvre(n){k=(n+ims.length)%ims.length;big.src=ims[k].src;big.alt=ims[k].alt;cpt.textContent=ims[k].alt+'  ·  '+(k+1)+' / '+ims.length;lb.classList.add('on');}
+  function ferme(){lb.classList.remove('on')}
+  ims.forEach(function(im,n){im.tabIndex=0;im.addEventListener('click',function(){ouvre(n)});im.addEventListener('keydown',function(e){if(e.key==='Enter')ouvre(n)})});
+  lb.querySelector('.pr').onclick=function(e){e.stopPropagation();ouvre(k-1)};
+  lb.querySelector('.sv').onclick=function(e){e.stopPropagation();ouvre(k+1)};
+  lb.querySelector('.fe').onclick=ferme;
+  lb.addEventListener('click',function(e){if(e.target===lb)ferme()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')ferme();if(e.key==='ArrowLeft')ouvre(k-1);if(e.key==='ArrowRight')ouvre(k+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
+
+
+  /* apparition douce des sections */
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
+    document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
+  }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+})();
+</script>
+
+
+<script>
+(function(){
+  var ENDPOINT='https://formsubmit.co/ajax/FORM_ALIAS';
+  var f=document.getElementById('contact');if(!f)return;
+  var r=f.querySelector('.retour'),b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(ENDPOINT.indexOf('FORM_ALIAS')>-1){r.className='retour';r.textContent="Aperçu : l'envoi sera activé à la mise en ligne du site, avec votre adresse e-mail.";return;}b.disabled=true;r.className='retour';r.textContent='Envoi…';
+    var d=new FormData(f);d.append('_subject','Nouveau message depuis le site Les Petits Bruits');d.append('_template','table');
+    fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(x){return x.json()})
+      .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti. Aurore vous répond rapidement.';f.reset();}else throw 0;})
+      .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le 06 83 32 15 06.";})
+      .finally(function(){b.disabled=false});
+  });
+})();
+</script>
+
+</body>
+</html>
