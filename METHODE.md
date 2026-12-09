@@ -76,7 +76,7 @@ Exemple de référence fait à la main : `royale-paella/index.html` (ne pas util
 
 ## Prix (règle du 9/12)
 
-On n'annonce jamais de prix dans les messages ni sur les aperçus. Augusto négocie lui-même avec le commerçant quand il répond. Formule à utiliser : « S'il vous plaît, on peut en parler ensemble et le mettre en ligne rapidement, il vous appartiendrait. »
+On n'annonce jamais de prix dans les messages ni sur les aperçus. Augusto négocie lui-même avec le commerçant quand il répond. Formule à utiliser : « Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. »
 
 ## Panneau « Réserver / Commander » interdit (9/12)
 
