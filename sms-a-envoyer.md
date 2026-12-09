@@ -30,6 +30,30 @@ https://wa.me/33605596334?text=Bonjour%20Madame%2C%20je%20m%27appelle%20Auguste%
 
 Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie ou de la laine à Marseille. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
+## L'EcoPeint (Aurélien, Toulouse) — WhatsApp ou SMS 07 61 43 83 85
+
+1er message (sans lien) :
+
+Bonjour Aurélien, je m'appelle Auguste. J'ai vu que l'adresse lecopeint.fr inscrite sur votre carte ne répond plus. Je vous ai préparé un nouveau site avec vos photos de chantiers et vos avis, pour que les gens qui cherchent un peintre à Toulouse vous trouvent. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33761438385?text=Bonjour%20Aur%C3%A9lien%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20vu%20que%20l%27adresse%20lecopeint.fr%20inscrite%20sur%20votre%20carte%20ne%20r%C3%A9pond%20plus.%20Je%20vous%20ai%20pr%C3%A9par%C3%A9%20un%20nouveau%20site%20avec%20vos%20photos%20de%20chantiers%20et%20vos%20avis%2C%20pour%20que%20les%20gens%20qui%20cherchent%20un%20peintre%20%C3%A0%20Toulouse%20vous%20trouvent.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/lecopeint/ . Vous y trouverez vos chantiers classés par type de travaux (peinture, parquet, papier peint, extérieur), vos avis et un formulaire de devis où les clients peuvent joindre une photo de la pièce. Avec 89 avis à 4,9, un site qui remplace l'ancienne adresse vous ferait gagner des demandes de devis sans dépendre d'Instagram. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
+## Les Petits Bruits (Aurore, traiteur, Rennes) — WhatsApp ou SMS 06 83 32 15 06
+
+1er message (sans lien) :
+
+Bonjour Aurore, je m'appelle Auguste. J'ai préparé un site pour Les Petits Bruits avec vos photos et les mots de vos mariés, pour que les couples qui cherchent un traiteur végétarien autour de Rennes vous trouvent sur Google. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
+
+https://wa.me/33683321506?text=Bonjour%20Aurore%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Les%20Petits%20Bruits%20avec%20vos%20photos%20et%20les%20mots%20de%20vos%20mari%C3%A9s%2C%20pour%20que%20les%20couples%20qui%20cherchent%20un%20traiteur%20v%C3%A9g%C3%A9tarien%20autour%20de%20Rennes%20vous%20trouvent%20sur%20Google.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/les-petits-bruits/ . Il présente votre cuisine, vos événements (mariage, baptême, brunch du lendemain, retraites), vos avis, et un formulaire où les futurs mariés décrivent leur projet. Les couples comparent les traiteurs en ligne bien avant d'appeler : un vrai site rassure plus qu'un compte Instagram pour un mariage de 100 personnes. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
