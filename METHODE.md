@@ -81,3 +81,8 @@ On n'annonce jamais de prix dans les messages ni sur les aperçus. Augusto négo
 ## Panneau « Réserver / Commander » interdit (9/12)
 
 Augusto trouve « trop IA » le bloc de fin type « Commander un bouquet / Réserver » : grand titre, gros numéro de téléphone en couleur, bouton plein, colonne « Horaires » à côté. Ne plus le faire. À la place, comme sur un vrai site de commerçant : une phrase simple dans le texte (« Pour commander, appelez Bogdan au 07 62 73 17 95, tous les jours de 9 h à 17 h »), le numéro en taille normale, éventuellement une photo à côté ou une carte Google Maps intégrée quand il y a une adresse, et le téléphone et les horaires répétés dans le pied de page.
+
+
+## Dire ce que le site apporte (9/12)
+
+Chaque message doit dire concrètement ce que le site apporte au commerçant, pour qu'il accepte de payer : plus de visibilité (on le trouve sur Google quand on cherche son métier dans sa ville, pas seulement sa fiche), plus de professionnalisme (une vraie vitrine à envoyer aux clients, qui rassure avant une commande ou une réservation), et ce que ça change pour lui en particulier (devis traiteur, commandes de mariage, réservations…). Une ou deux phrases, adaptées au commerce, pas une liste.
