@@ -2,13 +2,13 @@
 
 Envoyer d'abord le message court. Si la personne répond oui, envoyer le lien avec le message complet plus bas. Augusto n'appelle pas pour l'instant : tout par message.
 
-## La Curieuse (Karine, Lyon) — WhatsApp ou SMS 06 10 77 78 40
+## La Curieuse (Karine, Lyon) — 1er message ENVOYÉ le 9/12 — WhatsApp ou SMS 06 10 77 78 40
 
 Bonjour Karine, je m'appelle Auguste. J'ai préparé un site pour La Curieuse avec vos photos de fauteuils, pour qu'on vous trouve plus facilement sur Google quand on cherche un tapissier à Lyon. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
 https://wa.me/33610777840?text=Bonjour%20Karine%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20La%20Curieuse%20avec%20vos%20photos%20de%20fauteuils%2C%20pour%20qu%27on%20vous%20trouve%20plus%20facilement%20sur%20Google%20quand%20on%20cherche%20un%20tapissier%20%C3%A0%20Lyon.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
 
-## Randretsa (Édouard, Bordeaux) — WhatsApp ou SMS 06 38 69 55 01
+## Randretsa (Édouard, Bordeaux) — 1er message ENVOYÉ le 9/12 — WhatsApp ou SMS 06 38 69 55 01
 
 Bonjour Édouard, je m'appelle Auguste. J'ai préparé un site pour Randretsa avec vos photos de meubles sur mesure, pour que les gens qui cherchent un menuisier à Bordeaux voient votre travail. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
 
@@ -20,7 +20,7 @@ Bonjour Bogdan, je m'appelle Auguste. J'ai préparé un site pour Bouquet de vit
 
 https://wa.me/33762731795?text=Bonjour%20Bogdan%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Bouquet%20de%20vitamines%20avec%20vos%20photos%20de%20bouquets%20de%20fruits%2C%20pour%20que%20les%20futurs%20mari%C3%A9s%20et%20les%20entreprises%20vous%20trouvent%20sur%20Google.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
 
-## Djurdjura Couture & Retouches (Marseille 1er) — WhatsApp ou SMS 06 05 59 63 34
+## Djurdjura Couture & Retouches (Marseille 1er) — WhatsApp — 1er message ENVOYÉ le 9/12 ou SMS 06 05 59 63 34
 
 Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour Djurdjura Couture & Retouches avec vos photos de robes, et un plan pour trouver l'atelier dans la galerie, parce que vos clients disent que ce n'est pas facile. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
