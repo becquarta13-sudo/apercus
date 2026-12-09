@@ -77,3 +77,7 @@ Exemple de référence fait à la main : `royale-paella/index.html` (ne pas util
 ## Prix (règle du 9/12)
 
 On n'annonce jamais de prix dans les messages ni sur les aperçus. Augusto négocie lui-même avec le commerçant quand il répond. Formule à utiliser : « S'il vous plaît, on peut en parler ensemble et le mettre en ligne rapidement, il vous appartiendrait. »
+
+## Panneau « Réserver / Commander » interdit (9/12)
+
+Augusto trouve « trop IA » le bloc de fin type « Commander un bouquet / Réserver » : grand titre, gros numéro de téléphone en couleur, bouton plein, colonne « Horaires » à côté. Ne plus le faire. À la place, comme sur un vrai site de commerçant : une phrase simple dans le texte (« Pour commander, appelez Bogdan au 07 62 73 17 95, tous les jours de 9 h à 17 h »), le numéro en taille normale, éventuellement une photo à côté ou une carte Google Maps intégrée quand il y a une adresse, et le téléphone et les horaires répétés dans le pied de page.

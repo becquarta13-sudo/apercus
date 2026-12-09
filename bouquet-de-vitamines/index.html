@@ -70,11 +70,10 @@ p{margin:0 0 14px}
 .avis blockquote{margin:0 0 12px;font-family:"Young Serif",serif;font-size:19px;line-height:1.5}
 .avis cite{font-style:normal;font-size:14.5px;color:#6a5a4c}
 
-.commande{padding-top:76px;padding-bottom:80px;display:grid;grid-template-columns:1.2fr 1fr;gap:64px}
-.commande h2{font-size:40px;margin-bottom:18px}
-.commande .tel{font-family:"Young Serif",serif;font-size:38px;color:#e0731a;text-decoration:none;display:block;margin:6px 0 16px}
-.commande table{border-collapse:collapse}
-.commande td{padding:4px 22px 4px 0}
+.commande{padding-top:72px;padding-bottom:80px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.commande img{width:100%;height:300px;object-fit:cover}
+.commande h2{font-size:32px;margin-bottom:16px}
+.commande a{color:#1e4a2c}
 
 footer{font-size:13.5px;color:#6d786f;border-top:1px solid #e3eae2}
 footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:24px}
@@ -116,7 +115,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #e0731a;outline-offset:2p
       <a href="#occasions">Les occasions</a>
       <a href="#galerie">Réalisations</a>
       <a href="#avis">Avis</a>
-      <a class="btn" href="#commande">Commander</a>
+      <a href="#commande">Commander</a>
     </nav>
   </div>
 </header>
@@ -216,25 +215,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #e0731a;outline-offset:2p
   </section>
 
   <section class="l commande" id="commande">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QNQ_4zBaRBXXjIJdJydrRA9kBv7s_ggPcF9gvLpWJFKfmnKASKgKK2d9l3uiX-BtCKurKQDPZ2pYfci24FA-zdcAMHRND-6gogcFMDvyY-e6ToZVeD9EVkmAT14EUWr_3mWs9z8g=w1400-h1400-k-no" alt="Le mot vitamines écrit en myrtilles">
     <div>
-      <h2>Commander un bouquet</h2>
-      <p>Dites à Bogdan la date, l'occasion et le nombre de personnes : il vous propose une composition et s'occupe de la livraison.</p>
-      <a class="tel" href="tel:+33762731795">07 62 73 17 95</a>
-      <p><a class="btn" href="sms:+33762731795?body=Bonjour%20Bogdan%2C%20je%20voudrais%20un%20bouquet%20de%20fruits%20pour%20le%20">Envoyer un SMS</a></p>
-    </div>
-    <div>
-      <h2>Horaires</h2>
-      <table>
-        <tr><td>Tous les jours</td><td>9 h – 17 h</td></tr>
-      </table>
-      <p style="margin-top:14px">Livraison autour d'Avignon.</p>
+      <h2>Passer commande</h2>
+      <p>Appelez Bogdan au <a href="tel:+33762731795"><strong>07 62 73 17 95</strong></a>, tous les jours de 9 h à 17 h, ou <a href="sms:+33762731795?body=Bonjour%20Bogdan%2C%20je%20voudrais%20un%20bouquet%20de%20fruits%20pour%20le%20">envoyez-lui un SMS</a>.</p>
+      <p>Dites-lui la date, l'occasion et le nombre de personnes : il vous propose une composition et s'occupe de la livraison, autour d'Avignon.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="l">
-    <span>Bouquet de vitamines, bouquets de fruits et de légumes, Avignon</span>
+    <span>Bouquet de vitamines · 07 62 73 17 95 · tous les jours de 9 h à 17 h · livraison autour d'Avignon</span>
     <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
   </div>
 </footer>
