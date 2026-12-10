@@ -22,7 +22,7 @@ h1,h2,h3{font-family:"Red Hat Display",Arial,sans-serif;font-weight:700;line-hei
 p{margin:0 0 14px}
 
 .haut .l{display:flex;align-items:center;gap:18px;height:84px}
-.haut .logo{height:58px;width:auto}
+.haut .logo{height:70px;width:190px;object-fit:cover;object-position:center}
 .haut nav{margin-left:auto;display:flex;gap:24px;font-size:15.5px;align-items:center}
 .haut nav a{text-decoration:none}
 .haut nav a:hover{text-decoration:underline}
@@ -41,7 +41,7 @@ p{margin:0 0 14px}
 .choix{list-style:none;margin:0;padding:0}
 .choix button{display:block;width:100%;text-align:left;font:inherit;font-family:"Red Hat Display",sans-serif;font-weight:700;font-size:21px;color:#5b666d;background:none;border:0;border-bottom:1px solid #d9e0e1;padding:16px 0;cursor:pointer}
 .choix button[aria-selected=true]{color:#1f2a30}
-.choix button[aria-selected=true]::after{content:" ·";color:#2a7f88}
+.choix button[aria-selected=true]{border-bottom-color:#2a7f88}
 .volet[hidden]{display:none}
 .volet img{width:100%;height:340px;object-fit:cover;margin-bottom:20px}
 .volet blockquote{margin:16px 0 0;font-size:16.5px;color:#3d474d}
@@ -74,7 +74,7 @@ dialog form button{font:inherit;background:#1f2a30;color:#fff;border:0;padding:9
 @media (max-width:900px){
   .haut nav a:not(.tel){display:none}
   .haut .statut{display:none}
-  .haut .logo{height:46px}
+  .haut .logo{height:54px;width:150px}
   .ouv .l,.besoins .cadre,.equipe .l,.venir .l{grid-template-columns:1fr;gap:26px}
   .ouv h1{font-size:34px}
   .ouv .diapo,.ouv .diapo img{height:320px}
