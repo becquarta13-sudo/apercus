@@ -78,6 +78,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/gaia-traiteur/ . On y trouve le brunch livré, l'apéro dînatoire, les mariages et fêtes, vos producteurs locaux, vos créations et vos avis, avec un formulaire de devis. Sans publicité ni bandeau WordPress, il donne une image à la hauteur de vos prestations, et les couples qui comparent les traiteurs vous trouvent plus facilement sur Google. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## La roulotte à toutou (toiletteuse à domicile, Beaulieu-sur-Layon / Angers) — WhatsApp ou SMS 06 72 98 99 80
+
+1er message (sans lien) :
+
+Bonjour, je m'appelle Auguste. En cherchant un toiletteur à domicile autour d'Angers, je suis tombé sur La roulotte à toutou : 203 avis à 4,9, mais aucun site où les propriétaires de chiens et de chats puissent voir le camion et demander un rendez-vous. Je vous en ai préparé un avec vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
+
+https://wa.me/33672989980?text=Bonjour%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20toiletteur%20%C3%A0%20domicile%20autour%20d%27Angers%2C%20je%20suis%20tomb%C3%A9%20sur%20La%20roulotte%20%C3%A0%20toutou%20%3A%20203%20avis%20%C3%A0%204%2C9%2C%20mais%20aucun%20site%20o%C3%B9%20les%20propri%C3%A9taires%20de%20chiens%20et%20de%20chats%20puissent%20voir%20le%20camion%20et%20demander%20un%20rendez-vous.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/la-roulotte-a-toutou/ . On y voit le camion, la façon dont vous mettez les animaux peureux en confiance, vos toilettages (petits chiens, grands chiens, Noël), les chats et vos avis, avec un formulaire où le client décrit son animal, sa commune et peut joindre une photo. Les gens qui cherchent « toiletteur à domicile Angers » sur Google tombent alors sur un vrai site, ce qui donne une image plus professionnelle et vous amène de nouveaux clients sans passer par le bouche-à-oreille. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
