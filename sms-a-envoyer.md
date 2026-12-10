@@ -126,7 +126,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/art-electric/ . On y trouve vos quatre métiers (électricité, chauffage et eau chaude, clim et pompe à chaleur, salles de bain), une galerie de vos chantiers triable par métier, vos avis et un formulaire où le client décrit ses travaux et joint une photo, pour préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « électricien Montauban » ou « salle de bain Montauban », et vos chantiers sont mis en valeur comme ceux des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## ACPM Plomberie (Carcassonne) — WhatsApp ou SMS 07 49 19 23 71
+## ACPM Plomberie (Carcassonne) — 1er message ENVOYÉ le 10/12 — 07 49 19 23 71
 
 1er message (sans lien) :
 
