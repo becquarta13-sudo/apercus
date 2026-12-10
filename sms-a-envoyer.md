@@ -162,7 +162,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/pgd-plomberie-albi/ . On y trouve vos chantiers triables (salles de bain, eau chaude et chauffage, climatisation), vos dépannages et rénovations, vos avis, vos horaires et un formulaire où le client décrit la panne et joint une photo, pour préparer l'intervention. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Albi » ou « climatisation Albi », et vos réalisations sont mises en valeur comme celles des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Pegaze (chaudières, Montélimar) — WhatsApp ou SMS 06 58 20 71 59
+## Pegaze (chaudières, Montélimar) — PAS DE WHATSAPP : envoyer en SMS classique — 06 58 20 71 59
 
 1er message (sans lien) :
 
@@ -174,7 +174,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/pegaze-montelimar/ . Le client y choisit sa situation (plus de chauffage, plus d'eau chaude, un code s'affiche, entretien annuel) et sait tout de suite quoi faire ; il y a aussi vos services, vos avis de clients fidèles, la boutique avec le plan, et un formulaire où il envoie la photo de l'écran de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « dépannage chaudière Montélimar » ou « entretien chaudière Montélimar », et vous récupérez de nouveaux contrats d'entretien. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Maintenance Narbonnaise (Kevin Archilla, Narbonne) — WhatsApp ou SMS 06 49 17 21 48
+## Maintenance Narbonnaise (Kevin Archilla, Narbonne) — PAS DE WHATSAPP : envoyer en SMS classique — 06 49 17 21 48
 
 1er message (sans lien) :
 
