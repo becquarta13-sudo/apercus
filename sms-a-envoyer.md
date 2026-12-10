@@ -114,6 +114,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/teddy-pinson/ . On y trouve vos quatre métiers (salle de bain, chauffage et eau chaude, climatisation, dépannage) avec à chaque fois l'avis d'un client, votre équipe, vos avis et un formulaire où le client décrit ses travaux et joint une photo, ce qui vous permet de préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Perpignan » ou « climatisation Perpignan », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Art'electric (Humberto De Sousa, Montauban) — WhatsApp ou SMS 06 26 36 72 18
+
+1er message (sans lien) :
+
+Bonjour Monsieur De Sousa, je m'appelle Auguste. En cherchant un électricien à Montauban sur Google, je suis tombé sur votre fiche : 77 avis, tous à 5 étoiles, et de très belles photos de salles de bain et de clims, mais aucun site internet pour les montrer. Je vous en ai préparé un avec vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33626367218?text=Bonjour%20Monsieur%20De%20Sousa%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20%C3%A9lectricien%20%C3%A0%20Montauban%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20votre%20fiche%20%3A%2077%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20et%20de%20tr%C3%A8s%20belles%20photos%20de%20salles%20de%20bain%20et%20de%20clims%2C%20mais%20aucun%20site%20internet%20pour%20les%20montrer.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/art-electric/ . On y trouve vos quatre métiers (électricité, chauffage et eau chaude, clim et pompe à chaleur, salles de bain), une galerie de vos chantiers triable par métier, vos avis et un formulaire où le client décrit ses travaux et joint une photo, pour préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « électricien Montauban » ou « salle de bain Montauban », et vos chantiers sont mis en valeur comme ceux des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
