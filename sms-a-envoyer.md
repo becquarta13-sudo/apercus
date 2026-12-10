@@ -102,7 +102,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/nanoussa-toilettage/ . On y voit le salon, vos toilettages, ce que vos clients disent de votre patience avec les chiens stressés, vos horaires et un formulaire où le client décrit son chien et peut joindre une photo. Quand quelqu'un cherche « toiletteur Marseille 12e » sur Google, il tombe sur un vrai site, ce qui donne une image plus professionnelle et vous amène de nouveaux clients. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Teddy Pinson (plomberie, chauffage, clim, Perpignan) — WhatsApp ou SMS 06 51 66 70 64
+## Teddy Pinson (plomberie, chauffage, clim, Perpignan) — 1er message ENVOYÉ le 10/12 — 06 51 66 70 64
 
 1er message (sans lien) :
 

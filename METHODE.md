@@ -117,3 +117,11 @@ La phrase à trous qui prépare un SMS est abandonnée (« ça gâche tout »). 
 - Vrai formulaire de contact avec message libre et photo (outils/formulaire.py) ; pas de phrase à trous. En aperçu, il affiche qu'il sera activé à la mise en ligne.
 - Pour un commerce primé : site très professionnel qui met en avant le professionnalisme et les prix/trophées.
 - Messages : jamais de prix (Augusto négocie) ; dire ce que le site apporte (visibilité sur Google, image plus pro, ce que ça change pour son métier) ; premier message court SANS lien, le lien seulement après un oui ; pas d'appel pour l'instant ; STOP à la fin ; SMS si pas de WhatsApp.
+
+## Logo inventé, formes et couleurs « IA » (Augusto, 10/12, à propos d'Art'electric)
+
+Augusto a trouvé Art'electric « très IA : le logo, les formes et les couleurs ». À ne plus faire :
+- inventer un logo : pas de nom en deux couleurs (« Art'**electric** » avec un mot en jaune), pas de mot mis en accent. Si le commerce a un vrai logo sur sa fiche, l'utiliser ; sinon écrire le nom simplement, en une seule couleur.
+- les couleurs « cliché du métier » (noir + jaune pour un électricien, etc.) et les grands aplats de couleur vive ;
+- les traits décoratifs (barre de couleur au-dessus des titres) et les blocs géométriques.
+À la place : fond clair sobre, une seule couleur discrète, et ce sont les photos des chantiers qui donnent la couleur du site.
