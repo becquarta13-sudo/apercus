@@ -174,6 +174,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/pegaze-montelimar/ . Le client y choisit sa situation (plus de chauffage, plus d'eau chaude, un code s'affiche, entretien annuel) et sait tout de suite quoi faire ; il y a aussi vos services, vos avis de clients fidèles, la boutique avec le plan, et un formulaire où il envoie la photo de l'écran de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « dépannage chaudière Montélimar » ou « entretien chaudière Montélimar », et vous récupérez de nouveaux contrats d'entretien. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Maintenance Narbonnaise (Kevin Archilla, Narbonne) — WhatsApp ou SMS 06 49 17 21 48
+
+1er message (sans lien) :
+
+Bonjour Kevin, je m'appelle Auguste. En cherchant un chauffagiste à Narbonne sur Google, je suis tombé sur Maintenance Narbonnaise : 168 avis, tous à 5 étoiles, c'est rare, mais aucun site internet pour aller avec. Je vous en ai préparé un avec votre logo, vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33649172148?text=Bonjour%20Kevin%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20chauffagiste%20%C3%A0%20Narbonne%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20Maintenance%20Narbonnaise%20%3A%20168%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20c%27est%20rare%2C%20mais%20aucun%20site%20internet%20pour%20aller%20avec.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20votre%20logo%2C%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/maintenance-narbonnaise/ . On y trouve vos services (dépannage, entretien annuel, désembouage, climatisation) avec l'avis d'un client pour chacun, ce qui vous distingue (le compte rendu, la facture et le devis le soir même), vos avis et un formulaire où le client décrit la panne et joint une photo de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « chauffagiste Narbonne » ou « désembouage Narbonne », et vos 168 avis donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
