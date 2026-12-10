@@ -125,3 +125,13 @@ Augusto a trouvé Art'electric « très IA : le logo, les formes et les couleurs
 - les couleurs « cliché du métier » (noir + jaune pour un électricien, etc.) et les grands aplats de couleur vive ;
 - les traits décoratifs (barre de couleur au-dessus des titres) et les blocs géométriques.
 À la place : fond clair sobre, une seule couleur discrète, et ce sont les photos des chantiers qui donnent la couleur du site.
+
+## Étude de marché (10/12) : où viser en priorité
+
+Décision : viser d'abord les **artisans à gros chantiers** (plomberie-chauffage-clim, électricité, salles de bain, menuiserie, paysagiste, peintre) dans les **villes moyennes** (Perpignan, Carcassonne, Albi, Montauban, Brive, Béziers, Narbonne, Arles, Valence, Montélimar, Tarbes, Agen, Rodez, Alès…).
+- Critères : 20 à 150 avis, avis de moins de 3 mois, aucun site (« Ajouter un site Web » sur la fiche), photos de chantiers sur la fiche, numéro 06/07.
+- Pourquoi : un chantier rapporte des milliers d'euros, leurs clients cherchent « plombier + ville » sur Google ; dans les grandes villes presque tous ont déjà un site, dans les villes moyennes encore 20 à 30 % des mieux notés n'en ont pas (constaté le 10/12).
+- En second : services sur rendez-vous (toiletteurs, couturières, tapissiers, instituts).
+- À éviter : restaurants, food trucks, commerces de passage, traiteurs de grandes villes (déjà équipés), fiches dont les avis datent de plus d'un an ou sont arrivés tous en même temps.
+- Rythme : 5 à 10 messages personnalisés par jour au maximum (WhatsApp bloque les comptes qui démarchent en masse) ; toujours la mention STOP (droit d'opposition en B2B).
+- Repère de prix interne (jamais écrit dans les messages) : les freelances facturent un site vitrine 500 à 2 000 € ; on peut viser 300 à 600 € la création + éventuellement un petit forfait mensuel d'hébergement et de mises à jour.
