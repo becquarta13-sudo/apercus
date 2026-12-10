@@ -186,7 +186,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/maintenance-narbonnaise/ . On y trouve vos services (dépannage, entretien annuel, désembouage, climatisation) avec l'avis d'un client pour chacun, ce qui vous distingue (le compte rendu, la facture et le devis le soir même), vos avis et un formulaire où le client décrit la panne et joint une photo de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « chauffagiste Narbonne » ou « désembouage Narbonne », et vos 168 avis donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## ARKAM (clim, salles de bain, Béziers) — WhatsApp ou SMS 07 74 55 08 23
+## ARKAM (clim, salles de bain, Béziers) — PAS DE WHATSAPP : envoyer en SMS classique — 07 74 55 08 23
 
 1er message (sans lien) :
 

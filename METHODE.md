@@ -135,3 +135,7 @@ Décision : viser d'abord les **artisans à gros chantiers** (plomberie-chauffag
 - À éviter : restaurants, food trucks, commerces de passage, traiteurs de grandes villes (déjà équipés), fiches dont les avis datent de plus d'un an ou sont arrivés tous en même temps.
 - Rythme : 5 à 10 messages personnalisés par jour au maximum (WhatsApp bloque les comptes qui démarchent en masse) ; toujours la mention STOP (droit d'opposition en B2B).
 - Repère de prix interne (jamais écrit dans les messages) : les freelances facturent un site vitrine 500 à 2 000 € ; on peut viser 300 à 600 € la création + éventuellement un petit forfait mensuel d'hébergement et de mises à jour.
+
+## Couleurs (Augusto, 10/12) : « trop sobre »
+
+Après le retour « trop IA », les sites blanc + une couleur discrète ont été jugés trop sobres. Le bon milieu : de la vraie couleur, mais tirée du commerce lui-même (logo, façade, camion, murs de ses chantiers), en aplats sur des bandes entières (en-tête, une section sur deux, pied de page), avec une couleur d'accompagnement douce (version claire ou couleur complémentaire présente sur ses photos). Toujours pas de dégradés, de nom bicolore inventé, de couleurs cliché du métier ni de traits décoratifs.
