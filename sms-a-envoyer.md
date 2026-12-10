@@ -150,7 +150,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/patrick-brousse-plombier/ . On y voit tout de suite votre numéro et vos horaires, les dépannages pour lesquels on vous appelle (fuites, cumulus, robinets, arrivée d'eau) avec l'avis d'un client à chaque fois, vos avis, et un formulaire où le client décrit le problème et joint une photo, pour que vous sachiez quelle pièce apporter. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Brive » ou « fuite d'eau Brive », et ceux qui ne vous connaissent pas encore vous font confiance plus vite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## PGD Plomberie (Albi) — WhatsApp ou SMS 06 10 87 95 17
+## PGD Plomberie (Albi) — 1er message ENVOYÉ le 10/12 — 06 10 87 95 17
 
 1er message (sans lien) :
 
