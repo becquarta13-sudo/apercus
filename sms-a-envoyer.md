@@ -138,6 +138,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/acpm-plomberie/ . Le client choisit son besoin (eau chaude, fuite, clim et pompe à chaleur, salle de bain, plancher chauffant) et voit à chaque fois ce que vous faites et l'avis d'un client ; il y a aussi vos avis, vos horaires, le plan et un formulaire où il décrit la panne et joint une photo, pour venir avec le bon matériel. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Carcassonne » ou « climatisation Carcassonne », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Patrick Brousse (dépannage plomberie, Brive) — WhatsApp ou SMS 06 67 29 55 77
+
+1er message (sans lien) :
+
+Bonjour Monsieur Brousse, je m'appelle Auguste. En cherchant un plombier pour un dépannage autour de Brive, je suis tombé sur votre fiche Google : 29 avis, tous à 5 étoiles, mais pas de site internet, alors que les gens avec une fuite cherchent d'abord sur Google et appellent le premier qui inspire confiance. Je vous en ai préparé un avec vos avis et vos photos. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33667295577?text=Bonjour%20Monsieur%20Brousse%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20plombier%20pour%20un%20d%C3%A9pannage%20autour%20de%20Brive%2C%20je%20suis%20tomb%C3%A9%20sur%20votre%20fiche%20Google%20%3A%2029%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20mais%20pas%20de%20site%20internet%2C%20alors%20que%20les%20gens%20avec%20une%20fuite%20cherchent%20d%27abord%20sur%20Google%20et%20appellent%20le%20premier%20qui%20inspire%20confiance.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20avis%20et%20vos%20photos.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/patrick-brousse-plombier/ . On y voit tout de suite votre numéro et vos horaires, les dépannages pour lesquels on vous appelle (fuites, cumulus, robinets, arrivée d'eau) avec l'avis d'un client à chaque fois, vos avis, et un formulaire où le client décrit le problème et joint une photo, pour que vous sachiez quelle pièce apporter. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Brive » ou « fuite d'eau Brive », et ceux qui ne vous connaissent pas encore vous font confiance plus vite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
