@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Gaïa Traiteur Annecy - Brunchs, apéros dînatoires et mariages autour du lac</title>
+<meta name="description" content="Gaïa Traiteur, Annecy : brunchs livrés, apéros dînatoires, buffets de mariage, baptêmes et anniversaires. Cuisine maison du monde, produits frais, locaux et de saison, options végétariennes et végétales. Livraison autour du bassin annécien. 5 sur 5 sur 83 avis Google.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/yeseva-one@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/600.css">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#1d2c33;font:17px/1.7 Outfit,Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+a strong{white-space:nowrap}
+.l{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.12;margin:0;color:#1f4e5f}
+p{margin:0 0 14px}
+
+.haut .l{display:flex;align-items:center;gap:18px;height:80px}
+.haut .nom{font-family:"Yeseva One",serif;font-size:26px;color:#1f4e5f;text-decoration:none}
+.haut .nom span{color:#e8743b}
+.haut nav{margin-left:auto;display:flex;gap:26px;font-size:15.5px;font-weight:600}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{color:#e8743b}
+
+.ouv{position:relative}
+.ouv .diapo{height:600px}
+.ouv .diapo img{width:100%;height:600px;object-fit:cover}
+.ouv .encart{position:absolute;left:0;right:0;bottom:-1px;background:linear-gradient(0deg,rgba(255,255,255,1) 0,rgba(255,255,255,.96) 60%,rgba(255,255,255,0) 100%);padding-top:90px}
+.ouv h1{font-size:54px;max-width:15em;margin-bottom:10px}
+.ouv p{max-width:38em;font-size:18.5px;margin-bottom:28px}
+.ouv .diapo .leg{top:16px;bottom:auto}
+
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:30px;padding-bottom:70px}
+.trois a{display:block;text-decoration:none;position:relative;overflow:hidden}
+.trois img{width:100%;height:300px;object-fit:cover;transition:transform .6s ease}
+.trois a:hover img{transform:scale(1.04)}
+.trois span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(0deg,rgba(20,40,48,.85),rgba(20,40,48,0));color:#fff;font-family:"Yeseva One",serif;font-size:24px}
+
+.offre{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center;padding-top:40px;padding-bottom:60px}
+.offre.inv{grid-template-columns:1.1fr 1fr}
+.offre.inv .ph{order:2}
+.offre .ph{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 240px;gap:10px;overflow:hidden}
+.offre .ph img{width:100%;height:240px;object-fit:cover}
+.offre .ph .grand{grid-row:span 2;height:490px}
+.offre h2{font-size:38px;margin-bottom:16px}
+
+.local{background:#1f4e5f;color:#e3eef1}
+.local .l{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;padding-top:72px;padding-bottom:72px}
+.local h2{color:#fff;font-size:36px;margin-bottom:18px}
+.local ul{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}
+.local li{break-inside:avoid;margin-bottom:12px;padding-left:16px;position:relative}
+.local li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:#e8743b}
+.local li b{color:#fff;font-weight:600}
+.local img{width:100%;height:400px;object-fit:cover}
+
+.carte{padding-top:76px;padding-bottom:70px}
+.carte .tete{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.carte h2{font-size:38px}
+.carte .fl button{font:600 22px Outfit,sans-serif;width:46px;height:46px;border:1.5px solid #1f4e5f;background:#fff;color:#1f4e5f;cursor:pointer}
+.carte .fl button:hover{background:#1f4e5f;color:#fff}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:300px;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.rail figure{margin:0;scroll-snap-align:start}
+.rail img{width:300px;height:360px;object-fit:cover}
+.rail figcaption{font-size:14.5px;color:#4a5a60;margin-top:8px}
+
+.avis{background:#fdf0e7;padding:72px 0}
+.avis h2{font-size:36px;margin-bottom:30px}
+.avis .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.avis blockquote{margin:0 0 10px;font-size:18px;line-height:1.6}
+.avis .qui{font-weight:600;font-size:14.5px;color:#c45a24}
+
+.zone .l{padding-top:20px;padding-bottom:70px}
+.zone p{max-width:46em}
+.zone h2{font-size:30px;margin-bottom:14px}
+
+footer{font-size:13.5px;color:#6b7a80;border-top:1px solid #e3e8ea}
+footer .l{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:22px}
+footer button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
+dialog{max-width:560px;border:0;padding:28px;font-size:15px}
+dialog::backdrop{background:rgba(20,40,48,.55)}
+.mobile{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid #e8743b;outline-offset:2px}
+
+@media (max-width:900px){
+  .haut nav{display:none}
+  .ouv .diapo,.ouv .diapo img{height:520px}
+  .ouv h1{font-size:34px}
+  .trois{grid-template-columns:1fr;gap:10px}
+  .trois img{height:200px}
+  .offre,.offre.inv,.local .l{grid-template-columns:1fr;gap:26px}
+  .offre.inv .ph{order:0}
+  .offre .ph{grid-template-rows:170px 170px}
+  .offre .ph img{height:170px}
+  .offre .ph .grand{height:350px}
+  .local ul{columns:1}
+  .local img{height:260px}
+  .rail{grid-auto-columns:240px}
+  .rail img{width:240px;height:290px}
+  .avis .cols{grid-template-columns:1fr;gap:26px}
+  .offre h2,.local h2,.carte h2,.avis h2{font-size:30px}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#1f4e5f;z-index:5}
+  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-weight:600}
+  .mobile a+a{border-left:1px solid #3d6b7b}
+  footer{padding-bottom:70px}
+}
+
+/* interactif */
+.statut{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa0a6}
+.statut.ouvert::before{background:#2e9d4f;box-shadow:0 0 0 3px rgba(46,157,79,.18)}
+main img.zoom{cursor:zoom-in;transition:transform .5s ease,filter .5s ease}
+main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
+.diapo{position:relative;overflow:hidden}
+.diapo img{transition:opacity 1.2s ease}
+.diapo img+img{position:absolute;inset:0;opacity:0}
+.diapo img.vu{opacity:1}
+.diapo .leg{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);color:#222;font-size:13.5px;padding:4px 10px}
+.lb{position:fixed;inset:0;background:rgba(12,12,14,.92);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:14px 20px}
+.lb .pr{left:8px;top:50%;transform:translateY(-50%)}
+.lb .sv{right:8px;top:50%;transform:translateY(-50%)}
+.lb .fe{right:8px;top:8px;font-size:34px}
+.lb .cpt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
+.phrase{padding-top:72px;padding-bottom:76px}
+.phrase h2{margin-bottom:18px}
+.phrase form{font-size:clamp(21px,2.6vw,30px);line-height:1.9;max-width:30em}
+.phrase select,.phrase input{font:inherit;color:#1f4e5f;background:transparent;border:0;border-bottom:2px dashed #1f4e5f;padding:0 2px;margin:0 2px;max-width:100%}
+.phrase input{width:9.5em}
+.phrase input.long{width:100%;max-width:16em}
+.phrase select:focus,.phrase input:focus{outline:none;border-bottom-style:solid}
+.phrase .envoi{margin-top:26px;font-size:17px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.phrase .envoi button{font:inherit;font-weight:700;background:#1f4e5f;color:#fff;border:0;padding:13px 22px;cursor:pointer}
+.phrase .envoi small{color:#666;font-size:14.5px}
+.apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.apparait.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.apparait{opacity:1;transform:none;transition:none}.diapo img{transition:none}main img.zoom{transition:none}}
+
+.ecrire{padding-top:72px;padding-bottom:76px;display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.ecrire h2{margin-bottom:16px}
+.ecrire .cote img{width:100%;height:300px;object-fit:cover;margin-top:22px}
+.ecrire form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.ecrire label{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:#444}
+.ecrire .plein{grid-column:span 2}
+.ecrire input,.ecrire textarea{width:100%;font:inherit;font-size:16.5px;border:0;border-bottom:1.5px solid #bbb;background:transparent;padding:8px 2px;color:#222;border-radius:0}
+.ecrire textarea{min-height:150px;resize:vertical;border:1.5px solid #ccc;padding:10px}
+.ecrire input:focus,.ecrire textarea:focus{outline:none;border-color:#e8743b}
+.ecrire input[type=file]{border:0;padding:4px 0;font-size:14.5px}
+.ecrire button{justify-self:start;font:inherit;font-weight:700;background:#e8743b;color:#fff;border:0;padding:13px 26px;cursor:pointer}
+.ecrire button[disabled]{opacity:.6;cursor:wait}
+.ecrire .retour{font-size:15.5px;margin:0;align-self:center}
+.ecrire .retour.ok{color:#2e7d46;font-weight:600}
+.ecrire .retour.ko{color:#b3261e}
+.ecrire .note{font-size:13px;color:#777;margin:0}
+@media (max-width:900px){.ecrire{grid-template-columns:1fr;gap:26px}.ecrire form{grid-template-columns:1fr}.ecrire .plein{grid-column:auto}}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="l">
+    <a class="nom" href="#">Gaïa <span>Traiteur</span></a>
+    <nav>
+      <a href="#brunch">Brunch</a>
+      <a href="#apero">Apéro dînatoire</a>
+      <a href="#evenements">Mariages et fêtes</a>
+      <a href="#devis">Devis</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="ouv">
+    <div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsqR6xAE8yGUVi4GZYW_wTBcBAsIxH727Nb5r-Pn4BzMSx3iV9nUOGJICcHSo_g7xDQzPfG0mJvJCjN7OJtO-bXENnB3LcIvrXr6h1TE-1fzy8z9aY0u2-SaHyOqz89fUKHHRH=w1400-h1400-k-no" alt="Buffet dressé face au lac d'Annecy"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_bc6P76Cs5XBsvgSz6E3eiGwLIsDRONsNjjdaPLZeT20Ok0l81HS17sLGv8luD1sG8b7lx93fmNmdueAd5d9ErDZdeAkFFJkbR3T0pbaD9G3n9B9eX-ncwF2XLQDCwsc6M7E1=w1400-h1400-k-no" alt="Buffet en plein air avec vue sur les montagnes"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rl2fB7P8MHmHKPNoDyxiim6Mq-7Ge8vjhJ3o2hW3ReudNEBNk3P6rxZu4B_SgsI3Ih8GuigFWVzzp3LD-llDtDL449J2yCcdIut-SIk-do_iak7Oz88vSyukTfkioC7o5j0LE4_Q=w1400-h1400-k-no" alt="Présentoir de bouchées devant le lac"><span class="leg"></span></div>
+    <div class="encart">
+      <div class="l">
+        <h1>Brunchs, apéros et buffets de fête autour du lac d'Annecy</h1>
+        <p>Une cuisine maison du monde, colorée et généreuse, préparée par Chloé et son équipe avec des produits frais, de saison et de producteurs du coin.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="l trois">
+    <a href="#brunch"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QPDWwRXSZmEwa9Zn_Zo0WVbl0Q70XGZCkrZBnc1xdsQLVZV8lXqMDQDX633RLqIImmXfz3Q63VtfVcKnUzloW5TCoqij3i9gdSjwdHOIKaRZ1LSZPQbs35WoipOHs9L5ExdRO8=w1400-h1400-k-no" alt="Brunch dressé"><span>Le brunch livré</span></a>
+    <a href="#apero"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9St_KgeLy55R1x4fMpVJOIsWEHkB5jZoGXcLooIUan6PGsNOlbUj9E-PBHzwQ4JNJrnZJaijiusBS-KrWRDUtsqDMSQ421xvk1VNbcNhfwkFe1Kf4pg9BBL47RJp58Ytfyy-t7RLrej6l89=w1400-h1400-k-no" alt="Plateaux d'apéro"><span>L'apéro dînatoire</span></a>
+    <a href="#evenements"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sb2_VX595BPSjxs9siUd8oDxkiw3FGbLhLbAOfk3Kck4pcfoPs9uh8Qxyz_xrw7RRVnumjOmDaqsGo8GzZ0VwA3JoKhM5IBUK5dyIuwOTBAHJ0IT2mqn-0lKRXICU3zDA7ck_u=w1400-h1400-k-no" alt="Buffet de mariage en plein air"><span>Mariages et fêtes</span></a>
+  </section>
+
+  <section class="l offre" id="brunch">
+    <div class="ph">
+      <img class="zoom grand" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeKNQ-EzwhQBOXqtzAWv1JsbOER4lPj--51zBwYzl-y30YM6yxksf9nJacWkIaxtZudtRrvc_xedVUD6ayfbB7VHX1vYwoLJInQNxHBPyt1ad55KqUsqLNO4bWa0t1uQ84Hjc=w1400-h1400-k-no" alt="Bol de brunch frais">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rkg2QpGMZh8Mn6-zF93mtmBaF7UH1TXDa1QUBuEjhLP75kT-X2O98V5mOgnRXI_CeeN7QjQW29cHMMgC0qxcWAdshYhlrF3d63ZzJxEuvAY8KUcao5xwywBfDzxgCC5SPAhI9l=w1400-h1400-k-no" alt="Pancakes et chantilly">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKyjJhBM6jqf9_6TDJZF-GhFb9rkdxd55-blIuKFIg-tIFoUq3klh_VJB2X8VYyDqzvOlfkdcvQvWfkAO0YcwlWPcjsXXE5_hVx7pyyKaP8obAy2cONcxRxd78FRT7quexwmuL=w1400-h1400-k-no" alt="Œufs mimosa fleuris">
+    </div>
+    <div>
+      <h2>Le brunch livré chez vous</h2>
+      <p>Un brunch maison, salé et sucré, livré autour du bassin annécien pour un week-end en famille, entre amis, un enterrement de vie de jeune fille ou le lendemain d'un mariage.</p>
+      <p>« Merci pour le brunch. Il était vraiment très bon et copieux pour finir sur une touche très positive ce week-end d'evjf. »</p>
+    </div>
+  </section>
+
+  <section class="l offre inv" id="apero">
+    <div class="ph">
+      <img class="zoom grand" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THkJgIUN1MYubAwbxXBkFRsBtkUl_a707_1NX9N3zjAoLmLhNFnFWdUcgM_xHP0_vcrQJq3uhYwY-OUwQACqvpa1rbwphqdhSYRsCU1Ou5uKEP7yPeoQj8_co62pr88Y7-P3uMBQ=w1400-h1400-k-no" alt="Verrines et bouchées apéritives">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBHvEcirVaWes7pdwBftuBlL0znxTMd7YnjkhFL5l78dlfGOg8mY8BY851brf5WvAHDbtrhNeynxZTL-AWQjEIcQgiMTChgXXn61DyfUD2EO62DpaBAXXD9dhv4OTu7s8xIjtI=w1400-h1400-k-no" alt="Toasts de saumon">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QoCvgG6kpQqrqrOLQdAqH_lrpiIkIy_LReZ9KyGiYG8p7QiXNdEJ_aMqgDpKODtcO4Z5TqwIBabhG9Eug1p3pCBCp8jfbInQcsFHGUt7u4tt2vFgo9sRih5Jh_BUuTmZxQoVqH=w1400-h1400-k-no" alt="Tartines sur planche">
+    </div>
+    <div>
+      <h2>L'apéro dînatoire</h2>
+      <p>Tapas, verrines, bruschettas, poke bowls, mini-burgers : un buffet apéritif qui se suffit à lui-même, joliment présenté, avec « vraiment pour tous les goûts ».</p>
+      <p>Végétarien ou entièrement végétal sur demande : une cliente qui fêtait ses 40 ans aux Saisies a eu un apéritif dînatoire 100 % végétal, et Chloé lui a même prêté des glacières pour le transport.</p>
+    </div>
+  </section>
+
+  <section class="l offre" id="evenements">
+    <div class="ph">
+      <img class="zoom grand" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QEPcng5oPbUs8W3GX7jnlGjik-kaJ1uvWwtz2YXeEpWVwpVH_CyIWH-bNRxv2b_Nv--kNCqmZ3b8bEkEMQ3H6XesEcx1NXzr_qnQ6tsEP73gOwYklavK1B_dm6TxBN5MAbCCG8=w1400-h1400-k-no" alt="Buffet de mariage">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SB0P-kcS3UvUUnL7Ds121w3tVLzXm9JLGwcZtP8hmFz7asnI3Iwbhse_OmBi6IQw-BiI3z244GUrPHI_mQuiwOiH-xbLYWAmersYMy3qNwDw479a8xe068HhHxc9fmACGrErZT=w1400-h1400-k-no" alt="Bocaux et verrines sur buffet">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXXG_Ug78hwwZMF00DCBUA_rsYgKd6fr0gqyq3nLMUKSBRdpftS1mUPV9Z0IT3EjzWwArA8P2xr4VRb6HOHhuTJtnt03J6ylTmKtBl4SQOeB52hRRbh9BZaqzc3EdYtnP2Tvt7=w1400-h1400-k-no" alt="Bouchées colorées">
+    </div>
+    <div>
+      <h2>Mariages, baptêmes et anniversaires</h2>
+      <p>Pour les grandes occasions, l'équipe vient installer et servir le buffet : vin d'honneur, buffet de mariage, baptême, anniversaire. Chaque prestation est faite sur mesure, du menu à la mise en place.</p>
+      <p>« Un buffet végétarien de haute volée qui a émerveillé nos amis et famille (même les viandars invétérés 😅). »</p>
+    </div>
+  </section>
+
+  <section class="apparait local">
+    <div class="l">
+      <div>
+        <h2>Les produits viennent d'ici</h2>
+        <p>Gaïa, c'est le nom de la déesse de la Terre. La cuisine est faite maison avec des produits frais et de saison, achetés autant que possible à des producteurs du coin :</p>
+        <ul>
+          <li><b>Pisciculture de Thorens-Glières</b> pour la truite</li>
+          <li><b>Boulangerie Panatier</b> pour le pain et les viennoiseries</li>
+          <li><b>Coopérative de Thônes</b> pour les fromages</li>
+          <li><b>Boucherie Tranchant</b> pour la viande</li>
+          <li><b>Marché d'Annecy</b> pour les fruits et légumes</li>
+          <li><b>Verger Tissot</b> pour les pommes</li>
+        </ul>
+      </div>
+      <img class="zoom zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rl2fB7P8MHmHKPNoDyxiim6Mq-7Ge8vjhJ3o2hW3ReudNEBNk3P6rxZu4B_SgsI3Ih8GuigFWVzzp3LD-llDtDL449J2yCcdIut-SIk-do_iak7Oz88vSyukTfkioC7o5j0LE4_Q=w1400-h1400-k-no" alt="Bouchées présentées au bord du lac">
+    </div>
+  </section>
+
+  <section class="apparait l carte">
+    <div class="tete">
+      <h2>Quelques créations</h2>
+      <div class="fl"><button type="button" class="pr" aria-label="Précédent">‹</button> <button type="button" class="sv" aria-label="Suivant">›</button></div>
+    </div>
+    <div class="rail">
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3kaCgI17VjgkvcETHd2lcZq1RmMoRjLhg5gEj3ElySlGJ8ib4IYwtRhaiamMXSrcWIcdWtc6nMWJWQLuUslQwcTwXj0FW34ZAHXnXG-peWmlV6hWVvPSXcgFjHOAM3c4XbAE0=w1400-h1400-k-no" alt="Plateau de bouchées et fraises"><figcaption>Plateaux apéro</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHWkgBVkE86UWVlxyvE4b7230Ab7_jjfgECpUa8tIfOLUhg2sjiW3G2UPN8DIeq5RvZV_TO9q8TWvioJyJJuEb2b58fGM5BvpNb-oYFiRl-Jgg6XHsnDWiAKZ1zl7sxYo7QNQ5=w1400-h1400-k-no" alt="Mini-burgers"><figcaption>Mini-burgers maison</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T339ILHYEjpofk3ARtwGvbpyu9Fg6KvwfQZeRokLgvHzkEJTWAgB2DTfFGrasPUk-dvbZibElOXm9GBmOcD9ak20HYd0DqrgXYokqH1mzc7KgGiIl-yk_4VG9bZa1B3Zs-uYRTOQ=w1400-h1400-k-no" alt="Bouchées sucrées"><figcaption>Bouchées sucrées</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TV1hMnpiJDJ8vPIelo-9fFjjwa9sjVby6B95BuSAWXMUnzP-X7mEMzKn9Std1gQtRLdnJdQ_uTp0-j7e7BSKtzMpIbKae6Ay2o3gLTruN7ybDSjEdy4P3Pf2hX7z9qs9hFWIf5=w1400-h1400-k-no" alt="Toasts gourmands"><figcaption>Toasts</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sph9_zOoEa-JYEvIYEhQLsQQh-By1GChO24SXtG-sWFxhM6y3L259LC9-NnyXXQzygLac2eyhvcEE5KJyvL04Fl1XCFLAbZLr31smzFm8SA4wBkPWqylVml90qulG1Ea6ZJvkkUA=w1400-h1400-k-no" alt="Burger"><figcaption>Burger maison</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S3Y2tSkILoLzIHqYmW5AovodHS1wP4zlbgdskILD5pqUmwWrg9BrgFFFscD907OytW-_QUgd5ciWLoGHyQYXI-bj_zQuFk5f6EDM-5AZ7v3NU_JNRun8wzMb7X_bBfoUTquGFo_OiZATK_=w1400-h1400-k-no" alt="Feuilletés"><figcaption>Feuilletés</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9BeKPCUbIxDyEd69u7p-Q8Z7cZh6OE31t6aSSWOpd9_vWhNd1g96pw__MON9EAekRerVzBFmvZ1h_JHsQS8-Q40fl-59hjrBWJYvUOahByB6eTwmWHOYipl-xx8YnxPstbBOt=w1400-h1400-k-no" alt="Planche de viande et salade"><figcaption>Plancha</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRXj8yusCCxF-8bU2M3xT5-sMqRkUQUgNv8A1LRfCsl1XQdSlXUx_VwYVgLH97cqTw2Z2dG21fWdee9N30sJr1T3fCGSNEZ1oVII93xcDfE8Ub5iiYiXvJ8zbiUtKSFUkXoqwP=w1400-h1400-k-no" alt="Plateau de brunch"><figcaption>Plateau brunch</figcaption></figure>
+      <figure><img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrWhOwofUHOqjYeRMTFxgwbxio7xehTeAvmzd1-Phjx_OyBiQHlF0Hol11FdelN_HvBlK8BkKAxC21hulczsVHSZEQpYMVoAsUFUTFKuVWUap3zkFmul1InQSoOem8-EXVErC81J9WJgmT=w1400-h1400-k-no" alt="Cookies et gâteaux"><figcaption>Douceurs</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="apparait avis">
+    <div class="l">
+      <h2>5 sur 5, sur 83 avis Google</h2>
+      <div class="cols">
+        <div>
+          <blockquote>« Un immense merci à Gaïa Traiteur pour le merveilleux brunch organisé à l'occasion de notre mariage ! Tout était absolument délicieux, aussi beau que bon. »</blockquote>
+          <p class="qui">Melissa Vernay-Begtoft</p>
+        </div>
+        <div>
+          <blockquote>« Nous avons fait appel à Chloé pour le Baptême de notre fille ce weekend. Et..WAOUH : la qualité des mets est exceptionnelle, tous les invités étaient unanimes. »</blockquote>
+          <p class="qui">Mathilde Perret</p>
+        </div>
+        <div>
+          <blockquote>« J'avais quelques appréhensions concernant la qualité de la cuisine végétalienne […] mais Chloé a largement dépassé mes attentes. »</blockquote>
+          <p class="qui">Nad P., 40 ans aux Saisies</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="l ecrire apparait" id="devis">
+    <div class="cote">
+      <h2 style="font-size:36px">Demander un devis</h2>
+      <p>Brunch, apéro ou buffet de mariage : la date, le lieu, le nombre de personnes et vos envies (végétarien, végétal, allergies). Chloé vous répond avec une proposition.</p>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9St_KgeLy55R1x4fMpVJOIsWEHkB5jZoGXcLooIUan6PGsNOlbUj9E-PBHzwQ4JNJrnZJaijiusBS-KrWRDUtsqDMSQ421xvk1VNbcNhfwkFe1Kf4pg9BBL47RJp58Ytfyy-t7RLrej6l89=w1400-h1400-k-no" alt="Plateaux d'apéro">
+    </div>
+    <form id="contact" enctype="multipart/form-data">
+      <div><label for="f-nom">Votre prénom et nom</label><input id="f-nom" name="Nom" required autocomplete="name"></div>
+      <div><label for="f-tel">Téléphone ou e-mail</label><input id="f-tel" name="Contact" required autocomplete="tel"></div>
+      <div class="plein"><label for="f-msg">Votre message</label><textarea id="f-msg" name="Message" required placeholder="Ex. : brunch livré pour 20 personnes le dimanche 15 juin à Talloires, dont 4 végétariens…"></textarea></div>
+      <div class="plein"><label for="f-photo">Une photo ou une inspiration (facultatif)</label><input id="f-photo" type="file" name="attachment" accept="image/*"></div>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Envoyer le message</button>
+      <p class="retour" role="status"></p>
+      <p class="note plein">Votre message est envoyé directement par e-mail. Il sert seulement à vous répondre.</p>
+    </form>
+  </section>
+  <section class="zone" id="zone">
+    <div class="l">
+      <h2>Autour du lac</h2>
+      <p>Gaïa Traiteur livre et se déplace autour du bassin annécien. Pour une commande ou un devis : <a href="tel:+33603113073"><strong>06 03 11 30 73</strong></a>, ou sur <a href="https://www.instagram.com/p/CmHOJgONQzo/">Instagram</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="l">
+    <span>Gaïa Traiteur · 99 route des Rutys, 74290 Annecy · 06 03 11 30 73</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal" style="font-size:24px;margin-bottom:12px">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> Gaïa Traiteur, [forme juridique], 99 route des Rutys, 74290 Annecy. SIRET [à compléter]. Téléphone : 06 03 11 30 73.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos :</strong> Gaïa Traiteur (fiche Google).</p>
+  <p><strong>Avis :</strong> extraits d'avis Google et de vos retours clients.</p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Sur cet aperçu, le formulaire n'envoie encore rien : il sera relié à votre adresse e-mail à la mise en ligne.</em></p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="mobile" aria-label="Contact">
+  <a href="tel:+33603113073">Appeler</a>
+  <a href="#devis">Demander un devis</a>
+</nav>
+<script>
+(function(){
+  var r=document.querySelector('.rail');
+  document.querySelector('.carte .pr').onclick=function(){r.scrollBy({left:-314,behavior:'smooth'})};
+  document.querySelector('.carte .sv').onclick=function(){r.scrollBy({left:314,behavior:'smooth'})};
+})();
+</script>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="fe" type="button" aria-label="Fermer">×</button>
+  <button class="pr" type="button" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="sv" type="button" aria-label="Photo suivante">›</button>
+  <div class="cpt"></div>
+</div>
+<script>
+(function(){
+  /* statut ouvert / fermé, heure de Paris */
+  var H=[null, null, null, null, null, null, null], J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function fmt(m){var h=Math.floor(m/60),mn=m%60;return h+' h'+(mn?' '+(mn<10?'0':'')+mn:'')}
+  function statut(){
+    var p=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}));
+    var d=p.getDay(),m=p.getHours()*60+p.getMinutes(),t=H[d];
+    var el=document.querySelectorAll('.statut');
+    var txt,ouv=false;
+    if(t&&m>=t[0]&&m<t[1]){ouv=true;txt='Ouvert · ferme à '+fmt(t[1]);}
+    else{
+      for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(!tt)continue;if(i===0&&m>=tt[0])continue;
+        txt='Fermé · ouvre '+(i===0?"aujourd'hui":i===1?'demain':J[dd])+' à '+fmt(tt[0]);break;}
+    }
+    el.forEach(function(e){e.textContent=txt;e.classList.toggle('ouvert',ouv)});
+  }
+  statut();setInterval(statut,60000);
+
+  /* diaporama d'ouverture */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.diapo').forEach(function(d){
+    var im=d.querySelectorAll('img'),i=0,leg=d.querySelector('.leg');
+    if(im.length<2)return;im[0].classList.add('vu');
+    function aller(n){im[i].classList.remove('vu');i=(n+im.length)%im.length;im[i].classList.add('vu');if(leg)leg.textContent=im[i].alt;}
+    if(leg)leg.textContent=im[0].alt;
+    if(!rm)setInterval(function(){aller(i+1)},4500);
+    d.addEventListener('click',function(){aller(i+1)});d.style.cursor='pointer';
+  });
+
+  /* galerie plein écran */
+  var ims=[].slice.call(document.querySelectorAll('main img.zoom')),lb=document.getElementById('lb'),big=lb.querySelector('img'),cpt=lb.querySelector('.cpt'),k=0;
+  function ouvre(n){k=(n+ims.length)%ims.length;big.src=ims[k].src;big.alt=ims[k].alt;cpt.textContent=ims[k].alt+'  ·  '+(k+1)+' / '+ims.length;lb.classList.add('on');}
+  function ferme(){lb.classList.remove('on')}
+  ims.forEach(function(im,n){im.tabIndex=0;im.addEventListener('click',function(){ouvre(n)});im.addEventListener('keydown',function(e){if(e.key==='Enter')ouvre(n)})});
+  lb.querySelector('.pr').onclick=function(e){e.stopPropagation();ouvre(k-1)};
+  lb.querySelector('.sv').onclick=function(e){e.stopPropagation();ouvre(k+1)};
+  lb.querySelector('.fe').onclick=ferme;
+  lb.addEventListener('click',function(e){if(e.target===lb)ferme()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')ferme();if(e.key==='ArrowLeft')ouvre(k-1);if(e.key==='ArrowRight')ouvre(k+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
+
+
+  /* apparition douce des sections */
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
+    document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
+  }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+})();
+</script>
+
+
+<script>
+(function(){
+  var ENDPOINT='https://formsubmit.co/ajax/FORM_ALIAS';
+  var f=document.getElementById('contact');if(!f)return;
+  var r=f.querySelector('.retour'),b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(ENDPOINT.indexOf('FORM_ALIAS')>-1){r.className='retour';r.textContent="Aperçu : l'envoi sera activé à la mise en ligne du site, avec votre adresse e-mail.";return;}b.disabled=true;r.className='retour';r.textContent='Envoi…';
+    var d=new FormData(f);d.append('_subject','Nouveau message depuis le site Gaïa Traiteur');d.append('_template','table');
+    fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(x){return x.json()})
+      .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti. Chloé vous répond rapidement.';f.reset();}else throw 0;})
+      .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le 06 03 11 30 73.";})
+      .finally(function(){b.disabled=false});
+  });
+})();
+</script>
+
+</body>
+</html>
