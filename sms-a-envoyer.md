@@ -114,7 +114,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/teddy-pinson/ . On y trouve vos quatre métiers (salle de bain, chauffage et eau chaude, climatisation, dépannage) avec à chaque fois l'avis d'un client, votre équipe, vos avis et un formulaire où le client décrit ses travaux et joint une photo, ce qui vous permet de préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Perpignan » ou « climatisation Perpignan », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Art'electric (Humberto De Sousa, Montauban) — WhatsApp ou SMS 06 26 36 72 18
+## Art'electric (Humberto De Sousa, Montauban) — 1er message ENVOYÉ le 10/12 — 06 26 36 72 18
 
 1er message (sans lien) :
 
