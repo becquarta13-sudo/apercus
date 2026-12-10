@@ -66,6 +66,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/saint-raymond-paysagiste/ . On y voit vos réalisations triées (jardins, bois et clôtures, bassins, grimpantes), votre façon de dessiner le projet avant les travaux, vos jardins d'échoppe et vos avis, avec un formulaire où les clients décrivent leur jardin et joignent une photo. Une cliente raconte avoir comparé plusieurs paysagistes à Bordeaux avant de vous choisir : un site vous met en avant à ce moment-là, et vous donne une vitrine pro à envoyer avant un devis. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Gaïa Traiteur (Chloé, Annecy) — WhatsApp ou SMS 06 03 11 30 73
+
+1er message (sans lien) :
+
+Bonjour Chloé, je m'appelle Auguste. J'ai vu que votre site gaiatraiteurannecy.home.blog affiche des publicités WordPress et une grande fenêtre de cookies avant vos photos. Je vous ai préparé un vrai site avec vos buffets face au lac et vos 83 avis, pour les mariés et les familles qui cherchent un traiteur autour d'Annecy. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
+
+https://wa.me/33603113073?text=Bonjour%20Chlo%C3%A9%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20vu%20que%20votre%20site%20gaiatraiteurannecy.home.blog%20affiche%20des%20publicit%C3%A9s%20WordPress%20et%20une%20grande%20fen%C3%AAtre%20de%20cookies%20avant%20vos%20photos.%20Je%20vous%20ai%20pr%C3%A9par%C3%A9%20un%20vrai%20site%20avec%20vos%20buffets%20face%20au%20lac%20et%20vos%2083%20avis%2C%20pour%20les%20mari%C3%A9s%20et%20les%20familles%20qui%20cherchent%20un%20traiteur%20autour%20d%27Annecy.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/gaia-traiteur/ . On y trouve le brunch livré, l'apéro dînatoire, les mariages et fêtes, vos producteurs locaux, vos créations et vos avis, avec un formulaire de devis. Sans publicité ni bandeau WordPress, il donne une image à la hauteur de vos prestations, et les couples qui comparent les traiteurs vous trouvent plus facilement sur Google. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
