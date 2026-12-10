@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Nanoussa Toilettage - salon de toilettage canin à Marseille 12e</title>
+<meta name="description" content="Nanoussa Toilettage, salon de toilettage pour chiens à Marseille 12e (Bois Lemaître, avenue Jean Compadieu). Bain, coupe, démêlage, chiens stressés bienvenus. 4,9 sur 5 sur 90 avis Google.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/young-serif@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/700.css">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f7faf7;color:#1f2b25;font:17px/1.72 Manrope,Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+a strong{white-space:nowrap}
+.l{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0;color:#174a33}
+p{margin:0 0 14px}
+
+.haut{background:#fff;border-bottom:1px solid #e1ece4}
+.haut .l{display:flex;align-items:center;gap:14px;height:76px}
+.haut .logo{width:46px;height:46px;object-fit:cover;object-position:center 40%}
+.haut .nom{font-family:"Young Serif",serif;font-size:22px;color:#174a33;text-decoration:none}
+.haut nav{margin-left:auto;display:flex;gap:24px;font-size:15.5px;font-weight:700;align-items:center}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{color:#2f9e55}
+
+.ouv{background:#fff}
+.ouv .l{display:grid;grid-template-columns:1.15fr .85fr;gap:0;align-items:stretch;padding:0}
+.ouv .texte{padding:70px 56px 70px 24px;display:flex;flex-direction:column;justify-content:center}
+.ouv h1{font-size:56px;margin-bottom:22px}
+.ouv p{font-size:19px;max-width:28em}
+.ouv .note{margin-top:20px;font-size:16px;color:#3d5a4a}
+.ouv .note b{font-family:"Young Serif",serif;font-weight:400;font-size:24px;color:#2f9e55}
+.ouv .diapo,.ouv .diapo img{height:600px}
+.ouv .diapo img{width:100%;object-fit:cover}
+
+.stress .l{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding-top:90px;padding-bottom:90px;align-items:center}
+.stress h2{font-size:40px;margin-bottom:20px}
+.stress .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stress .duo img{width:100%;height:420px;object-fit:cover}
+.stress .duo img:last-child{margin-top:60px;height:360px}
+.stress blockquote{margin:24px 0 0;padding:20px 22px;background:#e3f2e8;font-size:17px}
+.stress blockquote span{display:block;font-size:14.5px;font-weight:700;color:#2f7a4c;margin-top:8px}
+
+.salon{background:#174a33;color:#dcebe1}
+.salon .l{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center;padding-top:76px;padding-bottom:76px}
+.salon h2{color:#fff;font-size:38px;margin-bottom:18px}
+.salon img{width:100%;height:440px;object-fit:cover}
+
+.chiens{padding-top:90px;padding-bottom:80px}
+.chiens .tete{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.chiens h2{font-size:40px}
+.chiens .fl{display:flex;gap:8px}
+.chiens .fl button{width:46px;height:46px;border:1.5px solid #174a33;background:#fff;color:#174a33;font-size:22px;cursor:pointer}
+.chiens .fl button:hover{background:#174a33;color:#fff}
+.rang{display:grid;grid-auto-flow:column;grid-auto-columns:300px;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rang img{width:300px;height:380px;object-fit:cover;scroll-snap-align:start}
+
+.avis{background:#e3f2e8}
+.avis .l{padding-top:80px;padding-bottom:80px}
+.avis h2{font-size:40px;margin-bottom:34px}
+.avis .cols{columns:3;column-gap:40px}
+.avis figure{margin:0 0 30px;break-inside:avoid}
+.avis blockquote{margin:0 0 6px;font-size:17.5px;line-height:1.6}
+.avis figcaption{font-weight:700;font-size:14.5px;color:#2f7a4c}
+
+.venir .l{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;padding-top:70px;padding-bottom:80px;align-items:center}
+.venir h2{font-size:36px;margin-bottom:14px}
+.venir table{border-collapse:collapse;margin-top:10px;font-size:16px}
+.venir td{padding:3px 22px 3px 0}
+.venir iframe{width:100%;height:340px;border:0}
+
+footer{background:#10301f;color:#b9cfc0;font-size:15px}
+footer .l{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+footer button{font:inherit;background:none;border:0;color:#b9cfc0;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:640px;border:0;padding:30px;font-size:15.5px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog form button{font:inherit;background:#174a33;color:#fff;border:0;padding:9px 18px;cursor:pointer}
+.mobile{display:none}
+
+@media (max-width:900px){
+  .haut nav a:not(.tel){display:none}
+  .ouv .l,.stress .l,.salon .l,.venir .l{grid-template-columns:1fr;gap:30px}
+  .ouv .texte{padding:40px 24px}
+  .ouv h1{font-size:40px}
+  .ouv .diapo,.ouv .diapo img{height:400px}
+  .stress .duo img{height:300px}.stress .duo img:last-child{height:260px;margin-top:40px}
+  .salon img{height:300px}
+  .stress h2,.chiens h2,.avis h2{font-size:32px}
+  .avis .cols{columns:1}
+  .rang{grid-auto-columns:240px}.rang img{width:240px;height:310px}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#174a33;z-index:5}
+  .mobile a{flex:1;text-align:center;padding:14px;color:#fff;text-decoration:none;font-weight:700}
+  .mobile a+a{border-left:1px solid #2f6a4c}
+  footer{padding-bottom:60px}
+}
+
+/* interactif */
+.statut{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa0a6}
+.statut.ouvert::before{background:#2e9d4f;box-shadow:0 0 0 3px rgba(46,157,79,.18)}
+main img.zoom{cursor:zoom-in;transition:transform .5s ease,filter .5s ease}
+main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
+.diapo{position:relative;overflow:hidden}
+.diapo img{transition:opacity 1.2s ease}
+.diapo img+img{position:absolute;inset:0;opacity:0}
+.diapo img.vu{opacity:1}
+.diapo .leg{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.92);color:#222;font-size:13.5px;padding:4px 10px}
+.lb{position:fixed;inset:0;background:rgba(12,12,14,.92);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:14px 20px}
+.lb .pr{left:8px;top:50%;transform:translateY(-50%)}
+.lb .sv{right:8px;top:50%;transform:translateY(-50%)}
+.lb .fe{right:8px;top:8px;font-size:34px}
+.lb .cpt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
+.phrase{padding-top:72px;padding-bottom:76px}
+.phrase h2{margin-bottom:18px}
+.phrase form{font-size:clamp(21px,2.6vw,30px);line-height:1.9;max-width:30em}
+.phrase select,.phrase input{font:inherit;color:#2f9e55;background:transparent;border:0;border-bottom:2px dashed #2f9e55;padding:0 2px;margin:0 2px;max-width:100%}
+.phrase input{width:9.5em}
+.phrase input.long{width:100%;max-width:16em}
+.phrase select:focus,.phrase input:focus{outline:none;border-bottom-style:solid}
+.phrase .envoi{margin-top:26px;font-size:17px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.phrase .envoi button{font:inherit;font-weight:700;background:#2f9e55;color:#fff;border:0;padding:13px 22px;cursor:pointer}
+.phrase .envoi small{color:#666;font-size:14.5px}
+.apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.apparait.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.apparait{opacity:1;transform:none;transition:none}.diapo img{transition:none}main img.zoom{transition:none}}
+
+.ecrire{padding-top:72px;padding-bottom:76px;display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.ecrire h2{margin-bottom:16px}
+.ecrire .cote img{width:100%;height:300px;object-fit:cover;margin-top:22px}
+.ecrire form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.ecrire label{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:#444}
+.ecrire .plein{grid-column:span 2}
+.ecrire input,.ecrire textarea{width:100%;font:inherit;font-size:16.5px;border:0;border-bottom:1.5px solid #bbb;background:transparent;padding:8px 2px;color:#222;border-radius:0}
+.ecrire textarea{min-height:150px;resize:vertical;border:1.5px solid #ccc;padding:10px}
+.ecrire input:focus,.ecrire textarea:focus{outline:none;border-color:#174a33}
+.ecrire input[type=file]{border:0;padding:4px 0;font-size:14.5px}
+.ecrire button{justify-self:start;font:inherit;font-weight:700;background:#174a33;color:#fff;border:0;padding:13px 26px;cursor:pointer}
+.ecrire button[disabled]{opacity:.6;cursor:wait}
+.ecrire .retour{font-size:15.5px;margin:0;align-self:center}
+.ecrire .retour.ok{color:#2e7d46;font-weight:600}
+.ecrire .retour.ko{color:#b3261e}
+.ecrire .note{font-size:13px;color:#777;margin:0}
+@media (max-width:900px){.ecrire{grid-template-columns:1fr;gap:26px}.ecrire form{grid-template-columns:1fr}.ecrire .plein{grid-column:auto}}
+.ecrire h2{font-size:40px!important}.ecrire .cote img{height:340px}</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="l">
+    <img class="logo" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4l4ST5bpwndncjDM8Q892aqA9YxAa6Gh8DN8jrFSNwFDrbT1rCq06AM8GWfigz3BWIobHbZjdmDTJ7VySd17GOKfy9Ydn6WotJYx63R2fRR7fK8lu4r50hW5rBj0ddIynf5M=w1400-h1400-k-no" alt="">
+    <a class="nom" href="#">Nanoussa Toilettage</a>
+    <span class="statut" aria-live="polite"></span>
+    <nav>
+      <a href="#salon">Le salon</a>
+      <a href="#chiens">Les chiens</a>
+      <a href="#avis">Avis</a>
+      <a href="#devis">Rendez-vous</a>
+      <a class="tel" href="tel:+33667220227"><strong>06 67 22 02 27</strong></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="ouv">
+    <div class="l">
+      <div class="texte">
+        <h1>Un toilettage soigné, sans brusquer votre chien</h1>
+        <p>Nanoussa Toilettage est un salon de toilettage canin à Marseille 12e, près de Bois Lemaître. Bain, coupe, démêlage et conseils d'entretien, pour les petits chiens comme pour les grands, et avec patience pour ceux qui stressent.</p>
+        <p class="note"><b>4,9</b> sur 5, sur 90 avis Google</p>
+      </div>
+      <div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ty0K7tGo9EIujthy-AFDQwrKrPu7Vrypm1XFYb8rE23SVDEcvRz5VJx8wncNL5G_-zjakUB5HuRfWmBbqouDoPn-7ATd4Y4Pjd8RT9IP6R0vjiYzxGb5Hdwyg9-OhF5tuO4qfw4HCD4fLJ=w1400-h1400-k-no" alt="Golden retriever crème après le bain"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrpqsxKAeouhDead2Qku4temmJ8gjrOoM-CgfjoGcgTRj12MvuWh9iMgfIiuYSilN-4kY1SiKeZS86QJbqCUrYadBMvNDjk0p4bK1WAgMxkfK4Yd1duO5R9WF_rWs1__7WhrM=w1400-h1400-k-no" alt="La vitrine de produits de soin du salon"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qj3MMSn58x-U7bC9gK8TtV8XJagFeSlQwIaBJYvh69gLhYEbGQvTxCDbeWI8-011QBCBsLCGOm6E3C1AiHn_4NlTxGwg7CXXaVuK4dLl6EXHkmQgLyj6uY85KM753rD8txO2JHHVsgWfcB=w1400-h1400-k-no" alt="Petit chien roux au poil gonflé après le séchage"><span class="leg"></span></div>
+    </div>
+  </section>
+
+  <section class="apparait stress">
+    <div class="l">
+      <div>
+        <h2>Même les chiens réputés difficiles</h2>
+        <p>Un doberman qui découvre le toilettage, un beauceron que d'autres salons trouvaient compliqué, un basset : beaucoup d'avis racontent un chien stressé qui a été mis en confiance avant qu'on le touche, puis qui est ressorti détendu.</p>
+        <p>À la fin, vous repartez aussi avec des conseils pour l'entretien du poil et de la peau entre deux rendez-vous.</p>
+        <blockquote>« Un super travail sur mon Beauceron, qui est pourtant réputé ''difficile'' par les précédents toiletteurs. Merci encore, il est tout beau ! 😍 »<span>Robin Soulier</span></blockquote>
+      </div>
+      <div class="duo">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THg_byWJHl4dgCrent8tQ7bH2bZfaguBZRt8urasVN8iWfgapA03DdmFFwYx7v36Ndss-Zc-S7OiedtCvBAIQSeRlfkGPuvMjGHYVYKWYQqocD_3IxGCQFOYExDR4oW0b3Km8tYL0PxTw=w1400-h1400-k-no" alt="Golden retriever assis sur la table de toilettage">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjtRMkyOF-BkQTuHtxw679pPXwLbPA08Awxtof2cZYjQZlPZuO93kOBMCgITsqwLmuyVVxTGTJDbPNGXfK3gju4ONi-oQS5FWJakOmqjTykgKAm8RIk51_oPKy1eDbLNApsmDX_pJhbHhv=w1400-h1400-k-no" alt="Berger australien après son toilettage">
+      </div>
+    </div>
+  </section>
+
+  <section class="apparait salon" id="salon">
+    <div class="l">
+      <div>
+        <h2>Le salon</h2>
+        <p>Un salon clair aux murs vert d'eau, avec ses tables de toilettage, son espace de bain et ses produits de soin en vitrine. Il se trouve dans le centre commercial de l'avenue Jean Compadieu, impasse Bois Lemaître.</p>
+        <p>Ouvert du mardi au samedi, de 9 h à 18 h.</p>
+      </div>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVwDj7GtLiBdiI6xxO3ezBuWMCEYI5fD-WOpZ47Xq_wu_0NVyqJdKYispkxVOHvXRd71KXc38lcMMtNByNauzAvj4uGdZ5RpABPHyGnduxmJ4r8ZvydfO3_g_uZ6zLbdOoFuo99-ohgWE=w1400-h1400-k-no" alt="Le salon Nanoussa Toilettage avec un chien sur la table">
+    </div>
+  </section>
+
+  <section class="apparait l chiens" id="chiens">
+    <div class="tete">
+      <h2>Ils sont passés au salon</h2>
+      <div class="fl"><button type="button" data-d="-1" aria-label="Photos précédentes">‹</button><button type="button" data-d="1" aria-label="Photos suivantes">›</button></div>
+    </div>
+    <div class="rang">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RE4nKNsYBqsEV3PGKyGnekU34-yQUXibAs2UVZhQdGB4JqiPyWjn14hSV5K6CCXmQ9a_P0i9tTe7wzci7zXPLQb4-k6MniAuw0cI43Mb_YdPos_h1kUoK-VgcJrrQx5eevqsV7Qe67FTAz=w1400-h1400-k-no" alt="Bouledogue français sur la table">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDHVIR4QHmG3uUaTPN9RBNT-Tb5HvUqiMM8rsYfvuZ807tJgDDxYEPE_wXMsc78e9F6rLRQBlNHESUmunKiqxrFLTlZEGnjUjlqXpfACAaiDyMrmpysTEucm0ohWleG1SR40cVZasDGXKW=w1400-h1400-k-no" alt="Berger australien bleu merle et feu">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qfc_kKt0K-9K5D5DUiZAX0q3j1edmQlHaKDFhjawbvk798NiwkI8uwngNNIjJb7R6WzapOsGKkpDtTcJQzJEqQZ_2hl5C3NhX2DRQxXfM7Rz297mIUXdZJhYY0oY1WCqM3NSguA076zJ0=w1400-h1400-k-no" alt="Chien blanc assis sur la table de toilettage">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKsflVPM-sQpOErjUIkpr0sE4ypUz5tthCl7daTf7RdiTuBZPj9xv120JWKUQQV4lcLPFoKSsTVayc3l4IyKK6OyfB3pT0NzAxGG3SF3qOkQ1lk8Zz0mBqEzpcgVpadmZRKtSbko4tVcI=w1400-h1400-k-no" alt="Petit chien noir et blanc brossé">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiQq-uA093vANVrCEjsZG2gzqHp4UXrSIlyMwdImGlbUhfOk1hYAJJQhmPGSy-eIdFDpVUEuSwrTBbkU2PPXUZDAd_SU1tV7rt_tgdpYkdI-FOVNNlZfNWLN2GN_iGHrGXwcx1eKq1KiqE=w1400-h1400-k-no" alt="Petit chien tricolore au poil long">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAt5lYYxGwyZ6xFNqR9XlOGEJatJWqM5ax3AsOCvM5tT_NBcxcxp2uE1otLJRY-5WdAcWsKDVpuSE_2IAx7o-FPQKOYdaZZY4QwanxrVhPVn4TMHPP4_p4hh-g17jGv1xDnL-P8SKsnEg9=w1400-h1400-k-no" alt="Berger australien bleu merle">
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9cSWg2tlofLVotdvOLhac5CvPWqJLiyELOwQ6KEAOi9LvCpoMN4PdEEQIEjzVNvk1tVdy2q5lkisIxC7No_6QBu4GoyPh3FiC9n-DCXXwujXah_rX6anXddy4gEm3KU2J4Qj7ri6aAQoH=w1400-h1400-k-no" alt="Petit chien noir sur la table">
+    </div>
+  </section>
+
+  <section class="apparait avis" id="avis">
+    <div class="l">
+      <h2>4,9 sur 5, sur 90 avis Google</h2>
+      <div class="cols">
+        <figure><blockquote>« Mes deux petits spitz sont magnifiques, doux et heureux ! Merci encore, je n’avais jamais rencontré une toiletteuse aussi douce et gentille 🤍🐕🐾 »</blockquote><figcaption>Wendy</figcaption></figure>
+        <figure><blockquote>« J’ai emmené mon doberman pour la toute première fois chez Nanoussa Toilettage, et je suis absolument ravi de l’expérience (…) Mon doberman, qui peut parfois être un peu stressé dans des environnements nouveaux, a été mis en confiance très rapidement, ce qui est très appréciable »</blockquote><figcaption>Maxime Morello</figcaption></figure>
+        <figure><blockquote>« Inès est très accueillante et passionnée ça fait plaisir d’échanger avec elle. Un travail au top je recommande ! »</blockquote><figcaption>Camille RONCONI</figcaption></figure>
+        <figure><blockquote>« Très bonne expérience, la toiletteuse est très sympathique et inspire confiance par sa douceur. On y retournera sans hésiter ! »</blockquote><figcaption>Lisa B.</figcaption></figure>
+        <figure><blockquote>« Un super accueil ! Personne sérieuse , attentionnée et à l’écoute . Toilettage parfait ! Je recommande vivement ! »</blockquote><figcaption>esposito celine</figcaption></figure>
+        <figure><blockquote>« Un accueil très chaleureux, avec un résultat très soigné pour ma petite boulette☺️ Je reviendrai pour un entretien régulier »</blockquote><figcaption>Cammy Bareau (Lu)</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="l ecrire apparait" id="devis">
+    <div class="cote">
+      <h2 style="font-size:36px">Prendre rendez-vous</h2>
+      <p>Indiquez la race et l'âge de votre chien, s'il est stressé, et ce que vous souhaitez (bain, coupe, démêlage). Le salon vous rappelle pour fixer l'heure.</p>
+      <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiQq-uA093vANVrCEjsZG2gzqHp4UXrSIlyMwdImGlbUhfOk1hYAJJQhmPGSy-eIdFDpVUEuSwrTBbkU2PPXUZDAd_SU1tV7rt_tgdpYkdI-FOVNNlZfNWLN2GN_iGHrGXwcx1eKq1KiqE=w1400-h1400-k-no" alt="Petit chien tricolore au poil long sur la table">
+    </div>
+    <form id="contact" enctype="multipart/form-data">
+      <div><label for="f-nom">Votre prénom et nom</label><input id="f-nom" name="Nom" required autocomplete="name"></div>
+      <div><label for="f-tel">Téléphone ou e-mail</label><input id="f-tel" name="Contact" required autocomplete="tel"></div>
+      <div class="plein"><label for="f-msg">Votre message</label><textarea id="f-msg" name="Message" required placeholder="Ex. : Rocky, berger australien de 3 ans, un peu stressé. Bain et démêlage, plutôt un samedi matin."></textarea></div>
+      <div class="plein"><label for="f-photo">Une photo de votre chien (facultatif)</label><input id="f-photo" type="file" name="attachment" accept="image/*"></div>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Envoyer le message</button>
+      <p class="retour" role="status"></p>
+      <p class="note plein">Votre message est envoyé directement par e-mail. Il sert seulement à vous répondre.</p>
+    </form>
+  </section>
+
+  
+<section class="apparait venir" id="venir">
+    <div class="l">
+      <div>
+        <h2>Venir au salon</h2>
+        <p>Centre commercial, avenue Jean Compadieu, impasse Bois Lemaître, 13012 Marseille. Pour un rendez-vous : <a href="tel:+33667220227"><strong>06 67 22 02 27</strong></a>, ou le formulaire ci-dessus.</p>
+        <table>
+          <tr><td>Mardi au samedi</td><td>9 h – 18 h</td></tr>
+          <tr><td>Dimanche et lundi</td><td>fermé</td></tr>
+        </table>
+      </div>
+      <iframe loading="lazy" title="Nanoussa Toilettage sur la carte" src="https://www.google.com/maps?q=Nanoussa+Toilettage,+Av.+Jean+Compadieu,+13012+Marseille&amp;z=15&amp;output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="l">
+    <span>Nanoussa Toilettage · Av. Jean Compadieu, Imp. Bois Lemaître, 13012 Marseille · 06 67 22 02 27</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal" style="font-size:24px;margin-bottom:12px">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> Nanoussa Toilettage, [forme juridique], centre commercial, avenue Jean Compadieu, impasse Bois Lemaître, 13012 Marseille. SIRET [à compléter]. Téléphone : 06 67 22 02 27.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos et logo :</strong> Nanoussa Toilettage (fiche Google).</p>
+  <p><strong>Avis :</strong> extraits d'avis Google.</p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire de contact (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Sur cet aperçu, le formulaire n'envoie encore rien : il sera relié à votre adresse e-mail à la mise en ligne.</em></p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="mobile" aria-label="Contact">
+  <a href="tel:+33667220227">Appeler</a>
+  <a href="#devis">Prendre rendez-vous</a>
+</nav>
+<script>
+(function(){
+  var r=document.querySelector('.rang');
+  document.querySelectorAll('.fl button').forEach(function(b){b.addEventListener('click',function(){r.scrollBy({left:(+b.dataset.d)*r.clientWidth*.8,behavior:'smooth'})})});
+})();
+</script>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="fe" type="button" aria-label="Fermer">×</button>
+  <button class="pr" type="button" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="sv" type="button" aria-label="Photo suivante">›</button>
+  <div class="cpt"></div>
+</div>
+<script>
+(function(){
+  /* statut ouvert / fermé, heure de Paris */
+  var H=[null, null, [540, 1080], [540, 1080], [540, 1080], [540, 1080], [540, 1080]], J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function fmt(m){var h=Math.floor(m/60),mn=m%60;return h+' h'+(mn?' '+(mn<10?'0':'')+mn:'')}
+  function statut(){
+    var p=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}));
+    var d=p.getDay(),m=p.getHours()*60+p.getMinutes(),t=H[d];
+    var el=document.querySelectorAll('.statut');
+    var txt,ouv=false;
+    if(t&&m>=t[0]&&m<t[1]){ouv=true;txt='Ouvert · ferme à '+fmt(t[1]);}
+    else{
+      for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(!tt)continue;if(i===0&&m>=tt[0])continue;
+        txt='Fermé · ouvre '+(i===0?"aujourd'hui":i===1?'demain':J[dd])+' à '+fmt(tt[0]);break;}
+    }
+    el.forEach(function(e){e.textContent=txt;e.classList.toggle('ouvert',ouv)});
+  }
+  statut();setInterval(statut,60000);
+
+  /* diaporama d'ouverture */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.diapo').forEach(function(d){
+    var im=d.querySelectorAll('img'),i=0,leg=d.querySelector('.leg');
+    if(im.length<2)return;im[0].classList.add('vu');
+    function aller(n){im[i].classList.remove('vu');i=(n+im.length)%im.length;im[i].classList.add('vu');if(leg)leg.textContent=im[i].alt;}
+    if(leg)leg.textContent=im[0].alt;
+    if(!rm)setInterval(function(){aller(i+1)},4500);
+    d.addEventListener('click',function(){aller(i+1)});d.style.cursor='pointer';
+  });
+
+  /* galerie plein écran */
+  var ims=[].slice.call(document.querySelectorAll('main img.zoom')),lb=document.getElementById('lb'),big=lb.querySelector('img'),cpt=lb.querySelector('.cpt'),k=0;
+  function ouvre(n){k=(n+ims.length)%ims.length;big.src=ims[k].src;big.alt=ims[k].alt;cpt.textContent=ims[k].alt+'  ·  '+(k+1)+' / '+ims.length;lb.classList.add('on');}
+  function ferme(){lb.classList.remove('on')}
+  ims.forEach(function(im,n){im.tabIndex=0;im.addEventListener('click',function(){ouvre(n)});im.addEventListener('keydown',function(e){if(e.key==='Enter')ouvre(n)})});
+  lb.querySelector('.pr').onclick=function(e){e.stopPropagation();ouvre(k-1)};
+  lb.querySelector('.sv').onclick=function(e){e.stopPropagation();ouvre(k+1)};
+  lb.querySelector('.fe').onclick=ferme;
+  lb.addEventListener('click',function(e){if(e.target===lb)ferme()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')ferme();if(e.key==='ArrowLeft')ouvre(k-1);if(e.key==='ArrowRight')ouvre(k+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
+
+
+  /* apparition douce des sections */
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
+    document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
+  }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+})();
+</script>
+
+
+<script>
+(function(){
+  var ENDPOINT='https://formsubmit.co/ajax/FORM_ALIAS';
+  var f=document.getElementById('contact');if(!f)return;
+  var r=f.querySelector('.retour'),b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(ENDPOINT.indexOf('FORM_ALIAS')>-1){r.className='retour';r.textContent="Aperçu : l'envoi sera activé à la mise en ligne du site, avec votre adresse e-mail.";return;}b.disabled=true;r.className='retour';r.textContent='Envoi…';
+    var d=new FormData(f);d.append('_subject','Demande de rendez-vous depuis le site');d.append('_template','table');
+    fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(x){return x.json()})
+      .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti : le salon vous recontacte pour fixer le rendez-vous.';f.reset();}else throw 0;})
+      .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le 06 67 22 02 27.";})
+      .finally(function(){b.disabled=false});
+  });
+})();
+</script>
+
+</body>
+</html>
