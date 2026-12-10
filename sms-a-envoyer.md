@@ -78,7 +78,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/gaia-traiteur/ . On y trouve le brunch livré, l'apéro dînatoire, les mariages et fêtes, vos producteurs locaux, vos créations et vos avis, avec un formulaire de devis. Sans publicité ni bandeau WordPress, il donne une image à la hauteur de vos prestations, et les couples qui comparent les traiteurs vous trouvent plus facilement sur Google. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## La roulotte à toutou (toiletteuse à domicile, Beaulieu-sur-Layon / Angers) — WhatsApp ou SMS 06 72 98 99 80
+## La roulotte à toutou (toiletteuse à domicile, Beaulieu-sur-Layon / Angers) — WhatsApp ou SMS 06 72 98 99 80 — 1er message ENVOYÉ le 10/12
 
 1er message (sans lien) :
 
