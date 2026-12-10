@@ -126,6 +126,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/art-electric/ . On y trouve vos quatre métiers (électricité, chauffage et eau chaude, clim et pompe à chaleur, salles de bain), une galerie de vos chantiers triable par métier, vos avis et un formulaire où le client décrit ses travaux et joint une photo, pour préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « électricien Montauban » ou « salle de bain Montauban », et vos chantiers sont mis en valeur comme ceux des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## ACPM Plomberie (Carcassonne) — WhatsApp ou SMS 07 49 19 23 71
+
+1er message (sans lien) :
+
+Bonjour, je m'appelle Auguste. En cherchant un plombier à Carcassonne sur Google, je suis tombé sur ACPM Plomberie : 87 avis à 4,9, mais aucun site internet, alors que les gens en panne d'eau chaude ou avec une fuite cherchent d'abord sur Google. Je vous en ai préparé un avec votre logo, vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33749192371?text=Bonjour%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20plombier%20%C3%A0%20Carcassonne%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20ACPM%20Plomberie%20%3A%2087%20avis%20%C3%A0%204%2C9%2C%20mais%20aucun%20site%20internet%2C%20alors%20que%20les%20gens%20en%20panne%20d%27eau%20chaude%20ou%20avec%20une%20fuite%20cherchent%20d%27abord%20sur%20Google.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20votre%20logo%2C%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/acpm-plomberie/ . Le client choisit son besoin (eau chaude, fuite, clim et pompe à chaleur, salle de bain, plancher chauffant) et voit à chaque fois ce que vous faites et l'avis d'un client ; il y a aussi vos avis, vos horaires, le plan et un formulaire où il décrit la panne et joint une photo, pour venir avec le bon matériel. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Carcassonne » ou « climatisation Carcassonne », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
