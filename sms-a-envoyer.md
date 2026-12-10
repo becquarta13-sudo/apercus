@@ -150,6 +150,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/patrick-brousse-plombier/ . On y voit tout de suite votre numéro et vos horaires, les dépannages pour lesquels on vous appelle (fuites, cumulus, robinets, arrivée d'eau) avec l'avis d'un client à chaque fois, vos avis, et un formulaire où le client décrit le problème et joint une photo, pour que vous sachiez quelle pièce apporter. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Brive » ou « fuite d'eau Brive », et ceux qui ne vous connaissent pas encore vous font confiance plus vite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## PGD Plomberie (Albi) — WhatsApp ou SMS 06 10 87 95 17
+
+1er message (sans lien) :
+
+Bonjour, je m'appelle Auguste. En cherchant un plombier à Albi sur Google, je suis tombé sur PGD Plomberie : 35 avis, tous à 5 étoiles, et de belles photos de salles de bain et de clims, mais aucun site internet pour les montrer. Je vous en ai préparé un avec votre logo, vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33610879517?text=Bonjour%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20plombier%20%C3%A0%20Albi%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20PGD%20Plomberie%20%3A%2035%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20et%20de%20belles%20photos%20de%20salles%20de%20bain%20et%20de%20clims%2C%20mais%20aucun%20site%20internet%20pour%20les%20montrer.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20votre%20logo%2C%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/pgd-plomberie-albi/ . On y trouve vos chantiers triables (salles de bain, eau chaude et chauffage, climatisation), vos dépannages et rénovations, vos avis, vos horaires et un formulaire où le client décrit la panne et joint une photo, pour préparer l'intervention. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Albi » ou « climatisation Albi », et vos réalisations sont mises en valeur comme celles des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
