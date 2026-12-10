@@ -186,6 +186,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/maintenance-narbonnaise/ . On y trouve vos services (dépannage, entretien annuel, désembouage, climatisation) avec l'avis d'un client pour chacun, ce qui vous distingue (le compte rendu, la facture et le devis le soir même), vos avis et un formulaire où le client décrit la panne et joint une photo de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « chauffagiste Narbonne » ou « désembouage Narbonne », et vos 168 avis donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## ARKAM (clim, salles de bain, Béziers) — WhatsApp ou SMS 07 74 55 08 23
+
+1er message (sans lien) :
+
+Bonjour Monsieur Arkam, je m'appelle Auguste. En cherchant un climaticien à Béziers sur Google, je suis tombé sur votre fiche : 26 avis à 4,8 et plus de 30 photos de salles de bain et de clims, mais aucun site internet pour les montrer. Je vous en ai préparé un avec vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33774550823?text=Bonjour%20Monsieur%20Arkam%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20climaticien%20%C3%A0%20B%C3%A9ziers%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20votre%20fiche%20%3A%2026%20avis%20%C3%A0%204%2C8%20et%20plus%20de%2030%20photos%20de%20salles%20de%20bain%20et%20de%20clims%2C%20mais%20aucun%20site%20internet%20pour%20les%20montrer.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/arkam-beziers/ . On y voit vos réalisations triables (salles de bain, climatisation, plomberie), l'histoire du client dont vous avez rattrapé la clim mal posée par un autre installateur, vos avis et un formulaire où le client décrit son projet et joint une photo. Avec un vrai site, vous apparaissez quand quelqu'un cherche « climatisation Béziers » ou « salle de bain Béziers », et vos chantiers donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
