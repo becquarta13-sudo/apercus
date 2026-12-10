@@ -90,7 +90,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/la-roulotte-a-toutou/ . On y voit le camion, la façon dont vous mettez les animaux peureux en confiance, vos toilettages (petits chiens, grands chiens, Noël), les chats et vos avis, avec un formulaire où le client décrit son animal, sa commune et peut joindre une photo. Les gens qui cherchent « toiletteur à domicile Angers » sur Google tombent alors sur un vrai site, ce qui donne une image plus professionnelle et vous amène de nouveaux clients sans passer par le bouche-à-oreille. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Nanoussa Toilettage (Marseille 12e) — WhatsApp ou SMS 06 67 22 02 27
+## Nanoussa Toilettage (Marseille 12e) — 1er message ENVOYÉ le 10/12 — 06 67 22 02 27
 
 1er message (sans lien) :
 
