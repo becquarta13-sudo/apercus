@@ -102,6 +102,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/nanoussa-toilettage/ . On y voit le salon, vos toilettages, ce que vos clients disent de votre patience avec les chiens stressés, vos horaires et un formulaire où le client décrit son chien et peut joindre une photo. Quand quelqu'un cherche « toiletteur Marseille 12e » sur Google, il tombe sur un vrai site, ce qui donne une image plus professionnelle et vous amène de nouveaux clients. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Teddy Pinson (plomberie, chauffage, clim, Perpignan) — WhatsApp ou SMS 06 51 66 70 64
+
+1er message (sans lien) :
+
+Bonjour Monsieur Pinson, je m'appelle Auguste. En cherchant un plombier chauffagiste à Perpignan sur Google, je suis tombé sur votre fiche : 21 avis, tous à 5 étoiles, mais aucun site internet, alors que les gens qui ont une fuite ou une salle de bain à refaire comparent d'abord sur Google. Je vous en ai préparé un avec vos photos, votre logo et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33651667064?text=Bonjour%20Monsieur%20Pinson%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20plombier%20chauffagiste%20%C3%A0%20Perpignan%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20votre%20fiche%20%3A%2021%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20mais%20aucun%20site%20internet%2C%20alors%20que%20les%20gens%20qui%20ont%20une%20fuite%20ou%20une%20salle%20de%20bain%20%C3%A0%20refaire%20comparent%20d%27abord%20sur%20Google.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%2C%20votre%20logo%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/teddy-pinson/ . On y trouve vos quatre métiers (salle de bain, chauffage et eau chaude, climatisation, dépannage) avec à chaque fois l'avis d'un client, votre équipe, vos avis et un formulaire où le client décrit ses travaux et joint une photo, ce qui vous permet de préparer le devis avant de vous déplacer. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Perpignan » ou « climatisation Perpignan », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
