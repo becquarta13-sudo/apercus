@@ -13,70 +13,68 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:#232323;font:18px/1.65 Urbanist,Arial,sans-serif}
+body{margin:0;background:#fff;color:#262626;font:18px/1.7 Urbanist,Arial,sans-serif}
 img{display:block;max-width:100%}
 a{color:inherit}
 a strong{white-space:nowrap}
-.l{max-width:1100px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0;color:#1a1a1a;letter-spacing:-.01em}
+.l{max-width:1060px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;line-height:1.15;margin:0;color:#1a1a1a}
 p{margin:0 0 14px}
 
 .haut{background:#1a1a1a;color:#fff}
-.haut .l{display:flex;align-items:center;gap:16px;height:78px}
-.haut .nom{font-weight:800;font-size:26px;color:#d6b25e;text-decoration:none}
+.haut .l{display:flex;align-items:center;gap:16px;height:72px}
+.haut .nom{font-weight:800;font-size:24px;color:#d6b25e;text-decoration:none}
 .haut .nom small{font-weight:600;font-size:14px;color:#cfcfcf;margin-left:10px}
-.haut nav{margin-left:auto;display:flex;gap:24px;font-size:16px;align-items:center}
+.haut nav{margin-left:auto;display:flex;gap:22px;font-size:16px;align-items:center}
 .haut nav a{text-decoration:none;color:#fff}
 .haut nav a:hover{color:#d6b25e}
 .haut .statut{color:#fff}
 
 .ouv{background:#1a1a1a;color:#e9e9e9}
-.ouv .l{display:grid;grid-template-columns:1.05fr .95fr;gap:0;padding:0;max-width:none}
-.ouv .texte{padding:60px 56px 70px max(24px,calc((100vw - 1100px)/2 + 24px));display:flex;flex-direction:column;justify-content:center}
-.ouv h1{color:#fff;font-size:56px;margin-bottom:12px}
-.ouv .sous{color:#d6b25e;font-weight:600;font-size:20px;margin-bottom:22px}
-.ouv p{font-size:19px;max-width:28em}
+.ouv .l{display:flex;gap:50px;align-items:center;padding-top:40px;padding-bottom:56px}
+.ouv .texte{flex:1}
+.ouv h1{color:#fff;font-size:44px;margin-bottom:8px}
+.ouv .sous{color:#d6b25e;font-weight:600;font-size:19px;margin-bottom:20px}
+.ouv p{font-size:18.5px;max-width:30em}
 .ouv .ligne a{color:#fff}
-.ouv .diapo,.ouv .diapo img{height:600px}
-.ouv .diapo img{width:100%;object-fit:cover}
+.ouv .photo{flex:0 0 340px}
+.ouv .diapo{border:6px solid #d6b25e}
+.ouv .diapo img{width:100%;height:auto}
 .diapo .leg:empty{display:none}
 
-.services{background:#d6b25e;color:#1a1a1a}
-.services .l{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;padding-top:70px;padding-bottom:70px;align-items:start}
-.services h2{font-size:40px}
-.services ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px;font-size:19px;font-weight:600}
-.services li{break-inside:avoid;padding:10px 0;border-bottom:1px solid rgba(26,26,26,.25)}
+.metier .l{padding-top:70px;padding-bottom:30px}
+.metier .bloc{display:flex;gap:44px;align-items:center;margin-bottom:60px}
+.metier .bloc.inv{flex-direction:row-reverse}
+.metier .bloc img{flex:0 0 300px;width:300px;height:auto}
+.metier h2{font-size:30px;margin-bottom:10px}
+.metier .bloc p{max-width:34em}
 
-.real .l{padding-top:80px;padding-bottom:76px}
+.bande{background:#d6b25e;color:#1a1a1a}
+.bande .l{padding-top:44px;padding-bottom:44px;font-size:24px;line-height:1.5;font-weight:600;max-width:900px}
+.bande span{display:block;font-size:16px;font-weight:600;margin-top:10px;opacity:.8}
+
+.real .l{padding-top:70px;padding-bottom:70px}
 .real .tete{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
-.real h2{font-size:40px}
-.filtres{display:flex;gap:8px;flex-wrap:wrap}
-.filtres button{font:inherit;font-size:16px;font-weight:600;background:#fff;color:#1a1a1a;border:1.5px solid #1a1a1a;padding:7px 15px;cursor:pointer}
-.filtres button[aria-pressed=true]{background:#1a1a1a;color:#d6b25e}
-.grille{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.grille img{width:100%;height:280px;object-fit:cover}
-.grille img.cache{display:none}
+.real h2{font-size:30px}
+.filtres{display:flex;gap:18px;flex-wrap:wrap}
+.filtres button{font:inherit;font-size:16px;font-weight:600;background:none;color:#555;border:0;border-bottom:2px solid transparent;padding:4px 0;cursor:pointer}
+.filtres button[aria-pressed=true]{color:#1a1a1a;border-bottom-color:#d6b25e}
+.mur{columns:4;column-gap:10px}
+.mur img{width:100%;height:auto;margin-bottom:10px;break-inside:avoid}
+.mur img.cache{display:none}
 
-.regles{background:#1a1a1a;color:#e9e9e9}
-.regles .l{padding-top:76px;padding-bottom:76px}
-.regles h2{color:#fff;font-size:40px;margin-bottom:30px}
-.regles .trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.regles h3{color:#d6b25e;font-size:24px;margin-bottom:10px}
-.regles blockquote{margin:0;font-size:17px;line-height:1.6}
-.regles blockquote span{display:block;font-size:15px;font-weight:600;color:#bdbdbd;margin-top:8px}
-
-.avis{background:#f7efdc}
-.avis .l{padding-top:76px;padding-bottom:70px}
-.avis h2{font-size:40px;margin-bottom:30px}
-.avis .cols{columns:3;column-gap:44px}
-.avis figure{margin:0 0 28px;break-inside:avoid}
+.avis{background:#f6f0e2}
+.avis .l{padding-top:66px;padding-bottom:60px;max-width:820px}
+.avis h2{font-size:30px;margin-bottom:24px}
+.avis figure{margin:0;padding:18px 0;border-top:1px solid #e3d6b6}
 .avis blockquote{margin:0 0 6px;font-size:17px;line-height:1.62}
-.avis figcaption{font-weight:600;font-size:15px;color:#8a6a1f}
+.avis figcaption{font-weight:600;font-size:15px;color:#7a5c16}
+.avis figcaption::before{content:"★★★★★ ";color:#d6a21e;letter-spacing:1px}
 
-.zone{background:#d6b25e}
-.zone .l{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;padding-top:60px;padding-bottom:66px;align-items:center}
-.zone h2{font-size:34px;margin-bottom:12px}
-.zone iframe{width:100%;height:320px;border:0}
+.zone .l{display:flex;gap:50px;padding-top:56px;padding-bottom:60px;align-items:center}
+.zone .l>div{flex:1}
+.zone h2{font-size:28px;margin-bottom:12px}
+.zone iframe{flex:1.1;width:100%;height:300px;border:0}
 
 footer{background:#1a1a1a;color:#bdbdbd;font-size:15px}
 footer .l{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
@@ -89,15 +87,12 @@ dialog form button{font:inherit;background:#1a1a1a;color:#fff;border:0;padding:9
 @media (max-width:900px){
   .haut nav a:not(.tel){display:none}
   .haut .statut,.haut .nom small{display:none}
-  .ouv .l,.services .l,.zone .l{grid-template-columns:1fr;gap:26px}
-  .ouv .texte{padding:40px 24px}
-  .ouv h1{font-size:40px}
-  .ouv .diapo,.ouv .diapo img{height:360px}
-  .services ul{columns:1}
-  .grille{grid-template-columns:1fr 1fr}.grille img{height:180px}
-  .regles .trois{grid-template-columns:1fr;gap:26px}
-  .avis .cols{columns:1}
-  .real h2,.services h2,.regles h2,.avis h2{font-size:32px}
+  .ouv .l,.metier .bloc,.metier .bloc.inv,.zone .l{flex-direction:column;align-items:stretch;gap:24px}
+  .ouv .photo{flex:none;max-width:320px}
+  .metier .bloc img{flex:none;width:100%;max-width:340px}
+  .ouv h1{font-size:34px}
+  .mur{columns:2}
+  .bande .l{font-size:20px}
   .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:#1a1a1a;z-index:5}
   .mobile a{flex:1;text-align:center;padding:14px;color:#d6b25e;text-decoration:none;font-weight:600}
   .mobile a+a{border-left:1px solid #444}
@@ -154,7 +149,7 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
 .ecrire .retour.ko{color:#b3261e}
 .ecrire .note{font-size:13px;color:#777;margin:0}
 @media (max-width:900px){.ecrire{grid-template-columns:1fr;gap:26px}.ecrire form{grid-template-columns:1fr}.ecrire .plein{grid-column:auto}}
-.ecrire h2{font-size:40px!important}.ecrire .cote img{height:320px}.ecrire button{color:#d6b25e!important}</style>
+.ecrire h2{font-size:30px!important}.ecrire .cote img{height:auto!important;max-height:420px;object-fit:contain!important}.ecrire button{color:#d6b25e!important}</style>
 </head>
 <body>
 
@@ -176,31 +171,43 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
   <section class="ouv">
     <div class="l">
       <div class="texte">
-        <h1>Votre électricien à Narbonne</h1>
+        <h1>Électricien à Narbonne</h1>
         <p class="sous">Neuf, rénovation, dépannage</p>
-        <p>BL-ELEC refait les installations électriques des maisons et des appartements, les met aux normes, pose les éclairages, les tableaux et les bornes de recharge, et dépanne rapidement. Chaque panne est expliquée avant d'être réparée.</p>
-        <p class="ligne">Du lundi au samedi, de 8 h à 18 h : <a href="tel:+33651845972"><strong>06 51 84 59 72</strong></a>. 5 sur 5 sur 16 avis Google.</p>
+        <p>BL-ELEC refait les installations électriques des maisons et des appartements, les met aux normes, pose les éclairages, les tableaux et les bornes de recharge, et dépanne rapidement. La panne vous est expliquée avant d'être réparée.</p>
+        <p class="ligne">Du lundi au samedi, de 8 h à 18 h : <a href="tel:+33651845972"><strong>06 51 84 59 72</strong></a> · 5 sur 5 sur 16 avis Google</p>
       </div>
-      <div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RlY1TmEzTBoetaEj3Y4Nci0t-PLd9gaeKKRNCwplStT9rGhq_sMvFU_2HVtxNTwispsq59Bp5jhk6qMWMksdxAWMkgA-ZB3EmnwDZiESA5hIBOa9wzRoWASWMsiwbAleBHRj-fR0a4jQ_U=w1400-h1400-k-no" alt="Le camion BL-ELEC au bord de l'étang au coucher du soleil"><span class="leg"></span></div>
+      <div class="photo"><div class="diapo"><img data-nz src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RlY1TmEzTBoetaEj3Y4Nci0t-PLd9gaeKKRNCwplStT9rGhq_sMvFU_2HVtxNTwispsq59Bp5jhk6qMWMksdxAWMkgA-ZB3EmnwDZiESA5hIBOa9wzRoWASWMsiwbAleBHRj-fR0a4jQ_U=w1400-h1400-k-no" alt="Le camion BL-ELEC au bord de l'étang au coucher du soleil"><span class="leg"></span></div></div>
     </div>
   </section>
 
-  <section class="apparait services" id="services">
+  <section class="apparait metier" id="services">
     <div class="l">
-      <h2>Les services</h2>
-      <ul>
-        <li>Électricité courant fort et faible</li>
-        <li>Installation neuf et rénovation</li>
-        <li>Mise aux normes d'installation électrique</li>
-        <li>Dépannage rapide</li>
-        <li>Pose de borne de recharge électrique</li>
-        <li>Éclairage et luminaires</li>
-        <li>Tableaux électriques</li>
-        <li>Pose d'enseigne publicitaire</li>
-        <li>Ventilation</li>
-        <li>Tous branchements électriques</li>
-      </ul>
+      <div class="bloc">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnuKOwXAwQY8PKoF7ID9qIAIB15_TX1eyQDi4rHln-9CX2Xatt9IA8HnJ51Kx1HPVebxS7Ne4CeJAwAwE3B-Hb-rHHWhAwSANko2-jLDtrusZG1Y0p8gFPJ2BnlRqI2cyRhJIgwLjZDJk9=w1400-h1400-k-no" alt="Pièce de vie rénovée avec suspensions au-dessus de la cuisine">
+        <div>
+          <h2>Rénovation et installation neuve</h2>
+          <p>Installation complète d'une maison ou d'un appartement, en neuf comme en rénovation, avec la mise aux normes. Les prises et les éclairages sont placés avec vous : un client qui a fait refaire toute sa maison raconte qu'il a été conseillé sur l'emplacement de chaque prise et de chaque luminaire.</p>
+        </div>
+      </div>
+      <div class="bloc inv">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiyQ_aCekyLRDnrL9Y0vNWfuuYSGCCNheQ1T3Nvrbk6ZQaNLVaZny9lck5ZNlptqIeT75ECB1nbQtPA3ea4Jr858tHpXQte08kfVXMsD1Pa5rwTwpPSjuzzb_QcVXkPNBd9TvWVfQIJ20=w1400-h1400-k-no" alt="Tableau électrique neuf avec prise de service">
+        <div>
+          <h2>Dépannage</h2>
+          <p>Disjoncteur qui saute, prise ou circuit qui ne marche plus, courant fort ou faible : l'intervention est rapide, la panne trouvée et expliquée, puis réparée.</p>
+        </div>
+      </div>
+      <div class="bloc">
+        <img class="zoom" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0Z9_pmXoOnBQUL1IrugaCaEMKColblFotv_jWsMsdOfUyYexvoT2yoey-ulbz_9IowM-akC7z-H2bD6Lu6-BUjtXp8DrhFQiYHGqA_EnJShrZz0BPUzXzaOyOoBY9hY_nMhvbTlCcmZvu=w1400-h1400-k-no" alt="Appliques murales allumées dans un séjour">
+        <div>
+          <h2>Éclairage, bornes de recharge, enseignes</h2>
+          <p>Pose de luminaires et d'appliques, de bornes de recharge pour voiture électrique, d'enseignes pour les commerces, de ventilation, et tous les branchements électriques.</p>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <section class="bande">
+    <div class="l">« Dépannage simple, rapide et efficace. L’électricien a pris le temps de bien m’expliquer l’origine de la panne et ce qui s’était passé avant d’effectuer la réparation. »<span>JULIE SOUCHA, avis Google</span></div>
   </section>
 
   <section class="apparait real" id="realisations">
@@ -210,54 +217,27 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
         <div class="filtres" role="group" aria-label="Filtrer les réalisations">
           <button type="button" data-f="tout" aria-pressed="true">Tout</button>
           <button type="button" data-f="lum" aria-pressed="false">Éclairage</button>
-          <button type="button" data-f="tab" aria-pressed="false">Tableaux électriques</button>
-          <button type="button" data-f="reno" aria-pressed="false">Rénovation</button>
+          <button type="button" data-f="tab" aria-pressed="false">Tableaux</button>
         </div>
       </div>
-      <div class="grille">
-        <img class="zoom" data-c="reno" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnuKOwXAwQY8PKoF7ID9qIAIB15_TX1eyQDi4rHln-9CX2Xatt9IA8HnJ51Kx1HPVebxS7Ne4CeJAwAwE3B-Hb-rHHWhAwSANko2-jLDtrusZG1Y0p8gFPJ2BnlRqI2cyRhJIgwLjZDJk9=w1400-h1400-k-no" alt="Pièce de vie rénovée avec suspensions au-dessus de la cuisine">
+      <div class="mur">
         <img class="zoom" data-c="lum" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5t59nvLKekx-Vx-tIdKS352hj35OBdja2j1iGdAdlWPVkqHRJM0vxXHjXrTGFAi1jrcABusLmBURcV2OVpdpTkv9_7-Q9-voqCabMwkTQrUxWzo5qH7kopwjDuEn2Gd7800YgLHNkyUY=w1400-h1400-k-no" alt="Suspension à lamelles posée au plafond">
-        <img class="zoom" data-c="tab" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiyQ_aCekyLRDnrL9Y0vNWfuuYSGCCNheQ1T3Nvrbk6ZQaNLVaZny9lck5ZNlptqIeT75ECB1nbQtPA3ea4Jr858tHpXQte08kfVXMsD1Pa5rwTwpPSjuzzb_QcVXkPNBd9TvWVfQIJ20=w1400-h1400-k-no" alt="Tableau électrique neuf avec prise de service">
-        <img class="zoom" data-c="lum" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0Z9_pmXoOnBQUL1IrugaCaEMKColblFotv_jWsMsdOfUyYexvoT2yoey-ulbz_9IowM-akC7z-H2bD6Lu6-BUjtXp8DrhFQiYHGqA_EnJShrZz0BPUzXzaOyOoBY9hY_nMhvbTlCcmZvu=w1400-h1400-k-no" alt="Appliques murales allumées dans un séjour">
         <img class="zoom" data-c="tab" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RsbA-w3pg-SPKFFMrcPK6wJQp9FIKB7CvkFSK52R0l8XZvkyGwumgoM6FpIiXx-f3GyhjRcQsvdY9n-TrFrSOQKUukWypAvPeIi-EoMVirJsPUKJ0I5h0AoNQBdNqv9oHQTh-2OWesLo7o=w1400-h1400-k-no" alt="Tableau électrique dans un local en cours de travaux">
         <img class="zoom" data-c="lum" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SaGkGBrzA_MKMfeGgXdiqQgnyjSc-jbB_Q2JLXieDOyAMMmttWF6ym1R1YrtgQpuvQy3PhtncWlGMlEFFIBtByd-01Go-hbZVft3q8hW4z6LZdTCtTbou1_N97LpdzDZ86FiRknIjOnMgK=w1400-h1400-k-no" alt="Suspension en métal noir dans une chambre">
-        <img class="zoom" data-c="reno" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQpAdH4aPSoC1V6SeulGIn5IS_KE2u-7wC6rNltHfqMo5VbVUd6LAK7UgAs9meqkxXCPoE9cpP1EOK2WG069cvyJZjj9BOFo6op5sgM_xW6nmYIVis0rB7U7XV0c3zHDzf_EhCBmhhOCuT=w1400-h1400-k-no" alt="Contacteur à clé posé sur un mur extérieur">
         <img class="zoom" data-c="lum" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TYGRGuA8IYEV6_W87KGUAfhRKMIdkwh8PenpaQ-CzY_m7YyE6lTn38j81pj7eu9mABIgz-adfJlc6UoaHnvC7t-8kiiQ7eL2RvtbDn-mVemX9m1xOFkcYzTY8eHnGB8s76p8X_VmQloUod=w1400-h1400-k-no" alt="Suspension en verre et applique">
-      </div>
-    </div>
-  </section>
-
-  <section class="apparait regles">
-    <div class="l">
-      <h2>Ses trois règles</h2>
-      <div class="trois">
-        <div>
-          <h3>À votre écoute</h3>
-          <blockquote>« Il a pris le temps de m'expliquer les travaux et de me conseiller sur l'emplacement des prises et des éclairages. »<span>Jean philipe meyer</span></blockquote>
-        </div>
-        <div>
-          <h3>Efficacité</h3>
-          <blockquote>« Dépannage simple, rapide et efficace. L’électricien a pris le temps de bien m’expliquer l’origine de la panne et ce qui s’était passé avant d’effectuer la réparation. »<span>JULIE SOUCHA</span></blockquote>
-        </div>
-        <div>
-          <h3>Satisfaction</h3>
-          <blockquote>« Le travail réalisé est tout simplement parfait, témoignant d'un savoir-faire technique exemplaire. »<span>Clairet vivi</span></blockquote>
-        </div>
+        <img class="zoom" data-c="tab" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQpAdH4aPSoC1V6SeulGIn5IS_KE2u-7wC6rNltHfqMo5VbVUd6LAK7UgAs9meqkxXCPoE9cpP1EOK2WG069cvyJZjj9BOFo6op5sgM_xW6nmYIVis0rB7U7XV0c3zHDzf_EhCBmhhOCuT=w1400-h1400-k-no" alt="Contacteur à clé posé sur un mur extérieur">
       </div>
     </div>
   </section>
 
   <section class="apparait avis" id="avis">
     <div class="l">
-      <h2>5 sur 5, sur 16 avis Google</h2>
-      <div class="cols">
-        <figure><blockquote>« J'ai fait appel à cette électricien pour refaire toute l'installation électrique de ma maison et je suis très satisfait du résultat. (…) Sur un chantier de cette taille, j'ai vraiment apprécié de pouvoir compter sur quelqu'un de sérieux, à l'écoute et honnete. »</blockquote><figcaption>Jean philipe meyer</figcaption></figure>
-        <figure><blockquote>« Excellent électricien, ponctuel et très professionnel. Il a rapidement identifié la panne et a tout réparé avec soin. Travail propre, explications claires, et très bon rapport qualité-prix. »</blockquote><figcaption>Halima GHAMBOU</figcaption></figure>
-        <figure><blockquote>« Chantier d’électricité sur une rénovation au top Prix correct et travail professionnel je recommande cette artisan ✅ »</blockquote><figcaption>F Y</figcaption></figure>
-        <figure><blockquote>« Artisans à l’écoute et sérieux du début à la fin du projet a su m’accompagner dans la rénovation de mon appartement. »</blockquote><figcaption>Youssef Boisfiha</figcaption></figure>
-        <figure><blockquote>« Professionnel très appliqué et sérieux, il effectue un travail de qualité et dans les délais demandés. Je vous recommande fortement cet artisan. »</blockquote><figcaption>Ilona Adli</figcaption></figure>
-        <figure><blockquote>« Artisan sérieux et réactif, vous nous avez réalisé un travail de qualité en étant respectueux des délais et de notre demande merci, je recommande. »</blockquote><figcaption>Nesserine</figcaption></figure>
-      </div>
+      <h2>Ce que disent ses clients (5 sur 5, 16 avis Google)</h2>
+      <figure><blockquote>« J'ai fait appel à cette électricien pour refaire toute l'installation électrique de ma maison et je suis très satisfait du résultat. Il a pris le temps de m'expliquer les travaux et de me conseiller sur l'emplacement des prises et des éclairages. »</blockquote><figcaption>Jean philipe meyer</figcaption></figure>
+      <figure><blockquote>« Excellent électricien, ponctuel et très professionnel. Il a rapidement identifié la panne et a tout réparé avec soin. Travail propre, explications claires, et très bon rapport qualité-prix. »</blockquote><figcaption>Halima GHAMBOU</figcaption></figure>
+      <figure><blockquote>« Je tiens à exprimer ma profonde satisfaction concernant l'installation récente de mon système de ventilation. (…) Le travail réalisé est tout simplement parfait »</blockquote><figcaption>Clairet vivi</figcaption></figure>
+      <figure><blockquote>« Artisans à l’écoute et sérieux du début à la fin du projet a su m’accompagner dans la rénovation de mon appartement. »</blockquote><figcaption>Youssef Boisfiha</figcaption></figure>
+      <figure><blockquote>« Chantier d’électricité sur une rénovation au top Prix correct et travail professionnel je recommande cette artisan ✅ »</blockquote><figcaption>F Y</figcaption></figure>
     </div>
   </section>
 
@@ -280,7 +260,7 @@ main img.zoom:hover{transform:scale(1.025);filter:saturate(1.08)}
   </section>
 
   
-<section class="apparait zone" id="zone">
+<section class="zone" id="zone">
     <div class="l">
       <div>
         <h2>Narbonne et alentours</h2>
