@@ -198,6 +198,18 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/arkam-beziers/ . On y voit vos réalisations triables (salles de bain, climatisation, plomberie), l'histoire du client dont vous avez rattrapé la clim mal posée par un autre installateur, vos avis et un formulaire où le client décrit son projet et joint une photo. Avec un vrai site, vous apparaissez quand quelqu'un cherche « climatisation Béziers » ou « salle de bain Béziers », et vos chantiers donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## BL-ELEC (électricien, Narbonne) — WhatsApp ou SMS 06 51 84 59 72
+
+1er message (sans lien) :
+
+Bonjour, je m'appelle Auguste. En cherchant un électricien à Narbonne sur Google, je suis tombé sur BL-ELEC : 16 avis, tous à 5 étoiles, et j'ai vu que vous répondez à chacun. Il ne vous manque qu'un site internet, alors je vous en ai préparé un avec vos couleurs noir et or, vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33651845972?text=Bonjour%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20%C3%A9lectricien%20%C3%A0%20Narbonne%20sur%20Google%2C%20je%20suis%20tomb%C3%A9%20sur%20BL-ELEC%20%3A%2016%20avis%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20et%20j%27ai%20vu%20que%20vous%20r%C3%A9pondez%20%C3%A0%20chacun.%20Il%20ne%20vous%20manque%20qu%27un%20site%20internet%2C%20alors%20je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20couleurs%20noir%20et%20or%2C%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/bl-elec-narbonne/ . On y retrouve vos couleurs, vos services (neuf, rénovation, mise aux normes, bornes de recharge, dépannage…), vos réalisations triables, vos trois règles illustrées par vos clients, vos avis et un formulaire où le client décrit ses travaux et joint une photo. Avec un vrai site, vous apparaissez quand quelqu'un cherche « électricien Narbonne » ou « borne de recharge Narbonne », et votre image est aussi soignée en ligne que sur votre camion. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)
