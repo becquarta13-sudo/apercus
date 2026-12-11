@@ -139,3 +139,12 @@ Décision : viser d'abord les **artisans à gros chantiers** (plomberie-chauffag
 ## Couleurs (Augusto, 10/12) : « trop sobre »
 
 Après le retour « trop IA », les sites blanc + une couleur discrète ont été jugés trop sobres. Le bon milieu : de la vraie couleur, mais tirée du commerce lui-même (logo, façade, camion, murs de ses chantiers), en aplats sur des bandes entières (en-tête, une section sur deux, pied de page), avec une couleur d'accompagnement douce (version claire ou couleur complémentaire présente sur ses photos). Toujours pas de dégradés, de nom bicolore inventé, de couleurs cliché du métier ni de traits décoratifs.
+
+## Mise en page et cadrage (Augusto, 11/12, à propos de BL-ELEC : « vraiment horrible, beaucoup trop IA »)
+
+Ce qui faisait IA : la mise en page trop rangée (blocs en 3 colonnes identiques, liste de services en 2 colonnes avec des traits, grands titres très gras) et les photos mal cadrées (photo en hauteur coupée en paysage, photos recadrées de force en carrés).
+À faire :
+- photos à leur format d'origine (height:auto), jamais recadrées de force ; galeries en colonnes type « mur » où chaque photo garde ses proportions ;
+- services en blocs texte + photo qui alternent gauche/droite, rédigés en phrases, pas en listes à puces ou en colonnes égales ;
+- titres moins gras et moins gros ; avis présentés comme une simple liste (étoiles, texte, nom) ;
+- pas de section « trois piliers / trois règles » en trois colonnes.
