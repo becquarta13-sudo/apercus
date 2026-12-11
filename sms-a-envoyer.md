@@ -102,7 +102,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/nanoussa-toilettage/ . On y voit le salon, vos toilettages, ce que vos clients disent de votre patience avec les chiens stressés, vos horaires et un formulaire où le client décrit son chien et peut joindre une photo. Quand quelqu'un cherche « toiletteur Marseille 12e » sur Google, il tombe sur un vrai site, ce qui donne une image plus professionnelle et vous amène de nouveaux clients. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Teddy Pinson (plomberie, chauffage, clim, Perpignan) — 1er message ENVOYÉ le 10/12 — 06 51 66 70 64
+## Teddy Pinson — STOP le 11/12 : NE PLUS CONTACTER — 06 51 66 70 64
 
 1er message (sans lien) :
 
@@ -138,7 +138,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/acpm-plomberie/ . Le client choisit son besoin (eau chaude, fuite, clim et pompe à chaleur, salle de bain, plancher chauffant) et voit à chaque fois ce que vous faites et l'avis d'un client ; il y a aussi vos avis, vos horaires, le plan et un formulaire où il décrit la panne et joint une photo, pour venir avec le bon matériel. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Carcassonne » ou « climatisation Carcassonne », et vous avez l'air aussi sérieux que les grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Patrick Brousse (dépannage plomberie, Brive) — 1er message ENVOYÉ le 10/12 — 06 67 29 55 77
+## Patrick Brousse — STOP le 10/12 : NE PLUS CONTACTER — 06 67 29 55 77
 
 1er message (sans lien) :
 
