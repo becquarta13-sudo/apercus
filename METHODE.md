@@ -148,3 +148,4 @@ Ce qui faisait IA : la mise en page trop rangée (blocs en 3 colonnes identiques
 - services en blocs texte + photo qui alternent gauche/droite, rédigés en phrases, pas en listes à puces ou en colonnes égales ;
 - titres moins gras et moins gros ; avis présentés comme une simple liste (étoiles, texte, nom) ;
 - pas de section « trois piliers / trois règles » en trois colonnes.
+- (12/12) « mieux mais toujours moche, ça ne donne pas envie » → refonte BL-ELEC : la meilleure photo (le camion) en grand sur toute la hauteur de l'écran, gros titre, 2 boutons (appeler / devis) ; services en liste dépliable ; un avis à la fois en très grand sur fond de la couleur de la marque ; chantiers en bande qui défile. Les sites sobres avec petites photos ne donnent pas envie : il faut un premier écran qui en jette.
