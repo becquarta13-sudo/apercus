@@ -149,3 +149,15 @@ Ce qui faisait IA : la mise en page trop rangée (blocs en 3 colonnes identiques
 - titres moins gras et moins gros ; avis présentés comme une simple liste (étoiles, texte, nom) ;
 - pas de section « trois piliers / trois règles » en trois colonnes.
 - (12/12) « mieux mais toujours moche, ça ne donne pas envie » → refonte BL-ELEC : la meilleure photo (le camion) en grand sur toute la hauteur de l'écran, gros titre, 2 boutons (appeler / devis) ; services en liste dépliable ; un avis à la fois en très grand sur fond de la couleur de la marque ; chantiers en bande qui défile. Les sites sobres avec petites photos ne donnent pas envie : il faut un premier écran qui en jette.
+
+## Offre et tarifs (validés par Augusto le 12/12) — usage interne, jamais de prix dans les messages
+- Statut : micro-entreprise à créer avant la 1re vente ; factures « TVA non applicable, art. 293 B du CGI ».
+- Formules (création 390 € partout) :
+  - Site seul : 390 € une fois, domaine à la charge du client (~10-15 €/an).
+  - Site + hébergement : 390 € + 9 €/mois (ou 90 €/an) : domaine au nom de l'artisan géré par Augusto, hébergement, formulaire actif, réparation.
+  - Site + mises à jour : 390 € + 29 €/mois, engagement 12 mois : + 2-3 modifs/mois par WhatsApp. C'est la formule à pousser.
+- Négociation : départ 490 €, plancher 290 €, ne jamais annoncer le plancher en premier. Offre de lancement : 290 € pour les 3 premiers clients contre un avis + droit de montrer le site.
+- Paiement : 100 % à la mise en ligne sur le domaine (l'aperçu est déjà fait).
+- Promesse : image pro (lien pour la fiche Google, le camion, les devis, formulaire avec photo). Ne pas promettre « plus de clients grâce à Google ».
+- Contact : pas d'appel à froid ; appel de 10 min accepté si l'artisan intéressé le demande.
+- Seuil : après 40 premiers messages, si moins de 2 réponses positives, revoir l'approche avant de faire d'autres sites.
