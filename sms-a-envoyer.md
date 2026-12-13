@@ -14,7 +14,7 @@ Bonjour Édouard, je m'appelle Auguste. J'ai préparé un site pour Randretsa av
 
 https://wa.me/33638695501?text=Bonjour%20%C3%89douard%2C%20je%20m%27appelle%20Auguste.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Randretsa%20avec%20vos%20photos%20de%20meubles%20sur%20mesure%2C%20pour%20que%20les%20gens%20qui%20cherchent%20un%20menuisier%20%C3%A0%20Bordeaux%20voient%20votre%20travail.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
 
-## Bouquet de vitamines (Bogdan, Avignon) — SMS 07 62 73 17 95
+## Bouquet de vitamines (Bogdan, Avignon) — 1er message ENVOYÉ par SMS le 13/12 — SMS 07 62 73 17 95
 
 Bonjour Bogdan, je m'appelle Auguste. J'ai préparé un site pour Bouquet de vitamines avec vos photos de bouquets de fruits, pour que les futurs mariés et les entreprises vous trouvent sur Google. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
 
@@ -26,7 +26,7 @@ Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un s
 
 https://wa.me/33605596334?text=Bonjour%20Madame%2C%20je%20m%27appelle%20Auguste%2C%20j%27habite%20%C3%A0%20Marseille.%20J%27ai%20pr%C3%A9par%C3%A9%20un%20site%20pour%20Djurdjura%20Couture%20%26%20Retouches%20avec%20vos%20photos%20de%20robes%2C%20et%20un%20plan%20pour%20trouver%20l%27atelier%20dans%20la%20galerie%2C%20parce%20que%20vos%20clients%20disent%20que%20ce%20n%27est%20pas%20facile.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9e.%29
 
-## La Petite Mercerie (Marseille 1er) — SMS 06 84 93 45 94 (pas de WhatsApp)
+## La Petite Mercerie (Marseille 1er) — 1er message ENVOYÉ par SMS le 13/12 — SMS 06 84 93 45 94 (pas de WhatsApp)
 
 Bonjour Madame, je m'appelle Auguste, j'habite à Marseille. J'ai préparé un site pour La Petite Mercerie, pour qu'on vous trouve quand on cherche une mercerie ou de la laine à Marseille. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contactée.)
 
@@ -66,7 +66,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/saint-raymond-paysagiste/ . On y voit vos réalisations triées (jardins, bois et clôtures, bassins, grimpantes), votre façon de dessiner le projet avant les travaux, vos jardins d'échoppe et vos avis, avec un formulaire où les clients décrivent leur jardin et joignent une photo. Une cliente raconte avoir comparé plusieurs paysagistes à Bordeaux avant de vous choisir : un site vous met en avant à ce moment-là, et vous donne une vitrine pro à envoyer avant un devis. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Gaïa Traiteur (Chloé, Annecy) — WhatsApp ou SMS 06 03 11 30 73
+## Gaïa Traiteur (Chloé, Annecy) — 1er message ENVOYÉ par SMS le 13/12 — WhatsApp ou SMS 06 03 11 30 73
 
 1er message (sans lien) :
 
@@ -162,7 +162,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/pgd-plomberie-albi/ . On y trouve vos chantiers triables (salles de bain, eau chaude et chauffage, climatisation), vos dépannages et rénovations, vos avis, vos horaires et un formulaire où le client décrit la panne et joint une photo, pour préparer l'intervention. Avec un vrai site, vous apparaissez quand quelqu'un cherche « plombier Albi » ou « climatisation Albi », et vos réalisations sont mises en valeur comme celles des grosses entreprises. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Pegaze (chaudières, Montélimar) — PAS DE WHATSAPP : envoyer en SMS classique — 06 58 20 71 59
+## Pegaze (chaudières, Montélimar) — 1er message ENVOYÉ par SMS le 13/12 — PAS DE WHATSAPP : envoyer en SMS classique — 06 58 20 71 59
 
 1er message (sans lien) :
 
@@ -174,7 +174,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/pegaze-montelimar/ . Le client y choisit sa situation (plus de chauffage, plus d'eau chaude, un code s'affiche, entretien annuel) et sait tout de suite quoi faire ; il y a aussi vos services, vos avis de clients fidèles, la boutique avec le plan, et un formulaire où il envoie la photo de l'écran de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « dépannage chaudière Montélimar » ou « entretien chaudière Montélimar », et vous récupérez de nouveaux contrats d'entretien. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## Maintenance Narbonnaise (Kevin Archilla, Narbonne) — PAS DE WHATSAPP : envoyer en SMS classique — 06 49 17 21 48
+## Maintenance Narbonnaise (Kevin Archilla, Narbonne) — 1er message ENVOYÉ par SMS le 13/12 — PAS DE WHATSAPP : envoyer en SMS classique — 06 49 17 21 48
 
 1er message (sans lien) :
 
@@ -186,7 +186,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/maintenance-narbonnaise/ . On y trouve vos services (dépannage, entretien annuel, désembouage, climatisation) avec l'avis d'un client pour chacun, ce qui vous distingue (le compte rendu, la facture et le devis le soir même), vos avis et un formulaire où le client décrit la panne et joint une photo de sa chaudière. Avec un vrai site, vous apparaissez quand quelqu'un cherche « chauffagiste Narbonne » ou « désembouage Narbonne », et vos 168 avis donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## ARKAM (clim, salles de bain, Béziers) — PAS DE WHATSAPP : envoyer en SMS classique — 07 74 55 08 23
+## ARKAM (clim, salles de bain, Béziers) — 1er message ENVOYÉ par SMS le 13/12 — PAS DE WHATSAPP : envoyer en SMS classique — 07 74 55 08 23
 
 1er message (sans lien) :
 
@@ -198,7 +198,7 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/arkam-beziers/ . On y voit vos réalisations triables (salles de bain, climatisation, plomberie), l'histoire du client dont vous avez rattrapé la clim mal posée par un autre installateur, vos avis et un formulaire où le client décrit son projet et joint une photo. Avec un vrai site, vous apparaissez quand quelqu'un cherche « climatisation Béziers » ou « salle de bain Béziers », et vos chantiers donnent confiance tout de suite. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
-## BL-ELEC (électricien, Narbonne) — WhatsApp ou SMS 06 51 84 59 72
+## BL-ELEC (électricien, Narbonne) — 1er message ENVOYÉ par SMS le 13/12 — WhatsApp ou SMS 06 51 84 59 72
 
 1er message (sans lien) :
 
