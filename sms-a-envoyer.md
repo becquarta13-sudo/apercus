@@ -210,6 +210,42 @@ Si oui, 2e message :
 
 Voici le lien : https://becquarta13-sudo.github.io/apercus/bl-elec-narbonne/ . On y retrouve vos couleurs, vos services (neuf, rénovation, mise aux normes, bornes de recharge, dépannage…), vos réalisations triables, vos trois règles illustrées par vos clients, vos avis et un formulaire où le client décrit ses travaux et joint une photo. Avec un vrai site, vous apparaissez quand quelqu'un cherche « électricien Narbonne » ou « borne de recharge Narbonne », et votre image est aussi soignée en ligne que sur votre camion. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
 
+## Mr Monsieur (Anthony et Loïc, tapissier, Saint-Évarzec / Quimper) — WhatsApp ou SMS 06 48 24 80 93 — à envoyer (préparé le 13/12)
+
+1er message (sans lien) :
+
+Bonjour Anthony, je m'appelle Auguste. En cherchant un tapissier près de Quimper, je suis tombé sur Mr Monsieur : 41 avis Google, tous à 5 étoiles, mais pas de site internet pour montrer vos fauteuils refaits et la boutique. Je vous en ai préparé un avec vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33648248093?text=Bonjour%20Anthony%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20tapissier%20pr%C3%A8s%20de%20Quimper%2C%20je%20suis%20tomb%C3%A9%20sur%20Mr%20Monsieur%20%3A%2041%20avis%20Google%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20mais%20pas%20de%20site%20internet%20pour%20montrer%20vos%20fauteuils%20refaits%20et%20la%20boutique.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/mr-monsieur-tapissier/ . On y trouve l'atelier (fauteuils et canapés, sièges anciens, banquettes et têtes de lit sur mesure), la boutique déco, vos photos, l'avis de Marc avec votre réponse, vos horaires et un formulaire où le client envoie la photo de son siège pour un devis. Un vrai site donne une image à la hauteur de votre travail : un lien à mettre sur votre fiche Google, vos réseaux et vos devis. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
+## Systherm60 (pompes à chaleur, Therdonne / Beauvais) — WhatsApp ou SMS 06 20 13 77 45 — à envoyer (préparé le 13/12)
+
+1er message (sans lien) :
+
+Bonjour, je m'appelle Auguste. En cherchant un installateur de pompe à chaleur autour de Beauvais, je suis tombé sur Systherm60 : 42 avis Google, tous à 5 étoiles, et beaucoup de clients qui ont remplacé leur chaudière fioul avec vous. Mais aucun site internet pour le montrer. Je vous en ai préparé un avec vos photos et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33620137745?text=Bonjour%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20installateur%20de%20pompe%20%C3%A0%20chaleur%20autour%20de%20Beauvais%2C%20je%20suis%20tomb%C3%A9%20sur%20Systherm60%20%3A%2042%20avis%20Google%2C%20tous%20%C3%A0%205%20%C3%A9toiles%2C%20et%20beaucoup%20de%20clients%20qui%20ont%20remplac%C3%A9%20leur%20chaudi%C3%A8re%20fioul%20avec%20vous.%20Mais%20aucun%20site%20internet%20pour%20le%20montrer.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/systherm60-beauvais/ . On y trouve une partie « Vous chauffez encore au fioul ? » avec les avis de vos clients passés à la pompe à chaleur, vos travaux (PAC, chaudières, clim, plomberie), vos certifications RGE, l'équipe vue par vos clients, et un formulaire où le client décrit sa maison et joint une photo de sa chaudière. Un vrai site rassure avant un chantier de plusieurs milliers d'euros : un lien à mettre sur votre fiche Google, vos devis et votre Facebook. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
+## SV Elec (Sylvain Visse, électricien, Neuvic / Périgueux) — WhatsApp ou SMS 06 04 07 71 43 — à envoyer (préparé le 13/12)
+
+1er message (sans lien) :
+
+Bonjour Sylvain, je m'appelle Auguste. En cherchant un électricien autour de Périgueux, je suis tombé sur SV Elec : 25 avis Google à 5 étoiles, et un client qui parle d'un devis précis, sans mauvaise surprise. Mais pas de site internet pour le montrer. Je vous en ai préparé un avec vos photos de chantiers et vos avis. Je peux vous envoyer le lien pour que vous y jetiez un œil ? (Répondez STOP pour ne plus être contacté.)
+
+https://wa.me/33604077143?text=Bonjour%20Sylvain%2C%20je%20m%27appelle%20Auguste.%20En%20cherchant%20un%20%C3%A9lectricien%20autour%20de%20P%C3%A9rigueux%2C%20je%20suis%20tomb%C3%A9%20sur%20SV%20Elec%20%3A%2025%20avis%20Google%20%C3%A0%205%20%C3%A9toiles%2C%20et%20un%20client%20qui%20parle%20d%27un%20devis%20pr%C3%A9cis%2C%20sans%20mauvaise%20surprise.%20Mais%20pas%20de%20site%20internet%20pour%20le%20montrer.%20Je%20vous%20en%20ai%20pr%C3%A9par%C3%A9%20un%20avec%20vos%20photos%20de%20chantiers%20et%20vos%20avis.%20Je%20peux%20vous%20envoyer%20le%20lien%20pour%20que%20vous%20y%20jetiez%20un%20%C5%93il%20%3F%20%28R%C3%A9pondez%20STOP%20pour%20ne%20plus%20%C3%AAtre%20contact%C3%A9.%29
+
+Si oui, 2e message :
+
+Voici le lien : https://becquarta13-sudo.github.io/apercus/sv-elec-perigueux/ . On y trouve vos travaux (rénovation complète, tableaux et mise en conformité, dépannage, éclairage), votre tableau avant/après, vos photos de chantiers avec vos légendes, les avis de vos clients et un formulaire où le client décrit ses travaux et joint une photo de son tableau. Un vrai site fait plus sérieux qu'une fiche d'annuaire quand un client compare des devis : un lien à mettre sur votre fiche Google et vos devis. Si ça vous plaît, on en parle ensemble et je le mets en ligne rapidement ; le site vous appartiendra. Sinon aucun souci, je supprime la page et ne vous relance pas. Auguste Becquart. Répondez STOP pour ne plus être contacté.
+
 # Messages complets (à envoyer seulement après un oui)
 
 # Messages à envoyer par Augusto (à partir du jeudi 10 décembre 2026)

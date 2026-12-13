@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aperçu privé, à retirer à la mise en ligne -->
+<meta name="robots" content="noindex">
+<title>Mr Monsieur - tapissier d'ameublement et boutique déco à Saint-Évarzec, près de Quimper</title>
+<meta name="description" content="Mr Monsieur, tapissier d'ameublement à Saint-Évarzec près de Quimper : réfection de fauteuils, canapés, chaises et sièges anciens, banquettes et têtes de lit sur mesure. Boutique de décoration. 5 sur 5 sur 41 avis Google.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/600.css">
+<style>
+:root{--prune:#3b2733;--prune2:#4d3442;--lin:#f3ece1;--lin2:#e7dccb;--ocre:#b8864b;--texte:#2d2228;--doux:#6f6066}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--lin);color:var(--texte);font:18px/1.7 Karla,Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.l{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+p{margin:0 0 15px}
+:focus-visible{outline:2px solid var(--ocre);outline-offset:3px}
+
+.haut{position:sticky;top:0;z-index:10;background:rgba(59,39,51,.96);color:var(--lin)}
+.haut .l{display:flex;align-items:center;gap:22px;height:70px;max-width:none;padding:0 40px}
+.haut .nom{font-family:"Cormorant Garamond";font-weight:600;font-size:30px;text-decoration:none;letter-spacing:.3px}
+.haut nav{margin-left:auto;display:flex;gap:26px;align-items:center;font-size:16px}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{color:#e6c79c}
+.haut .tel{font-weight:600}
+
+.ouv{display:grid;grid-template-columns:1.05fr .95fr;min-height:calc(100svh - 70px);max-height:920px;background:var(--prune);color:var(--lin)}
+.ouv .texte{display:flex;flex-direction:column;justify-content:center;padding:60px 70px 70px max(40px,calc((100vw - 1160px)/2 + 28px))}
+.ouv .lieu{font-size:17px;color:#d9c7b5;margin-bottom:18px}
+.ouv h1{font-size:clamp(64px,7.4vw,112px);font-weight:500;margin-bottom:22px}
+.ouv h1 em{font-style:italic;color:#e6c79c}
+.ouv p{font-size:20px;color:#eadfd2;max-width:30em}
+.note{display:inline-flex;gap:10px;align-items:center;margin:8px 0 32px;text-decoration:none;font-weight:600}
+.note b{color:#e6c79c;letter-spacing:2px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;font:600 17px Karla;padding:15px 26px;text-decoration:none;border:1.5px solid #e6c79c;border-radius:2px}
+.btn.plein{background:#e6c79c;color:var(--prune)}
+.btn.plein:hover{background:#f0d8b5}
+.btn.vide{color:#e6c79c}
+.btn.vide:hover{background:rgba(230,199,156,.12)}
+.ouv .ph{position:relative;overflow:hidden;background:var(--prune2)}
+.ouv .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ouv .ph.manque img{display:none}
+
+.atelier{padding:110px 0 90px}
+.atelier .intro{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:end;margin-bottom:60px}
+.atelier h2,.boutique h2,.photos h2,.venir h2{font-size:clamp(44px,4.6vw,64px);color:var(--prune)}
+.atelier .intro p{font-size:19.5px;color:#4a3d44;margin:0}
+.lignes{border-top:1px solid #d3c4ae}
+.ligne{display:grid;grid-template-columns:.9fr 1.6fr;gap:50px;padding:30px 0;border-bottom:1px solid #d3c4ae}
+.ligne h3{font-size:34px;font-weight:500;color:var(--prune)}
+.ligne p{margin:0;color:#4a3d44}
+
+.avis{background:var(--ocre);color:#2b1d14}
+.avis .l{padding-top:100px;padding-bottom:90px;max-width:980px}
+.avis .etoiles{font-size:24px;letter-spacing:5px;margin-bottom:22px}
+.avis blockquote{margin:0;font:500 italic clamp(30px,3.4vw,46px)/1.2 "Cormorant Garamond",serif}
+.avis .qui{margin-top:22px;font-weight:600}
+.avis .rep{margin-top:40px;padding-top:26px;border-top:1px solid rgba(43,29,20,.3);font-size:17.5px;max-width:40em}
+.avis .rep b{display:block;margin-bottom:6px}
+.avis .total{margin-top:30px;font-weight:600;font-size:16px}
+
+.boutique{background:var(--prune);color:var(--lin)}
+.boutique .l{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding-top:100px;padding-bottom:100px;align-items:center}
+.boutique h2{color:#f3e6d4;margin-bottom:24px}
+.boutique p{color:#e6d9ca;font-size:19px}
+.boutique .cite{font:500 italic 30px/1.25 "Cormorant Garamond";color:#e6c79c;margin-top:26px}
+.boutique figure{margin:0}
+.boutique img{width:100%;height:auto}
+
+.photos{padding:100px 0 80px}
+.photos .tete{margin-bottom:34px}
+.photos .tete p{color:var(--doux);margin:10px 0 0}
+.mur{columns:3 300px;column-gap:16px}
+.mur figure{margin:0 0 16px;break-inside:avoid}
+.mur img{width:100%;height:auto}
+.manque{display:none!important}
+
+.formulaire{background:var(--lin2)}
+.ecrire{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+.ecrire h2{font-size:clamp(44px,4.6vw,60px);color:var(--prune);margin-bottom:18px}
+.ecrire .cote p{font-size:19px;color:#4a3d44}
+.ecrire form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.ecrire label{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:#4a3d44}
+.ecrire .plein{grid-column:span 2}
+.ecrire input,.ecrire textarea{width:100%;font:inherit;font-size:16.5px;border:0;border-bottom:1.5px solid #b9a88f;background:transparent;padding:8px 2px;color:#222;border-radius:0}
+.ecrire textarea{min-height:150px;resize:vertical;border:1.5px solid #c8b8a0;padding:10px}
+.ecrire input:focus,.ecrire textarea:focus{outline:none;border-color:var(--prune)}
+.ecrire input[type=file]{border:0;padding:4px 0;font-size:14.5px}
+.ecrire button{justify-self:start;font:inherit;font-weight:600;background:var(--prune);color:#f3e6d4;border:0;padding:15px 30px;cursor:pointer;border-radius:2px}
+.ecrire button[disabled]{opacity:.6;cursor:wait}
+.ecrire .retour{font-size:15.5px;margin:0;align-self:center}
+.ecrire .retour.ok{color:#2e7d46;font-weight:600}
+.ecrire .retour.ko{color:#b3261e}
+.ecrire .petit{font-size:13px;color:#7a6c70;margin:0}
+
+.venir .l{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;padding-top:96px;padding-bottom:96px;align-items:center}
+.venir table{border-collapse:collapse;margin:18px 0 0;font-size:17px}
+.venir td{padding:5px 26px 5px 0;border-bottom:1px solid #ddd0bd}
+.venir iframe{width:100%;height:360px;border:0}
+
+footer{background:var(--prune);color:#d9c7b5;font-size:15px}
+footer .l{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+footer button{font:inherit;background:none;border:0;color:#d9c7b5;text-decoration:underline;cursor:pointer;padding:0}
+dialog{max-width:640px;border:0;padding:30px;font-size:15.5px;color:#222}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog form button{font:inherit;background:var(--prune);color:#fff;border:0;padding:9px 18px;cursor:pointer}
+.mobile{display:none}
+
+.statut{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa0a6}
+.statut.ouvert::before{background:#3fae5f}
+main img.zoom{cursor:zoom-in;transition:filter .4s ease}
+main img.zoom:hover{filter:saturate(1.1) brightness(1.03)}
+.lb{position:fixed;inset:0;background:rgba(20,12,16,.93);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:14px 20px}
+.lb .pr{left:8px;top:50%;transform:translateY(-50%)}
+.lb .sv{right:8px;top:50%;transform:translateY(-50%)}
+.lb .fe{right:8px;top:8px;font-size:34px}
+.lb .cpt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
+.apparait{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.apparait.vu{opacity:1;transform:none}
+
+@media (max-width:900px){
+  body{font-size:17px}
+  .haut .l{padding:0 20px;height:62px}
+  .haut nav a:not(.tel),.haut .statut{display:none}
+  .ouv{display:flex;flex-direction:column-reverse;max-height:none;min-height:0}
+  .ouv .ph{height:58vh}
+  .ouv .ph.manque{display:none}
+  .ouv .texte{padding:44px 22px 60px}
+  .ouv h1{font-size:64px}
+  .atelier{padding:70px 0 60px}
+  .atelier .intro,.ligne,.boutique .l,.ecrire,.venir .l{grid-template-columns:1fr;gap:22px}
+  .ligne{gap:8px}
+  .boutique .l,.venir .l{padding-top:66px;padding-bottom:66px}
+  .avis .l{padding-top:66px;padding-bottom:60px}
+  .ecrire{padding-top:66px;padding-bottom:66px}
+  .ecrire form{grid-template-columns:1fr}
+  .ecrire .plein{grid-column:auto}
+  .mobile{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--prune);z-index:20}
+  .mobile a{flex:1;text-align:center;padding:15px;color:#e6c79c;text-decoration:none;font-weight:600}
+  .mobile a:first-child{background:#e6c79c;color:var(--prune)}
+  footer{padding-bottom:60px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.apparait{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="l">
+    <a class="nom" href="#">Mr Monsieur</a>
+    <nav>
+      <a href="#atelier">L'atelier</a>
+      <a href="#boutique">La boutique</a>
+      <a href="#photos">Photos</a>
+      <a href="#devis">Devis</a>
+      <span class="statut" aria-live="polite"></span>
+      <a class="tel" href="tel:+33648248093">06 48 24 80 93</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="ouv">
+    <div class="texte">
+      <div class="lieu">Tapissier d'ameublement · Saint-Évarzec, à côté de Quimper</div>
+      <h1>Redonner vie<br>à vos <em>fauteuils</em></h1>
+      <p>Réfection de sièges, fauteuils, canapés et banquettes sur mesure, du classique au contemporain. Et, dans la boutique, des objets de décoration choisis un par un.</p>
+      <a class="note" href="#avis"><b>★★★★★</b> 5 sur 5 sur 41 avis Google</a>
+      <div class="actions">
+        <a class="btn plein" href="tel:+33648248093">Appeler le 06 48 24 80 93</a>
+        <a class="btn vide" href="#devis">Envoyer une photo de mon siège</a>
+      </div>
+    </div>
+    <div class="ph"><img data-p src="https://www.saint-evarzec.bzh/wp-content/uploads/2026/01/nznvdtljvbw.jpg" alt="Fauteuil tapissé"></div>
+  </section>
+
+  <section class="atelier apparait" id="atelier">
+    <div class="l">
+      <div class="intro">
+        <h2>À l'atelier</h2>
+        <p>Chaque réalisation est personnalisée : on regarde ensemble le siège, l'usage que vous en avez et le tissu qui ira avec votre intérieur, puis on vous fait un devis.</p>
+      </div>
+      <div class="lignes">
+        <div class="ligne"><h3>Fauteuils et canapés</h3><p>Réfection complète ou simple changement de tissu, avec le garnissage refait si besoin. Pour le fauteuil de famille comme pour le canapé du salon.</p></div>
+        <div class="ligne"><h3>Sièges anciens et chaises</h3><p>Réfection de sièges anciens et de chaises, capitonnage. Les clients y apportent volontiers leurs trouvailles : « c’est toujours un plaisir de lui emmener du matériel à restaurer », écrit l'un d'eux.</p></div>
+        <div class="ligne"><h3>Sur mesure</h3><p>Banquettes créées sur mesure, têtes de lit, coussins de sol, découpe de mousse à vos dimensions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="avis" id="avis">
+    <div class="l">
+      <div class="etoiles" aria-hidden="true">★★★★★</div>
+      <blockquote>« Super sympa et vraiment très compétent C’est toujours un plaisir de lui emmener du matériel à restaurer (…) Un vrai passionné, très professionnel et toujours de bon conseil. Je recommande sans hésiter »</blockquote>
+      <div class="qui">Marc, octobre 2026</div>
+      <div class="rep"><b>La réponse d'Anthony</b>« Bonjour Marc, un grand merci pour votre retour si positif. » (…) Votre recommandation « compte énormément pour nous ». À très bientôt.</div>
+      <div class="total">5 sur 5 sur 41 avis Google</div>
+    </div>
+  </section>
+
+  <section class="boutique" id="boutique">
+    <div class="l">
+      <div class="apparait">
+        <h2>La boutique</h2>
+        <p>À côté de l'atelier, une boutique de décoration avec des objets finement sélectionnés : ferronneries d'extérieur, luminaires originaux, poteries artisanales, et des pièces uniques et inattendues.</p>
+        <p>Ouverte du mardi au samedi, de 10 h à 19 h, au 108 bis route de Concarneau.</p>
+        <div class="cite">« Réinventons ensemble votre univers. »</div>
+      </div>
+      <figure class="ph"><img data-p class="zoom" src="https://www.pagesjaunes.fr/media/newdam/72/3b/30/00/00/1a/97/62/72/98/6a29723b3000001a97627298/6a29723b3000001a97627299.jpg" alt="Chez Mr Monsieur, à Saint-Évarzec"></figure>
+    </div>
+  </section>
+
+  <section class="photos apparait" id="photos">
+    <div class="l">
+      <div class="tete">
+        <h2>En photos</h2>
+        <p>Photos publiées par Mr Monsieur. Touchez une photo pour l'agrandir.</p>
+      </div>
+      <div class="mur">
+        <figure><img data-p class="zoom" src="https://www.pagesjaunes.fr/media/newdam/preset-rich-media-desktop/6e/cf/30/00/00/ee/82/b6/90/84/6a296ecf300000ee82b69084/6a296ecf300000ee82b69085.jpg" alt="Réalisation de l'atelier Mr Monsieur"></figure>
+        <figure><img data-p class="zoom" src="https://www.pagesjaunes.fr/media/newdam/preset-rich-media-desktop/6e/b2/2e/00/00/98/87/c2/23/b2/6a296eb22e00009887c223b2/6a296eb22e00009887c223b3.jpg" alt="Réalisation de l'atelier Mr Monsieur"></figure>
+        <figure><img data-p class="zoom" src="https://www.pagesjaunes.fr/media/newdam/preset-rich-media-desktop/6e/9e/2e/00/00/ac/87/c2/23/9c/6a296e9e2e0000ac87c2239c/6a296e9e2e0000ac87c2239d.jpg" alt="Réalisation de l'atelier Mr Monsieur"></figure>
+        <figure><img data-p class="zoom" src="https://www.pagesjaunes.fr/media/newdam/preset-rich-media-desktop/44/3c/30/00/00/f2/d2/e8/01/d7/6a20443c300000f2d2e801d7/6a20443c300000f2d2e801d8.jpg" alt="Réalisation de l'atelier Mr Monsieur"></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="formulaire">
+  <section class="l ecrire apparait" id="devis">
+    <div class="cote">
+      <h2>Un siège à refaire ?</h2>
+      <p>Envoyez une photo de votre fauteuil, de votre chaise ou de votre canapé, avec ses dimensions si vous les avez : on vous répond avec une première idée et un devis. Vous pouvez aussi passer à l'atelier ou appeler le <a href="tel:+33648248093"><strong>06 48 24 80 93</strong></a>.</p>
+    </div>
+    <form id="contact" enctype="multipart/form-data">
+      <div><label for="f-nom">Votre prénom et nom</label><input id="f-nom" name="Nom" required autocomplete="name"></div>
+      <div><label for="f-tel">Téléphone ou e-mail</label><input id="f-tel" name="Contact" required autocomplete="tel"></div>
+      <div class="plein"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="Message" required placeholder="Ex. : un fauteuil crapaud de ma grand-mère, l'assise est affaissée et le tissu usé. J'aimerais un velours vert."></textarea></div>
+      <div class="plein"><label for="f-photo">Une photo du siège (facultatif)</label><input id="f-photo" type="file" name="attachment" accept="image/*"></div>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Envoyer le message</button>
+      <p class="retour" role="status"></p>
+      <p class="petit plein">Votre message est envoyé directement par e-mail. Il sert seulement à vous répondre.</p>
+    </form>
+  </section>
+  </div>
+
+  <section class="venir apparait" id="venir">
+    <div class="l">
+      <div>
+        <h2>Venir à l'atelier</h2>
+        <p>108 bis route de Concarneau, 29170 Saint-Évarzec, à quelques minutes de Quimper.</p>
+        <table>
+          <tr><td>Lundi</td><td>Fermé</td></tr>
+          <tr><td>Mardi au samedi</td><td>10 h – 19 h</td></tr>
+          <tr><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+      <iframe loading="lazy" title="Mr Monsieur sur la carte" src="https://www.google.com/maps?q=108+bis+Route+de+Concarneau,+29170+Saint-%C3%89varzec&amp;z=13&amp;output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="l">
+    <span>Mr Monsieur · Tapissier d'ameublement et décoration · 108 bis route de Concarneau, 29170 Saint-Évarzec · 06 48 24 80 93 · du mardi au samedi, 10 h – 19 h</span>
+    <button type="button" onclick="document.getElementById('legal').showModal()">Mentions légales</button>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="t-legal">
+  <h2 id="t-legal" style="font-size:26px;margin-bottom:12px">Mentions légales</h2>
+  <p><strong>Éditeur :</strong> MR.MONSIEUR, SARL, 108 bis route de Concarneau, 29170 Saint-Évarzec. SIREN 999 064 959. Téléphone : 06 48 24 80 93.</p>
+  <p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p><strong>Photos :</strong> Mr Monsieur (fiche PagesJaunes et page de la commune de Saint-Évarzec).</p>
+  <p><strong>Avis :</strong> extrait d'un avis client publié sur PagesJaunes et réponse de l'atelier.</p>
+  <p><strong>Données personnelles :</strong> les messages du formulaire (nom, coordonnées, message, photo éventuelle) sont transmis par e-mail via le service FormSubmit, uniquement pour vous répondre, et ne sont pas conservés sur ce site. Aucun cookie de suivi. <em>Sur cet aperçu, le formulaire n'envoie encore rien : il sera relié à votre adresse e-mail à la mise en ligne.</em></p>
+  <p>Site réalisé par Auguste Becquart.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<nav class="mobile" aria-label="Contact">
+  <a href="tel:+33648248093">Appeler</a>
+  <a href="#devis">Envoyer une photo</a>
+</nav>
+<script>window.HORAIRES=[null,null,[600,1140],[600,1140],[600,1140],[600,1140],[600,1140]];window.TEL='06 48 24 80 93';</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="fe" type="button" aria-label="Fermer">×</button>
+  <button class="pr" type="button" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="sv" type="button" aria-label="Photo suivante">›</button>
+  <div class="cpt"></div>
+</div>
+<script>
+(function(){
+  /* une photo qui ne charge pas disparaît proprement */
+  document.querySelectorAll('img[data-p]').forEach(function(im){
+    function ko(){var f=im.closest('figure,.ph');(f||im).classList.add('manque');im.classList.remove('zoom');}
+    if(im.complete&&im.naturalWidth===0)ko();else im.addEventListener('error',ko);
+  });
+
+
+  /* si aucune photo d'une galerie ne charge, la section disparaît ; ouverture sans photo = une seule colonne */
+  window.addEventListener('load',function(){
+    document.querySelectorAll('.mur,.bande').forEach(function(g){var s=g.closest('section');if(s&&!g.querySelector('figure:not(.manque)'))s.style.display='none';});
+    document.querySelectorAll('.ouv .ph.manque').forEach(function(p){var o=p.closest('.ouv');(o.querySelector('.l')||o).style.gridTemplateColumns='1fr';});
+  });
+  /* statut ouvert / fermé, heure de Paris */
+  var H=window.HORAIRES,J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function fmt(m){var h=Math.floor(m/60),mn=m%60;return h+' h'+(mn?' '+(mn<10?'0':'')+mn:'')}
+  function statut(){
+    var p=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}));
+    var d=p.getDay(),m=p.getHours()*60+p.getMinutes(),t=H[d],txt='',ouv=false;
+    if(t&&m>=t[0]&&m<t[1]){ouv=true;txt='Ouvert · ferme à '+fmt(t[1]);}
+    else{for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(!tt)continue;if(i===0&&m>=tt[0])continue;
+      txt='Fermé · ouvre '+(i===0?"aujourd'hui":i===1?'demain':J[dd])+' à '+fmt(tt[0]);break;}}
+    document.querySelectorAll('.statut').forEach(function(e){e.textContent=txt;e.classList.toggle('ouvert',ouv)});
+  }
+  statut();setInterval(statut,60000);
+
+  /* avis un par un */
+  var A=window.AVIS||[],ai=0,at=document.getElementById('av-texte');
+  if(at&&A.length>1){
+    var aq=document.getElementById('av-qui'),an=document.getElementById('av-num');
+    function av(d){ai=(ai+d+A.length)%A.length;at.textContent=A[ai][0];aq.textContent=A[ai][1];an.textContent=(ai+1)+' / '+A.length;}
+    document.getElementById('av-prec').onclick=function(){av(-1)};
+    document.getElementById('av-suiv').onclick=function(){av(1)};
+  }
+
+  /* galerie plein écran */
+  var lb=document.getElementById('lb'),big=lb.querySelector('img'),cpt=lb.querySelector('.cpt'),k=0;
+  function liste(){return [].slice.call(document.querySelectorAll('main img.zoom'))}
+  function ouvre(n){var ims=liste();if(!ims.length)return;k=(n+ims.length)%ims.length;big.src=ims[k].src;big.alt=ims[k].alt;cpt.textContent=ims[k].alt+'  ·  '+(k+1)+' / '+ims.length;lb.classList.add('on');}
+  function ferme(){lb.classList.remove('on')}
+  document.querySelector('main').addEventListener('click',function(e){var im=e.target.closest('img.zoom');if(im)ouvre(liste().indexOf(im))});
+  document.querySelectorAll('main img.zoom').forEach(function(im){im.tabIndex=0;im.addEventListener('keydown',function(e){if(e.key==='Enter')ouvre(liste().indexOf(im))})});
+  lb.querySelector('.pr').onclick=function(e){e.stopPropagation();ouvre(k-1)};
+  lb.querySelector('.sv').onclick=function(e){e.stopPropagation();ouvre(k+1)};
+  lb.querySelector('.fe').onclick=ferme;
+  lb.addEventListener('click',function(e){if(e.target===lb)ferme()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')ferme();if(e.key==='ArrowLeft')ouvre(k-1);if(e.key==='ArrowRight')ouvre(k+1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ouvre(k+(dx<0?1:-1));x0=null});
+
+  /* apparition douce */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vu');io.unobserve(en.target)}})},{threshold:.12});
+    document.querySelectorAll('.apparait').forEach(function(s){io.observe(s)});
+  }else document.querySelectorAll('.apparait').forEach(function(s){s.classList.add('vu')});
+
+  /* formulaire (FormSubmit, activé à la mise en ligne) */
+  var ENDPOINT='https://formsubmit.co/ajax/FORM_ALIAS';
+  var f=document.getElementById('contact');
+  if(f){var r=f.querySelector('.retour'),b=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(ENDPOINT.indexOf('FORM_ALIAS')>-1){r.className='retour';r.textContent="Aperçu : l'envoi sera activé à la mise en ligne du site, avec votre adresse e-mail.";return;}
+      b.disabled=true;r.className='retour';r.textContent='Envoi…';
+      var d=new FormData(f);d.append('_subject','Demande depuis le site');d.append('_template','table');
+      fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
+        .then(function(x){return x.json()})
+        .then(function(j){if(String(j.success)==='true'){r.className='retour ok';r.textContent='Merci, votre message est bien parti : vous serez recontacté rapidement.';f.reset();}else throw 0;})
+        .catch(function(){r.className='retour ko';r.textContent="Le message n'est pas parti. Appelez plutôt le "+window.TEL+".";})
+        .finally(function(){b.disabled=false});
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
